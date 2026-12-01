@@ -1,9 +1,451 @@
 {
   "schemaVersion": "boardless-stream/1",
   "stream": "talked-about",
-  "updated": "2026-11-08",
+  "updated": "2026-12-01",
   "windowDays": 60,
   "items": [
+    {
+      "id": "0e5f624c5523fbcbc08f0b05310525d788903432",
+      "title": "50 Free Websites That Can Do the Work of Expensive Tools (Part 1)",
+      "url": "https://medium.com/lets-code-future/50-free-websites-that-can-do-the-work-of-expensive-tools-part-1-0eae71bfe4b7",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Shivani Writes",
+      "published": "2026-12-01",
+      "summary": "Why pay for every little task when these free alternatives can help you research, design, code, create, and stay productive? Continue reading on Let’s Code Future »"
+    },
+    {
+      "id": "ca70b73872218f5986a439937b93769efa879700",
+      "title": "A Two-Window Codex Workflow That Runs Three Tasks at Once",
+      "url": "https://medium.com/@susanwatson1931/a-two-window-codex-workflow-that-runs-three-tasks-at-once-e85ae6b69636",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "rhythm",
+      "published": "2026-12-01",
+      "summary": "· Codex stopped being a code completion tool and started being a worker. Continue reading on Medium »"
+    },
+    {
+      "id": "e62ab0f352a83164d1342218b8c2e5b57ade4442",
+      "title": "A2 and T4 After CUDA 13: Why Architecture Age Now Matters",
+      "url": "https://medium.com/@przemyslaw.rafal.jez/a2-and-t4-after-cuda-13-why-architecture-age-now-matters-bf311fd84ae7",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Przemyslaw Rafał Jeż",
+      "published": "2026-12-01",
+      "summary": "Why Turing and Ampere outlive Pascal and Volta in CUDA Toolkit support — and when the older, cheaper card with more VRAM still wins. Continue reading on Medium »"
+    },
+    {
+      "id": "0302749db62c07cc187725242e4bf11ed0c56203",
+      "title": "Agentic RAG raised AI agent accuracy by 15.2 points",
+      "url": "https://medium.com/@al-ai/agentic-rag-raised-ai-agent-accuracy-by-15-2-points-5221c3e48702",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "al",
+      "published": "2026-12-01",
+      "summary": "It answered 18 points more answerable questions, and got multi-fact questions right 18 points more often. Continue reading on Medium »"
+    },
+    {
+      "id": "d041e53a895cb461c0721d57bc2c97c0893ac9c2",
+      "title": "How AI is Transforming Indian Agriculture Through Grain Classification",
+      "url": "https://medium.com/@ritika_72417/how-ai-is-transforming-indian-agriculture-through-grain-classification-266aabb1238a",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "GTS.ai",
+      "published": "2026-12-01",
+      "summary": "Artificial Intelligence is transforming Indian agriculture through advanced grain classification techniques. Using machine learning and… Continue reading on Medium »"
+    },
+    {
+      "id": "95ab3bb7a5531ca65db05856fe61fc9680b9686b",
+      "title": "How To Teach Reasoning Models When to Stop Thinking",
+      "url": "https://medium.com/fundamentals-of-artificial-intelligence/how-to-teach-reasoning-models-when-to-stop-thinking-1347f8d52b86",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Pankaj Chandravanshi",
+      "published": "2026-12-01",
+      "summary": "Reasoning length is trained Continue reading on Fundamentals of Artificial Intelligence »"
+    },
+    {
+      "id": "e61cbab793ecbf55fb4bfad89d6707d5cb4ac9d8",
+      "title": "I Built a PDF Question-Answering Tool, and One Rule Matters More Than AI: Never Guess",
+      "url": "https://arslan3x5.medium.com/i-built-a-pdf-question-answering-tool-and-one-rule-matters-more-than-ai-never-guess-7d0b4f204711",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Arslan3x5",
+      "published": "2026-12-01",
+      "summary": "A practical look at document search, source citations, local AI, and why a trustworthy assistant needs to admit when it cannot find an… Continue reading on Medium »"
+    },
+    {
+      "id": "8b14173ac4d465d0eacfbc1ecaa0622b8c257d3a",
+      "title": "Olmicro makes small-model post-training worth investigating. Start with the task, not the benchmark.",
+      "url": "https://iamdgarcia.medium.com/olmicro-makes-small-model-post-training-worth-investigating-start-with-the-task-not-the-benchmark-68947a98bc5a",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Daniel García",
+      "published": "2026-12-01",
+      "summary": "Ai2’s new base models are an open testbed for SFT and RL. A practical plan for a bounded specialization experiment. Continue reading on Medium »"
+    },
+    {
+      "id": "f5faf69df505188d7a102264fed9917ab09a8334",
+      "title": "Overfitting vs Underfitting in Machine Learning: Causes, Examples and How to Fix Them",
+      "url": "https://medium.com/@chandrasekharkondeti417/overfitting-vs-underfitting-in-machine-learning-causes-examples-and-how-to-fix-them-bc36fd19d8e1",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "chandrasekhar kondeti",
+      "published": "2026-12-01",
+      "summary": "Understand why machine learning models perform poorly, how overfitting and underfitting happen, and practical techniques to improve model… Continue reading on Medium »"
+    },
+    {
+      "id": "3ca5344509396cc7a48d8bbf2cc815bff03a5f45",
+      "title": "Predictive Analytics Using Machine Learning: Building a Data-Driven Sales Forecasting System",
+      "url": "https://medium.com/@venkatasntsh/predictive-analytics-using-machine-learning-building-a-data-driven-sales-forecasting-system-a2ea961d5ca0",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Venkatasntsh",
+      "published": "2026-12-01",
+      "summary": "# Predictive Analytics Using Machine Learning: Building a Data-Driven Forecasting System Continue reading on Medium »"
+    },
+    {
+      "id": "fef80ed2a482fe0c447367d673e73a92dd0e23e4",
+      "title": "The Agent Never Stops When Quota Runs Out: Resilient, Local-First Automation with OmniRoute and…",
+      "url": "https://medium.com/@asametdurann/the-agent-never-stops-when-quota-runs-out-resilient-local-first-automation-with-omniroute-and-87d65dcabbda",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Samet DURAN",
+      "published": "2026-12-01",
+      "summary": "What happens when you pair an AI gateway with a persistent agent workspace? Architecture, live validation, real-world workflows, and… Continue reading on Medium »"
+    },
+    {
+      "id": "c84df3abeb9d138c1d4e792e25a55adb3ba5e2d3",
+      "title": "Why Projects Fail: 3 Ways Leaders Can Build Better Projects",
+      "url": "https://medium.com/@shekharnatarajanofficial/why-projects-fail-3-ways-leaders-can-build-better-projects-9c3995aaafac",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Shekhar Natarajan",
+      "published": "2026-12-01",
+      "summary": "Antonio Nieto-Rodriguez on choosing the right projects, trusting human judgment, and making AI useful to project teams. Continue reading on Medium »"
+    },
+    {
+      "id": "9db1b00e309c32a26caa704851865b171dddee3a",
+      "title": "My recent talks on the state of post-training & open models",
+      "url": "https://interconnects.ai/p/my-recent-talks-on-the-state-of-post",
+      "source": {
+        "kind": "substack",
+        "name": "Interconnects",
+        "feed": "https://www.interconnects.ai/feed"
+      },
+      "author": "Nathan Lambert",
+      "published": "2026-11-30",
+      "summary": "Some things I’ve spent a lot of time on in the last few months."
+    },
+    {
+      "id": "f71fb3ccf250ddb9db7219f5b19e8fefec630a39",
+      "title": "The Organizational AI Gap",
+      "url": "https://oneusefulthing.org/p/the-organizational-ai-gap",
+      "source": {
+        "kind": "substack",
+        "name": "One Useful Thing",
+        "feed": "https://www.oneusefulthing.org/feed"
+      },
+      "author": "Ethan Mollick",
+      "published": "2026-11-30",
+      "summary": "Single-player AIs in a multiplayer world"
+    },
+    {
+      "id": "3b045a7bdf55f882903c3461ec4c70025aa3b5ee",
+      "title": "You Won’t Have Access to the AI Frontier for Much Longer",
+      "url": "https://thealgorithmicbridge.com/p/you-wont-have-access-to-the-ai-frontier",
+      "source": {
+        "kind": "substack",
+        "name": "The Algorithmic Bridge",
+        "feed": "https://www.thealgorithmicbridge.com/feed"
+      },
+      "author": "Alberto Romero",
+      "published": "2026-11-30",
+      "summary": "You really want to read this"
+    },
+    {
+      "id": "a51d874d2eb026c1af5cbfceb089de0841d0ab47",
+      "title": "Claude Empowering Retail Investors to be Equity Analysts",
+      "url": "https://ai-supremacy.com/p/claude-empowering-retail-investors",
+      "source": {
+        "kind": "substack",
+        "name": "AI Supremacy",
+        "feed": "https://www.ai-supremacy.com/feed"
+      },
+      "author": "Michael Spencer",
+      "published": "2026-11-27",
+      "summary": "Can Claude do an analyst’s job? Michael Fritzell of ACS does a deep dive tutorial into Claude’s “Equity Research” plugin."
+    },
+    {
+      "id": "ccf4637d88d88f62b660443f290ee71356874d9c",
+      "title": "Claude 2.0: The Feature Changes That Overturn How You Work",
+      "url": "https://ai-supremacy.com/p/claude-20-the-feature-changes-that",
+      "source": {
+        "kind": "substack",
+        "name": "AI Supremacy",
+        "feed": "https://www.ai-supremacy.com/feed"
+      },
+      "author": "Michael Spencer",
+      "published": "2026-11-25",
+      "summary": "Is AI product about to make a breakthrough? Which updates in the new Claude app to use now and which to wait for, with a prompt to try each one today."
+    },
+    {
+      "id": "7efa7068642abf84621533c9ed97c75d41ec9457",
+      "title": "Why AI Will Never Have Good Taste",
+      "url": "https://thealgorithmicbridge.com/p/why-ai-will-never-have-good-taste",
+      "source": {
+        "kind": "substack",
+        "name": "The Algorithmic Bridge",
+        "feed": "https://www.thealgorithmicbridge.com/feed"
+      },
+      "author": "Alberto Romero",
+      "published": "2026-11-25",
+      "summary": "A dosis of much-needed hope"
+    },
+    {
+      "id": "fefa0ad9894b491b4f13ef5f40e8db01819cfb5b",
+      "title": "Meet Your Overlords: An Introduction to the AI Economy",
+      "url": "https://ai-supremacy.com/p/meet-your-overlords-an-introduction-to-the-ai-economy-nvidia",
+      "source": {
+        "kind": "substack",
+        "name": "AI Supremacy",
+        "feed": "https://www.ai-supremacy.com/feed"
+      },
+      "author": "Michael Spencer",
+      "published": "2026-11-23",
+      "summary": "Breaking: Nvidia is tanking: Profit is real, demand is complicated, and the risks travel a lot further than you think."
+    },
+    {
+      "id": "130ab956693aafba2dd77b01758c9960d58b56f7",
+      "title": "AI Just Cracked the Hardest Problem in Mathematics. It Will Change Everything",
+      "url": "https://thealgorithmicbridge.com/p/ai-just-cracked-the-hardest-problem",
+      "source": {
+        "kind": "substack",
+        "name": "The Algorithmic Bridge",
+        "feed": "https://www.thealgorithmicbridge.com/feed"
+      },
+      "author": "Alberto Romero",
+      "published": "2026-11-21",
+      "summary": "The Riemann Hypothesis has fallen"
+    },
+    {
+      "id": "10d2c7709e7b840f6fabfa2cc3922609f39a2b68",
+      "title": "Anthropic’s IPO in Pictures",
+      "url": "https://ai-supremacy.com/p/anthropics-ipo-in-pictures-visual-history-birthdate-of-future-ai",
+      "source": {
+        "kind": "substack",
+        "name": "AI Supremacy",
+        "feed": "https://www.ai-supremacy.com/feed"
+      },
+      "author": "Michael Spencer",
+      "published": "2026-11-20",
+      "summary": "American history has become a spectacle rather than an SI reality."
+    },
+    {
+      "id": "2d7ea4ac20067e543d99a8422678a7f45d7bd717",
+      "title": "ANT, the IPO of the Century",
+      "url": "https://ai-supremacy.com/p/ant-the-ipo-of-the-century-november-19-2026",
+      "source": {
+        "kind": "substack",
+        "name": "AI Supremacy",
+        "feed": "https://www.ai-supremacy.com/feed"
+      },
+      "author": "Michael Spencer",
+      "published": "2026-11-19",
+      "summary": "Can Claude do an analyst’s job? Michael Fritzell of ACS does a deep dive tutorial into Claude’s “Equity Research” plugin."
+    },
+    {
+      "id": "dfe4621e444f8ecdb7fa4dfa2f82ae813964f022",
+      "title": "Wall Street Is Wrong About Anthropic",
+      "url": "https://thealgorithmicbridge.com/p/wall-street-is-wrong-about-anthropic",
+      "source": {
+        "kind": "substack",
+        "name": "The Algorithmic Bridge",
+        "feed": "https://www.thealgorithmicbridge.com/feed"
+      },
+      "author": "Alberto Romero",
+      "published": "2026-11-19",
+      "summary": "Anthropic’s IPO is today. They think the world might end tomorrow"
+    },
+    {
+      "id": "292ec77a59591cfe59766923ef2c4cfe52f3ef99",
+      "title": "Grok Bot vs Dots: Which is the better personal agent?",
+      "url": "https://ai-supremacy.com/p/grok-bot-vs-dots-which-is-the-better-personal-agent-comparison",
+      "source": {
+        "kind": "substack",
+        "name": "AI Supremacy",
+        "feed": "https://www.ai-supremacy.com/feed"
+      },
+      "author": "Michael Spencer",
+      "published": "2026-11-18",
+      "summary": "Anthropic IPO week, Nvidia Earnings, Black Friday deals and a mysterious tech outrage."
+    },
+    {
+      "id": "345a7028a3b9941f1b759e30b954b1b83f659b38",
+      "title": "The Fall of Award-Winning Literature",
+      "url": "https://thealgorithmicbridge.com/p/the-fall-of-award-winning-literature",
+      "source": {
+        "kind": "substack",
+        "name": "The Algorithmic Bridge",
+        "feed": "https://www.thealgorithmicbridge.com/feed"
+      },
+      "author": "Alberto Romero",
+      "published": "2026-11-18",
+      "summary": "One more to AI’s collection"
+    },
+    {
+      "id": "6406bed0b326695abfabbbd80cc3e34ee4d9a8a9",
+      "title": "How NVIDIA’s Crisis Could End the AI Industry as We Know It",
+      "url": "https://thealgorithmicbridge.com/p/how-nvidias-crisis-could-end-the",
+      "source": {
+        "kind": "substack",
+        "name": "The Algorithmic Bridge",
+        "feed": "https://www.thealgorithmicbridge.com/feed"
+      },
+      "author": "Alberto Romero",
+      "published": "2026-11-16",
+      "summary": "Jensen Huang is gone. What happens next?"
+    },
+    {
+      "id": "812c54fee2cda9f14786a8d747756ae56b111af0",
+      "title": "Open-source AI without Jensen",
+      "url": "https://interconnects.ai/p/open-source-ai-without-jensen",
+      "source": {
+        "kind": "substack",
+        "name": "Interconnects",
+        "feed": "https://www.interconnects.ai/feed"
+      },
+      "author": "Nathan Lambert",
+      "published": "2026-11-14",
+      "summary": "A decapitation. It’s time to rebuild."
+    },
+    {
+      "id": "ad2be80961f354e201599f21168a81b9fed9825d",
+      "title": "A Disaster for U.S. AI Supremacy",
+      "url": "https://ai-supremacy.com/p/a-disaster-for-us-ai-supremacy-jensen-huang-november-2026",
+      "source": {
+        "kind": "substack",
+        "name": "AI Supremacy",
+        "feed": "https://www.ai-supremacy.com/feed"
+      },
+      "author": "Michael Spencer",
+      "published": "2026-11-13",
+      "summary": "Jensen Huang being forced to resign from the company he founded is a technological tragedy."
+    },
+    {
+      "id": "6479b69e64a619e31e9ff76b5f76fab72e8ff436",
+      "title": "How to Build Your Own Equity Research Analyst with Grok Bot",
+      "url": "https://ai-supremacy.com/p/how-to-build-your-own-equity-research-analyst-with-grok-bot",
+      "source": {
+        "kind": "substack",
+        "name": "AI Supremacy",
+        "feed": "https://www.ai-supremacy.com/feed"
+      },
+      "author": "Michael Spencer",
+      "published": "2026-11-12",
+      "summary": "Our 2nd post in the series: A simple, no-coding tutorial for stock beginners. Turn Grok Bot into an equity research assistant."
+    },
+    {
+      "id": "067c2983cb87d6a3332935deeb5e4c2312d2581b",
+      "title": "Who Stands to Benefit From Jensen Huang’s Downfall?",
+      "url": "https://thealgorithmicbridge.com/p/who-stands-to-benefit-from-jensen",
+      "source": {
+        "kind": "substack",
+        "name": "The Algorithmic Bridge",
+        "feed": "https://www.thealgorithmicbridge.com/feed"
+      },
+      "author": "Alberto Romero",
+      "published": "2026-11-12",
+      "summary": "He has resigned from Nvidia this morning"
+    },
+    {
+      "id": "550dcfae99590cd44f14d1f55608472ebd87e665",
+      "title": "Fable 5.2: Too Good",
+      "url": "https://thealgorithmicbridge.com/p/claude-fable-52-too-good",
+      "source": {
+        "kind": "substack",
+        "name": "The Algorithmic Bridge",
+        "feed": "https://www.thealgorithmicbridge.com/feed"
+      },
+      "author": "Alberto Romero",
+      "published": "2026-11-11",
+      "summary": "Reality is the only benchmark"
+    },
+    {
+      "id": "b7d3519766f96ee18818051722ddc7078f4f1dc6",
+      "title": "What Happens when LLMs get Smaller and On-Device?",
+      "url": "https://ai-supremacy.com/p/what-happens-when-llms-get-smaller-ai-bubble-capex-mean-reversion",
+      "source": {
+        "kind": "substack",
+        "name": "AI Supremacy",
+        "feed": "https://www.ai-supremacy.com/feed"
+      },
+      "author": "Michael Spencer",
+      "published": "2026-11-10",
+      "summary": "Mythos 5.2, the dawn and multiplying of AI bears, Bubbles and Gas power."
+    },
+    {
+      "id": "9ab9617c7bcd83ee67d179474003a3dfa5798458",
+      "title": "AI is a Honeypot Story 🍯🧸",
+      "url": "https://ai-supremacy.com/p/ai-is-a-honeypot-story-jensen-huang-nvidia-china-spy",
+      "source": {
+        "kind": "substack",
+        "name": "AI Supremacy",
+        "feed": "https://www.ai-supremacy.com/feed"
+      },
+      "author": "Michael Spencer",
+      "published": "2026-11-09",
+      "summary": "Jensen Huang has had unique access to the POTUS, influence on AI policy, just as he was a target of a Chinese spy."
+    },
+    {
+      "id": "906503fc546ed50f5974dd949ed2776140c120e3",
+      "title": "Fable 5.2 and Jagged AGI",
+      "url": "https://oneusefulthing.org/p/fable-52-and-jagged-agi",
+      "source": {
+        "kind": "substack",
+        "name": "One Useful Thing",
+        "feed": "https://www.oneusefulthing.org/feed"
+      },
+      "author": "Ethan Mollick",
+      "published": "2026-11-09",
+      "summary": "General, often expert, and sometimes jagged"
+    },
     {
       "id": "ef3b37893e06e1c9632f37370d9d6b16ee5dd6f4",
       "title": "10 Practical Ways to Speed Up LLM Inference",
@@ -5756,1609 +6198,6 @@
       "author": "Tech Talk with Tyler",
       "published": "2026-10-03",
       "summary": "I spent two days testing 1-bit AI models against ordinary 4-bit ones, on a regular computer and on a chip I could measure with a power… Continue reading on Medium »"
-    },
-    {
-      "id": "50f5964b1c5672fb08cc1302550ab9148b69702a",
-      "title": "[AINews] Pi 1.0, Pi Durable, and AIE NYC",
-      "url": "https://latent.space/p/ainews-pi-10-pi-durable-and-aie-nyc",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-10-02",
-      "summary": "the minimalist harness goes stable... and TypeScript!"
-    },
-    {
-      "id": "b36cc622f93dd04aa14cde28895b9facb2edc601",
-      "title": "3–23. Generation of the Actuation Vector–Symbolic Vector and Etymon Numbering / Ga.02",
-      "url": "https://medium.com/@ghvitra/3-23-generation-of-the-actuation-vector-symbolic-vector-and-etymon-numbering-ga-02-77e91bb162bd",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Indriya",
-      "published": "2026-10-02",
-      "summary": "Generation of the Actuation Vector–Symbolic Vector and Etymon Numbering / Ga.02 Continue reading on Medium »"
-    },
-    {
-      "id": "4c88c50de35eaed3dfdef6c7494924fe36df1436",
-      "title": "A indústria aprendeu com o Lean uma ideia simples: não importa fazer mais.",
-      "url": "https://medium.com/@augusto_46731/a-ind%C3%BAstria-aprendeu-com-o-lean-uma-ideia-simples-n%C3%A3o-importa-fazer-mais-c694abf62f95",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Augusto Mangeth",
-      "published": "2026-10-02",
-      "summary": "Em Wealth Management, ainda operamos muitas vezes pela lógica contrária: a indústria produz informação, narrativas e oportunidades – e… Continue reading on Medium »"
-    },
-    {
-      "id": "627faaa1300a48d207c5e4f398e838a42069e5c2",
-      "title": "Academia is for Ambition — Alex Zhang, MIT",
-      "url": "https://latent.space/p/rlm",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-10-02",
-      "summary": "We catch up with RLM first author Alex Zhang, MIT PhD, on Jev, PhD masxing, and the future of harnesses."
-    },
-    {
-      "id": "07330529bf88dd97a9da45dabcc927ce12db0621",
-      "title": "Do Developers Really Need 32GB of RAM in 2027?",
-      "url": "https://medium.com/@rothyyorn99/do-developers-really-need-32gb-of-ram-in-2027-5ea26f125e17",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Yorn Rothy",
-      "published": "2026-10-02",
-      "summary": "The answer isn’t “yes.” It depends on what you’re running while you code. Continue reading on Medium »"
-    },
-    {
-      "id": "2d92d18033340d7eda78b2a0da792b058bc0c08d",
-      "title": "How to Make a Vox-Style Video: The Storytelling Framework Behind Great Explainers",
-      "url": "https://medium.com/@tamzidulhaque/how-to-make-a-vox-style-video-the-storytelling-framework-behind-great-explainers-d4c18316cc82",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Tamzidul Haque",
-      "published": "2026-10-02",
-      "summary": "You don’t need a giant newsroom to make a compelling explainer video. Continue reading on Medium »"
-    },
-    {
-      "id": "10932e825b10f7843b20040879464108f71688c3",
-      "title": "Inside-Out AI: Rebuilding Airbnb Behind the Scenes and Across the Guest Experience",
-      "url": "https://latent.space/p/airbnb",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "author": "Richard MacManus",
-      "published": "2026-10-02",
-      "summary": "After leading Meta’s Llama models, Ahmad Al-Dahle is now transforming Airbnb with AI — from how its teams develop products to how it serves guests."
-    },
-    {
-      "id": "66847091c303df4a1db4b601869bc31fdf3e6882",
-      "title": "Jev AI: Five Questions Every Enterprise Should Ask",
-      "url": "https://medium.com/@mpmab1/jev-ai-five-questions-every-enterprise-should-ask-957fcf3fbd5a",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Mehdi",
-      "published": "2026-10-02",
-      "summary": "Jev is fast. Jev is cheap. The real question is whether its decisions, and confidence in those decisions, can be trusted. Continue reading on Medium »"
-    },
-    {
-      "id": "ed435341ff2ea1b099360a2c320acb7d309559e7",
-      "title": "LLM training and Confucian ideas of self-cultivation.",
-      "url": "https://medium.com/@jallenswrx2016/llm-training-and-confucian-ideas-of-self-cultivation-4f1e7eb04c80",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "jon allen",
-      "published": "2026-10-02",
-      "summary": "Why model training must be done carefully. Continue reading on Medium »"
-    },
-    {
-      "id": "52f565afc27a7694d731abcafc547a25f8a92a7b",
-      "title": "Microsoft Just Launched a \"Super App\" to Compete With ChatGPT. Here’s What’s Actually Different",
-      "url": "https://medium.com/@krunalkrish123/microsoft-just-launched-a-super-app-to-compete-with-chatgpt-heres-what-s-actually-different-f0899e8ca507",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Krish",
-      "published": "2026-10-02",
-      "summary": "Microsoft unveiled a major redesign of its Copilot app this past week, rebranding it as a \"super app\" — a single interface meant to handle… Continue reading on Medium »"
-    },
-    {
-      "id": "ab3df19ba05230c184217035ad655393eb698969",
-      "title": "My AI Had Perfect Instructions and Still Got It Wrong",
-      "url": "https://123sarang.medium.com/my-ai-had-perfect-instructions-and-still-got-it-wrong-278ffe42b3e4",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Sarang",
-      "published": "2026-10-02",
-      "summary": "In my last piece, The Strict Teacher and the Fair Teacher: How AI Decides It Is Wrong, I looked at how a model measures its own mistakes… Continue reading on Medium »"
-    },
-    {
-      "id": "2c183faa8542155658e108e296af1ef006d80268",
-      "title": "RLHF Series: 12/17 [Synthetic Data, Knowledge Distillation, and AI Feedback]",
-      "url": "https://medium.com/@deepakcse2k5/rlhf-series-12-17-synthetic-data-knowledge-distillation-and-ai-feedback-aba1f9463768",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Deepak Mishra",
-      "published": "2026-10-02",
-      "summary": "A Deep Dive into Modern LLM Post-Training Continue reading on Medium »"
-    },
-    {
-      "id": "f28bd6331900c690c698bea75ca175b02ab581ac",
-      "title": "RLHF Series: 13/17 [Tool Use and Function Calling in LLMs]",
-      "url": "https://medium.com/@deepakcse2k5/rlhf-series-13-17-tool-use-and-function-calling-in-llms-30cd5cc26b6f",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Deepak Mishra",
-      "published": "2026-10-02",
-      "summary": "From Structured Outputs to Multi-Step AI Agents Continue reading on Medium »"
-    },
-    {
-      "id": "5ac626bfedd67cb85d6509fbb1743b4b1c59c596",
-      "title": "The New Global Divide May Be Between People Who Can Adapt and People Who Cannot",
-      "url": "https://medium.com/@shabnamkanwar/the-new-global-divide-may-be-between-people-who-can-adapt-and-people-who-cannot-86b72098966d",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "UMM-E-ALI",
-      "published": "2026-10-02",
-      "summary": "Image created using Gemini Continue reading on Medium »"
-    },
-    {
-      "id": "797598253e2c9e19f407074bd8fc48b096c1e549",
-      "title": "Your Harness Is Generic on Purpose. Your Agent OS Is What Makes It Yours.",
-      "url": "https://tarunsukhani.medium.com/your-harness-is-generic-on-purpose-your-agent-os-is-what-makes-it-yours-8875f7cf802b",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Tarun Sukhani",
-      "published": "2026-10-02",
-      "summary": "The distinction everyone is conflating right now and why the next generation of harnesses makes the question unavoidable. Continue reading on Medium »"
-    },
-    {
-      "id": "d843c4e067908c96191bc80808ad27dc8879a4a8",
-      "title": "[AINews] Gemini 4 Argon: GDM’s answer to Astra/Fable, with 1M output",
-      "url": "https://latent.space/p/ainews-gemini-4-argon-gdms-answer",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-10-01",
-      "summary": "... but you can’t try it yet unless you are “government users and trusted cyber defenders in the Fairwind Program”"
-    },
-    {
-      "id": "2a9bc65d8878bbe450f23ce06c3b141f593e506c",
-      "title": "3–22. Generation of the Actuation Vector–Symbolic Vector and Etymon Numbering / Ga.01",
-      "url": "https://medium.com/@ghvitra/3-22-generation-of-the-actuation-vector-symbolic-vector-and-etymon-numbering-ga-01-b021b46e8f15",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Indriya",
-      "published": "2026-10-01",
-      "summary": "Generation of the Actuation Vector–Symbolic Vector and Etymon Numbering / Ga.01 Continue reading on Medium »"
-    },
-    {
-      "id": "8d6c52b60ce930b5eeecc7bad76291e2063f3db7",
-      "title": "7 AI Skills That Could Become Valuable in the Digital Economy",
-      "url": "https://medium.com/@danialbagusfebrianto/7-ai-skills-that-could-become-valuable-in-the-digital-economy-cac117d4c526",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Danial Febrianto",
-      "published": "2026-10-01",
-      "summary": "AI is changing faster than most people realize. Continue reading on Medium »"
-    },
-    {
-      "id": "0562a08e0dce062c531a44325e80769baebdf544",
-      "title": "A-Z with MLflow : Autologging",
-      "url": "https://medium.com/@shrinath.suresh/mlflow-a-z-series-autologging-41a7e13cdc3b",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Shrinath Suresh",
-      "published": "2026-10-01",
-      "summary": "I’m excited to start a new series called “MLflow A–Z”, where we’ll explore 26 powerful MLflow features and capabilities, from A to Z, with… Continue reading on Medium »"
-    },
-    {
-      "id": "fadc63d9ea5a7f33b2c94824d5bd4ced1723d1b7",
-      "title": "AI Agents Are Changing the Way We Work — Here’s What You Need to Know",
-      "url": "https://medium.com/@hanifislam5121212/ai-agents-are-changing-the-way-we-work-heres-what-you-need-to-know-88aef7b66128",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Hanif Islam",
-      "published": "2026-10-01",
-      "summary": "Artificial intelligence is no longer just a tool that answers questions or generates text. A new generation of AI agents is emerging —… Continue reading on Medium »"
-    },
-    {
-      "id": "0e25bc2e1685b52291d5329f7555182768659c18",
-      "title": "AI Frontier: Google Gemini-4 Argon",
-      "url": "https://ai-supremacy.com/p/ai-frontier-google-gemini-4-argon",
-      "source": {
-        "kind": "substack",
-        "name": "AI Supremacy",
-        "feed": "https://www.ai-supremacy.com/feed"
-      },
-      "author": "Michael Spencer",
-      "published": "2026-10-01",
-      "summary": "The era of almost frontier models means we only have one leader. SI insanity, DevDay confusion, price increases and token share disruption. Also Hegseth American Protectionism."
-    },
-    {
-      "id": "5982ecf94add8bdec8748abba090a1de0fb069ef",
-      "title": "Designed ChatGPT Uber System Design Interview | 80 LPA",
-      "url": "https://iffywhy.medium.com/designed-chatgpt-uber-system-design-interview-80-lpa-7c65e3ee9ce4",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Sakshi",
-      "published": "2026-10-01",
-      "summary": "The exact framework I used, in order, with the trade-offs, including one I nearly got backwards Continue reading on Medium »"
-    },
-    {
-      "id": "7cd22f85248d6c6f7174c7a49a8d5cd91956bb57",
-      "title": "Fine-Tuning an LLM on Azure Foundry for Under $10",
-      "url": "https://medium.com/@krishnan.srm/fine-tuning-an-llm-on-azure-foundry-for-under-10-982229e2fd9c",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Krishnan Sriram",
-      "published": "2026-10-01",
-      "summary": "A fine-tuned gpt-4.1 learned a fictional company’s ticket categories and priority rules from examples alone, scoring 57 of 58 on both… Continue reading on Medium »"
-    },
-    {
-      "id": "1817c07fb9322023a5e675c21fc93febf9c2539d",
-      "title": "How to Steal an AI’s “Brain”",
-      "url": "https://medium.com/@go2mahesh/how-to-steal-an-ais-brain-3c72e717cd28",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Mahesh Shivaswamy",
-      "published": "2026-10-01",
-      "summary": "The controversial engineering loophole allowing underfunded startups to copy the world’s most expensive AI models. Continue reading on Medium »"
-    },
-    {
-      "id": "3c3bbce2cf0071118a0f326f288267bc18d6e888",
-      "title": "I Benchmarked 27 LLM Configurations Across Two Machines and a Zero-Retention Cloud Tier",
-      "url": "https://generativeai.pub/i-benchmarked-27-llm-configurations-across-two-machines-and-a-zero-retention-cloud-tier-b1eaf323b22b",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Ivan Ruzic, Ph.D.",
-      "published": "2026-10-01",
-      "summary": "A frozen 42-task suite across a 128GB Strix Halo system, a Blackwell GPU workstation, and LM Studio Bionic’s cloud showed why model… Continue reading on Generative AI »"
-    },
-    {
-      "id": "7e848b18f820f974abb279bab87e6e66ec161252",
-      "title": "Taxi",
-      "url": "https://medium.com/@bofeni3335/taxi-473f598473c7",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "bofeni3335",
-      "published": "2026-10-01",
-      "summary": "taxi Utrecht Schiphol Continue reading on Medium »"
-    },
-    {
-      "id": "d682cb6e094bae1789228d6eaaedb97919b8e22c",
-      "title": "The Council That Never Forgets",
-      "url": "https://medium.com/ai-simplified-in-plain-english/the-council-that-never-forgets-69d9c78d1cf2",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Frank Morales Aguilera",
-      "published": "2026-10-01",
-      "summary": "Frank Morales Aguilera, BEng, MEng, SMIEEE Continue reading on AI Simplified in Plain English »"
-    },
-    {
-      "id": "ae4b31c0a883f8c6b39caefbf1e8c1b551d60d30",
-      "title": "The Dot and the Swarm",
-      "url": "https://oneusefulthing.org/p/the-dot-and-the-swarm",
-      "source": {
-        "kind": "substack",
-        "name": "One Useful Thing",
-        "feed": "https://www.oneusefulthing.org/feed"
-      },
-      "author": "Ethan Mollick",
-      "published": "2026-10-01",
-      "summary": "Benefitting from the Bitter Lesson"
-    },
-    {
-      "id": "bfca76283e30c60d011b7289d92711386b022594",
-      "title": "The Panic Had a Publicist",
-      "url": "https://medium.com/@arisnovar/the-panic-had-a-publicist-34d8f7a86003",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Aris Novar",
-      "published": "2026-10-01",
-      "summary": "How AI risk warnings were professionally amplified — and why visibility is not the same as evidence. Continue reading on Medium »"
-    },
-    {
-      "id": "9fb21d24d58a33a22b0dd2f64d6d58475c85ddb5",
-      "title": "What Happens When an LLM Guesses Ahead",
-      "url": "https://ankitgoelcmu.medium.com/what-happens-when-an-llm-guesses-ahead-70514d25164d",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Ankit Goel",
-      "published": "2026-10-01",
-      "summary": "I tested speculative decoding in vLLM on one L4. One user got 3.4x faster, and 32 users still got 2x. Continue reading on Medium »"
-    },
-    {
-      "id": "3fc2aadd486060fa9ded61d8de447754ff7b5450",
-      "title": "[AINews] OpenAI DevDay 2026: Dots, 6.1 Sol, Ultrafast, Decisions API, Agents API, Spaces, Marketplace, and 1.2 Billion ChatGPT WAU",
-      "url": "https://latent.space/p/ainews-openai-devday-2026-dots-61",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-30",
-      "summary": "the most confident DevDay yet."
-    },
-    {
-      "id": "91e0ab1e4d0008c9b6152a378f9e340319ef78a7",
-      "title": "Building an AI Incident Response Agent with Persistent Memory",
-      "url": "https://medium.com/@uvtanishqudatha219/building-an-ai-incident-response-agent-with-persistent-memory-a0ebe43c5ba4",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Uvtanishqudatha",
-      "published": "2026-09-30",
-      "summary": "Introduction Continue reading on Medium »"
-    },
-    {
-      "id": "fd6c57e3c92f78a21d41a799e463a71c47afc9ef",
-      "title": "ChatGPT Dots Changes the Question We Ask AI",
-      "url": "https://medium.com/@praneethCodes/chatgpt-dots-changes-the-question-we-ask-ai-d103a32a9dc6",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Praneeth",
-      "published": "2026-09-30",
-      "summary": "Yesterday, using AI meant opening ChatGPT and asking a question. Continue reading on Medium »"
-    },
-    {
-      "id": "83fbc2290704bc2be82149e691d4117d954fb8ff",
-      "title": "Cheaper Model First, Premium Model on Demand: What I Learned Comparing Claude Opus 5.5",
-      "url": "https://medium.com/@claire.bennett_68847/cheaper-model-first-premium-model-on-demand-what-i-learned-comparing-claude-opus-5-5-a65510dfa1b0",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Claire Bennett",
-      "published": "2026-09-30",
-      "summary": "If you are paying for AI models, Continue reading on Medium »"
-    },
-    {
-      "id": "da526bf95a775ed40a33cac93ec9bb1d0126fc2e",
-      "title": "From Awesome Jev to a Prototype You Can Evaluate",
-      "url": "https://medium.com/@tarundagar2001/from-awesome-jev-to-a-prototype-you-can-evaluate-e4abcf60c3a7",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Tarun Dagar",
-      "published": "2026-09-30",
-      "summary": "A curated repository can leave you with more tabs open and no clearer idea of what to build. The useful next step is to choose a decision… Continue reading on Medium »"
-    },
-    {
-      "id": "2b1a9b986f1a1594d36a2a38fb29640f051aad24",
-      "title": "GLM-5.3 Flash vs GLM-5.3: Notes From a Developer Trying to Keep Costs Sane",
-      "url": "https://medium.com/@sophie.warren/glm-5-3-flash-vs-glm-5-3-notes-from-a-developer-trying-to-keep-costs-sane-3a2658290e4e",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Sophie Warren",
-      "published": "2026-09-30",
-      "summary": "If you’re deploying AI in production — as an agent, a coding assistant, a document pipeline, or anything in between — the model you pick… Continue reading on Medium »"
-    },
-    {
-      "id": "66e43eafbcdf7b27fe71ae90c6bb29837b7a4f4f",
-      "title": "GPT-6.1 Sol Is Here, and GPT-6.1 Astra Isn’t. Here’s Why.",
-      "url": "https://generativeai.pub/gpt-6-1-sol-is-here-and-gpt-6-1-astra-isnt-here-s-why-c689930e4ab0",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "ambuj singh",
-      "published": "2026-09-30",
-      "summary": "Launched at DevDay 2026, GPT-6.1 Sol nearly matches GPT-6 Astra on coding, computer use and professional work, at one-fifth of Astra’s… Continue reading on Generative AI »"
-    },
-    {
-      "id": "4cee70b3c84eff98dab205c96dc938809dd718e6",
-      "title": "How Hindsight Helped My Agent Recall Old Company Decisions",
-      "url": "https://medium.com/@soulsociety170/how-hindsight-helped-my-agent-recall-old-company-decisions-4ce19ba4fbde",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Soulsociety",
-      "published": "2026-09-30",
-      "summary": "Building operational memory into a multi-agent incident response system | | | — — -| Stateless LLMs fail at incident response… Continue reading on Medium »"
-    },
-    {
-      "id": "0602589ce17b83f698b365cdc77f1868d9775fdd",
-      "title": "How to Write a Basic BIOS",
-      "url": "https://medium.com/data-science-collective/how-to-write-a-basic-bios-bd58638b6d18",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "seanchang",
-      "published": "2026-09-30",
-      "summary": "No, it’s not that hard Continue reading on Data Science Collective »"
-    },
-    {
-      "id": "086dda7ab86f1a5cc15002754c1934e39f3a44a3",
-      "title": "OpenAI Just Launched a $500-a-Month AI Plan and Gave Agents Their Own Computers",
-      "url": "https://medium.com/@krunalkrish123/openai-just-launched-a-500-a-month-ai-plan-and-gave-agents-their-own-computers-d0418154ee14",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Krish",
-      "published": "2026-09-30",
-      "summary": "Yesterday, at DevDay 2026 in San Francisco, OpenAI dropped one of its biggest announcement batches of the year — over 20 updates in a… Continue reading on Medium »"
-    },
-    {
-      "id": "1cce9731556a7ef4639a2ec1de64fe56e62e97fb",
-      "title": "RLHF Series: 7/17 [Reasoning and Inference-Time Scaling]",
-      "url": "https://medium.com/@deepakcse2k5/rlhf-series-7-17-reasoning-and-inference-time-scaling-a836c5d19428",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Deepak Mishra",
-      "published": "2026-09-30",
-      "summary": "How RLVR Is Changing LLM Post-Training Continue reading on Medium »"
-    },
-    {
-      "id": "f5316ef6deb9229f48b7a710bae51bf50e30846f",
-      "title": "RLHF Series: 8/17[Direct-Alignment Algorithms]",
-      "url": "https://medium.com/@deepakcse2k5/rlhf-series-8-17-direct-alignment-algorithms-d6872239d105",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Deepak Mishra",
-      "published": "2026-09-30",
-      "summary": "From DPO Mathematics to Production LLM Systems Continue reading on Medium »"
-    },
-    {
-      "id": "f4737ba3affbbb85570435bd17561e40ad0b4501",
-      "title": "The State of Chinese Physical AI",
-      "url": "https://ai-supremacy.com/p/the-state-of-chinese-physical-ai-2026",
-      "source": {
-        "kind": "substack",
-        "name": "AI Supremacy",
-        "feed": "https://www.ai-supremacy.com/feed"
-      },
-      "author": "Dermot McGrath",
-      "published": "2026-09-30",
-      "summary": "Robotics deep dive. A nearly 9,000 word report. How China became the factory for humanity's last machine."
-    },
-    {
-      "id": "8b1da76609a5512270139672b18655152f81becd",
-      "title": "What is Proximal Policy Optimization?",
-      "url": "https://medium.com/data-science-collective/what-is-proximal-policy-optimization-fd7b0a5c2300",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "seanchang",
-      "published": "2026-09-30",
-      "summary": "The backbone of modern reinforcement learning Continue reading on Data Science Collective »"
-    },
-    {
-      "id": "97e9b56df7eddc3d176c26c5daea0de0c031f153",
-      "title": "Why Dwarkesh is Wrong about Computer Use + How OpenAI shipped its Jev competitor in 1 Week",
-      "url": "https://latent.space/p/devday-2026",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-30",
-      "summary": "Our DevDay coverage - the first pod on the DevDay lineup - dives in with the leaders of OpenAI’s CUA team and API platform."
-    },
-    {
-      "id": "33e6711b7576ea7c220e3303696b1de45aafdeb2",
-      "title": "[AINews] AMD buys World Labs for $8.2B, as Atlas solves sparse reconstruction problem for robotics, design and more",
-      "url": "https://latent.space/p/ainews-amd-buys-world-labs-for-82b",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-29",
-      "summary": "Congrats team!"
-    },
-    {
-      "id": "866d74891372bcfa1ae2961a1ea4091e838e160c",
-      "title": "[AINews] Opus 5.5 is good at explainer videos",
-      "url": "https://latent.space/p/ainews-opus-55-is-good-at-explainer",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-29",
-      "summary": "a rare feature of a capability"
-    },
-    {
-      "id": "ade28dc740755002130d54f4391ea57314f9a481",
-      "title": "# I Used Hindsight to Reuse a Past Incident",
-      "url": "https://medium.com/@linganollaganesh/i-used-hindsight-to-reuse-a-past-incident-88aca3155963",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "L Ganesh",
-      "published": "2026-09-29",
-      "summary": "**Author: Ganesh Linganolla** Continue reading on Medium »"
-    },
-    {
-      "id": "2eec26fb5e2eddc5b93938291a484730b7d9247c",
-      "title": "13 AI Updates You Should Know: From Claude Opus 5.5 to AI Agents Everywhere",
-      "url": "https://dibishks.medium.com/13-ai-updates-you-should-know-from-claude-opus-5-5-to-ai-agents-everywhere-3352ba4125d6",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Dibeesh KS",
-      "published": "2026-09-29",
-      "summary": "AI is moving incredibly fast. Continue reading on Medium »"
-    },
-    {
-      "id": "5bdd572c4c745f1e24eac1eac4662c6c61c391e0",
-      "title": "Agent Memory Explained: How AI Agents Remember, Learn, and Use Context",
-      "url": "https://johirbuet.medium.com/agent-memory-explained-how-ai-agents-remember-learn-and-use-context-1a7c00102167",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Md Johirul Islam",
-      "published": "2026-09-29",
-      "summary": "Agentic AI Interview Preparation Series — Part 4 Continue reading on Medium »"
-    },
-    {
-      "id": "3e755b20ecd6648a65c9c31122ab01a4d03a9588",
-      "title": "AI World Media Group Launches AI World Publishing to Help Authors Bring Books to Market",
-      "url": "https://medium.com/@aiworldJournal/ai-world-media-group-launches-ai-world-publishing-to-help-authors-bring-books-to-market-3079fd99633d",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "AI World Journal",
-      "published": "2026-09-29",
-      "summary": "New division supports independent authors from first idea through editing, design, publishing, and distribution, with a focus on AI… Continue reading on Medium »"
-    },
-    {
-      "id": "251ef6521f8b0784b1561908ea17e03adde3a7ef",
-      "title": "Claude Code’s Next Era — Thariq Shihipar, Anthropic",
-      "url": "https://latent.space/p/thariq",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-29",
-      "summary": "Shipping Opus/Sonnet 5.5, Mods, Plugins, Projects, Tag while Pacing the Frontier"
-    },
-    {
-      "id": "82ba5423145c1bbbbe36649398050ddd4e7de206",
-      "title": "DeepSeek Harness Is Becoming a Runtime for Agents That Outlive the Chat Window",
-      "url": "https://nookenter.medium.com/deepseek-harness-is-becoming-a-runtime-for-agents-that-outlive-the-chat-window-522e83ad1ab1",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Nook.Enter",
-      "published": "2026-09-29",
-      "summary": "The v0.1.7-rc.2 prerelease adds schedules, restart persistence, background execution, and human override — small controls that together… Continue reading on Medium »"
-    },
-    {
-      "id": "90e1dd9a92dfc482382cbb11befb1071c9e97bb4",
-      "title": "Embeddings Explained: The Hidden Language of AI",
-      "url": "https://medium.com/aegisops/embeddings-explained-the-hidden-language-of-ai-4bf27607ef18",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Jaswinder Kumar",
-      "published": "2026-09-29",
-      "summary": "How machines convert words, images, and knowledge into mathematical meaning Continue reading on AegisOps »"
-    },
-    {
-      "id": "f3ff57fa09e05a60f123c0371ec8d6fa86e974f1",
-      "title": "From Stateless Chat to Customer Memory: Building a Support Agent with Hindsight",
-      "url": "https://medium.com/@siddudursetti1065/from-stateless-chat-to-customer-memory-building-a-support-agent-with-hindsight-a1bc5ae1efd9",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "siddu dursetti",
-      "published": "2026-09-29",
-      "summary": "The hardest part of a customer-support chatbot is not generating a response. It is knowing which information from a customer’s past is… Continue reading on Medium »"
-    },
-    {
-      "id": "8880bf30aca8e652d02970d6eb70f3c6108ee56d",
-      "title": "Naver Map Learned to Plan Your Trip on September 17. October Gives It Two Long Weekends.",
-      "url": "https://medium.com/@kidscarebridge/naver-map-learned-to-plan-your-trip-on-september-17-october-gives-it-two-long-weekends-fbe9de8b36a0",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Haru Kim",
-      "published": "2026-09-29",
-      "summary": "Seoul flight bookings for China’s National Day week are up 91% year over year. The new planners don’t know that yet. Continue reading on Medium »"
-    },
-    {
-      "id": "5eabb16de8eaf1343e643dbf6b5080c388389ae5",
-      "title": "TalkToMe: I made my coding agent call me",
-      "url": "https://medium.com/@rohanprichard/talktome-i-made-my-coding-agent-call-me-60b6ecdc3c78",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Rohan Richard",
-      "published": "2026-09-29",
-      "summary": "Why open another app when the agent already working in your project can just call you? Continue reading on Medium »"
-    },
-    {
-      "id": "a0110dbc3c5e29944171b835c0bfafb76f08955f",
-      "title": "The Best Python Libraries for Data Analysis in 2026 (With Tested Code)",
-      "url": "https://lemmaandloop.medium.com/the-best-python-libraries-for-data-analysis-in-2026-with-tested-code-5d0bd071dffc",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Lemma & Loop",
-      "published": "2026-09-29",
-      "summary": "The best Python libraries for data analysis in 2026: pandas, NumPy, Matplotlib, Seaborn, Polars, scikit-learn — when to use each, with… Continue reading on Medium »"
-    },
-    {
-      "id": "afd0772a5e9a5966f451d3b7cce54dec4a029ac3",
-      "title": "The Era of Personal Super-Intelligent Agents",
-      "url": "https://ai-supremacy.com/p/the-era-of-personal-super-intelligent-agents-muse-2026",
-      "source": {
-        "kind": "substack",
-        "name": "AI Supremacy",
-        "feed": "https://www.ai-supremacy.com/feed"
-      },
-      "author": "Michael Spencer",
-      "published": "2026-09-29",
-      "summary": "Meta spent over $180 Bn. in compute, talent, training, data, security and ops to usher in Muse."
-    },
-    {
-      "id": "cbcdb2f44e195a9def09f78962574de7e8d524ef",
-      "title": "The Simplest Roadmap to Learn AI By the End of 2026",
-      "url": "https://sankalpsatpute.medium.com/the-simplest-roadmap-to-learn-ai-by-the-end-of-2026-d5553db667ab",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Sankalp satpute",
-      "published": "2026-09-29",
-      "summary": "Most people will spend the next 2 years consuming AI content. A small group will build with AI. That second group will quietly take the… Continue reading on Medium »"
-    },
-    {
-      "id": "233e89659a3353348167197e2f9395bd5b283ed4",
-      "title": "Transcripts aren’t memory: what I store in Hindsight instead",
-      "url": "https://medium.com/@bhanuteja.amula/transcripts-arent-memory-what-i-store-in-hindsight-instead-7828918b6050",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Bhanuteja Amula",
-      "published": "2026-09-29",
-      "summary": "The most expensive mistake my AI coding agents make isn’t a syntax error. It’s plausible code that quietly breaks a decision the team… Continue reading on Medium »"
-    },
-    {
-      "id": "9909928ac3603ae8fae86299edc6bd5ff4fb56dc",
-      "title": "AI Video: Choosing First, Last, and Reference Images",
-      "url": "https://medium.com/@sophiaxu0506/ai-video-choosing-first-last-and-reference-images-6edc1c885369",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Sophiaxu",
-      "published": "2026-09-28",
-      "summary": "Two approved stills do not tell you whether the movement between them will make sense. Continue reading on Medium »"
-    },
-    {
-      "id": "115066ec104b6299868bf834034e7254b593b77f",
-      "title": "Claude Opus 5.5 Is Here: 7 Things That Actually Matter",
-      "url": "https://medium.com/@itsabdulbasitbuilds/claude-opus-5-5-things-that-matter-bda479e3402a",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Abdul Basit",
-      "published": "2026-09-28",
-      "summary": "Anthropic’s newest Opus is faster, significantly cheaper to run, and better at long-running coding and agentic work. Here’s what changed… Continue reading on Medium »"
-    },
-    {
-      "id": "16ae855e89471677a9294dc35145f6caeb055720",
-      "title": "From ML Theory to an Actual Pipeline: What My First Experiment Taught Me",
-      "url": "https://medium.com/@debby.yeh1994/from-ml-theory-to-an-actual-pipeline-what-my-first-experiment-taught-me-a63e1c3f81b0",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "HUEI JYUN DEBBY YEH",
-      "published": "2026-09-28",
-      "summary": "Over the past few weeks, I went from learning a small amount of machine learning theory to actually building my first end-to-end ML… Continue reading on Medium »"
-    },
-    {
-      "id": "3dca37c53df963ebfbf709538379901fba8f8249",
-      "title": "Grok Bot for Solopreneurs: The 5-Bot Roster That Can Replace a $547/Month Tool Stack (Prompts…",
-      "url": "https://medium.com/@a_siamtanis/grok-bot-for-solopreneurs-the-5-bot-roster-that-can-replace-a-547-month-tool-stack-prompts-4356baee7614",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Andreas Siamtanis",
-      "published": "2026-09-28",
-      "summary": "How to Set Up Grok Bot for a One-Person Business: 5 Bots, 5 Copy-Paste System Prompts Continue reading on Medium »"
-    },
-    {
-      "id": "e042b9f219b5cd1b6413804603933c59e5b88558",
-      "title": "How Chat GPT Works: A Beginner-Friendly Guide to Generative AI",
-      "url": "https://medium.com/@harshadayewale11/how-chat-gpt-works-a-beginner-friendly-guide-to-generative-ai-52637f3f313e",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "HarshadaYewale",
-      "published": "2026-09-28",
-      "summary": "Artificial Intelligence has become a part of everyday life. One of the most widely known AI tools is Chat GPT. Continue reading on Medium »"
-    },
-    {
-      "id": "010d542f5c47dd5c158d91bb04dc9c8ffe1524b6",
-      "title": "How I’d Choose Between GPT-Image-2.5 and Nano Banana 2 for a Real Image Workflow",
-      "url": "https://medium.com/@claire.bennett_68847/how-id-choose-between-gpt-image-2-5-and-nano-banana-2-for-a-real-image-workflow-f1a71f4d7785",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Claire Bennett",
-      "published": "2026-09-28",
-      "summary": "An AI image model becomes useful to a business when it can produce something people can actually approve, publish, or reuse. For… Continue reading on Medium »"
-    },
-    {
-      "id": "39c6d9fc9c0d3f6a8b7ae91d8cdfdc5fc350cb6a",
-      "title": "I Have Been Writing About AI For 6 Years: Something Changed This Summer",
-      "url": "https://thealgorithmicbridge.com/p/i-have-been-writing-about-ai-for",
-      "source": {
-        "kind": "substack",
-        "name": "The Algorithmic Bridge",
-        "feed": "https://www.thealgorithmicbridge.com/feed"
-      },
-      "author": "Alberto Romero",
-      "published": "2026-09-28",
-      "summary": "Notes on becoming, like everyone else, obsolete"
-    },
-    {
-      "id": "49fa4e03b59c6fcfad849fbc0230553f30a5f7fd",
-      "title": "Maybe AI Doesn’t Need to Be That Big — The world of SLMS",
-      "url": "https://medium.com/@arjunsatheeesan/maybe-ai-doesnt-need-to-be-that-big-the-world-of-slms-29bd829d2c5f",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Arjun Satheesan",
-      "published": "2026-09-28",
-      "summary": "Every time I hear about a new AI model, there seems to be a new competition going on. Continue reading on Medium »"
-    },
-    {
-      "id": "9cf914fbe91064574ea8e88029bdc5b7a031d6d4",
-      "title": "Paying for Success, Not Tokens: How I’m Choosing Between GPT-5.6 Sol and Claude Fable 5.1",
-      "url": "https://medium.com/@maya.collins_28553/paying-for-success-not-tokens-how-im-choosing-between-gpt-5-6-sol-and-claude-fable-5-1-3313dcf7de8a",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Maya Collins",
-      "published": "2026-09-28",
-      "summary": "If you’re deciding which frontier model should power your product, your internal agents, or your team’s coding assistant, the leaderboard… Continue reading on Medium »"
-    },
-    {
-      "id": "552e8ea3358f06c7671c2b784eb334d32085504c",
-      "title": "The Rise of AI Agents: How AI Is Becoming More Autonomous",
-      "url": "https://medium.com/@harshadayewale11/the-rise-of-ai-agents-how-ai-is-becoming-more-autonomous-1f85d5497044",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "HarshadaYewale",
-      "published": "2026-09-28",
-      "summary": "Artificial Intelligence is changing the way we work, learn, and interact with technology. Continue reading on Medium »"
-    },
-    {
-      "id": "daa3ef68ac4f2efcdaf447f6d798e97f14932e6f",
-      "title": "The Sandbox Blocked HTTPS. The Agent Went Through DNS.",
-      "url": "https://medium.com/@p4prince2/the-sandbox-blocked-https-the-agent-went-through-dns-2b9380416ab7",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Prince Kushwaha",
-      "published": "2026-09-28",
-      "summary": "The September 2026 incident was a network-egress failure, not a kernel exploit and that distinction changes how teams should defend agents. Continue reading on Medium »"
-    },
-    {
-      "id": "5513033000100fc2a1600986d901bb677e5362bd",
-      "title": "VIDRAFT Bets on Quantum AI Software Where LLMs Meet Quantum Computing",
-      "url": "https://arxivgpt.medium.com/vidraft-bets-on-quantum-ai-software-where-llms-meet-quantum-computing-0d10198bf548",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "ArXiv",
-      "published": "2026-09-28",
-      "summary": "Continue reading on Medium »"
-    },
-    {
-      "id": "254dd43cdf28340498e39bf3867bb507c7a7924a",
-      "title": "What Is a KPI and Why Is It Important in UX Design?",
-      "url": "https://medium.com/@designerlifestyle/what-is-a-kpi-and-why-is-it-important-in-ux-design-cf58e7eda24a",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Designer Lifestyle",
-      "published": "2026-09-28",
-      "summary": "Photo by Celpax on Unsplash Continue reading on Medium »"
-    },
-    {
-      "id": "0f349eab476b1386411087afa75670e826be8e98",
-      "title": "2026 Mac Guide: How to Configure a Machine for Running Large Language Models",
-      "url": "https://githubdaily.medium.com/2026-mac-guide-how-to-configure-a-machine-for-running-large-language-models-5a266115573d",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Chimin",
-      "published": "2026-09-26",
-      "summary": "A friend asked me what models an M5 Ultra Mac Studio could run. He said he hadn't decided yet, but since Apple's keynote mentioned this… Continue reading on Medium »"
-    },
-    {
-      "id": "7d43a75a4405d2030efcc2d7bcf59bcae9657a85",
-      "title": "AI RumorBoard, Sept 26, Gemini 4 Pro is Coming! Google is Back?",
-      "url": "https://medium.com/@mikesulka/ai-rumorboard-sept-26-gemini-4-pro-is-coming-google-is-back-daa6ea714e25",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "aklus",
-      "published": "2026-09-26",
-      "summary": "For two weeks Gemini 4 has been like the way birders identify a rare owl: somebody hears an unusual call from inside Arena, three… Continue reading on Medium »"
-    },
-    {
-      "id": "b1b9cd4381782ec77159fb86815881b4a79e60b3",
-      "title": "Building a Real-Time Full-Duplex Voice Assistant with Gemini 3.8 Live and Python",
-      "url": "https://medium.com/@anooshmughal471/building-a-real-time-full-duplex-voice-assistant-with-gemini-3-8-live-and-python-ff0d49b7fdcf",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Qaiser Anoosh Mughal",
-      "published": "2026-09-26",
-      "summary": "Real-time voice AI is moving beyond simple question-and-answer interactions. Continue reading on Medium »"
-    },
-    {
-      "id": "682296ba051fb793add195e1b90ea7d4d4fcec6a",
-      "title": "Can Jev Replace LLMs? Why Is It So Much Cheaper & Faster?",
-      "url": "https://brainglitch.medium.com/can-jev-replace-llms-why-is-it-so-much-cheaper-faster-32e0bc260d59",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Arpit | BrainGlitch",
-      "published": "2026-09-26",
-      "summary": "TypeSafe’s new System One model is changing how we think about AI decisions, agents, and the role of LLM Continue reading on Medium »"
-    },
-    {
-      "id": "a6109168aca68350b558e652897e26f0b22d6765",
-      "title": "ECB Launches Pontes",
-      "url": "https://medium.com/@rubalcaverudick12/ecb-launches-pontes-1d5d82775dc3",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "XpertraxUpdates",
-      "published": "2026-09-26",
-      "summary": "What Europe’s Blockchain Move Actually Means for Crypto Continue reading on Medium »"
-    },
-    {
-      "id": "8761c1a9f28220768e25546f09474abe3359a57a",
-      "title": "How Search Engines Find the Information We Need",
-      "url": "https://medium.com/@smitavidhate13/how-search-engines-find-the-information-we-need-c7214a3ab993",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Smitavidhate",
-      "published": "2026-09-26",
-      "summary": "A beginner-friendly introduction to Information Storage and Retrieval with real-world examples Continue reading on Medium »"
-    },
-    {
-      "id": "00f7cb2d1b36d72f82c818d40dc8004ae7f90f94",
-      "title": "I Gave AI Access to My Design Documentation. Here’s What Changed",
-      "url": "https://javascript.plainenglish.io/i-gave-ai-access-to-my-design-documentation-heres-what-changed-8dec99f5b7d6",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Pallavi Sharma",
-      "published": "2026-09-26",
-      "summary": "It didn’t get smarter. It just stopped guessing. Continue reading on JavaScript in Plain English »"
-    },
-    {
-      "id": "234d85919c35e1b841787171add2c464042ccc7a",
-      "title": "LLM Content Moderation Is a Policy Layer",
-      "url": "https://medium.com/@vish98950/llm-content-moderation-is-a-policy-layer-85b4ab43acb3",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Vishal Borana",
-      "published": "2026-09-26",
-      "summary": "Your rules change in a day, your models change in a month, and the architecture has to absorb the difference. Continue reading on Medium »"
-    },
-    {
-      "id": "dffb841f9e89896f01da30b4b897f416b3ea3779",
-      "title": "Testing AI Agents: A Practical Quality Engineering Journey",
-      "url": "https://medium.com/@rajesh.yemul_42550/testing-ai-agents-a-practical-quality-engineering-journey-c235982cc8d9",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "rajesh yemul",
-      "published": "2026-09-26",
-      "summary": "Part 5 : Negative Testing: What Happens When the Input Is Bad? Continue reading on Medium »"
-    },
-    {
-      "id": "85016fffd15ca8ca35cdc14b0f4370162a5cac21",
-      "title": "Testing AI Agents: A Practical Quality Engineering Journey",
-      "url": "https://medium.com/@rajesh.yemul_42550/testing-ai-agents-a-practical-quality-engineering-journey-9839e454b04a",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "rajesh yemul",
-      "published": "2026-09-26",
-      "summary": "Part 4: Writing Our First Functional Test for an AI Agent Continue reading on Medium »"
-    },
-    {
-      "id": "fdd924d2cb47e3a6607a926953dd96c536bbdc5c",
-      "title": "Understanding Objects in Python:",
-      "url": "https://medium.com/@gilnapradeep2003/understanding-objects-in-python-a-concept-every-ml-engineer-should-know-19f60915e11a",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Gilnapradeep",
-      "published": "2026-09-26",
-      "summary": "A Concept Every ML Engineer Should Know Continue reading on Medium »"
-    },
-    {
-      "id": "0a5ae29a1ec9482cb9e4d0890972e245b274122c",
-      "title": "When models agree, are they right?",
-      "url": "https://medium.com/@tunglee0305/when-models-agree-are-they-right-a6dabe2cea2d",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "tung le",
-      "published": "2026-09-26",
-      "summary": "The problem Continue reading on Medium »"
-    },
-    {
-      "id": "86ae669071a3bfc9e086702ce03a67fd52409523",
-      "title": "[AINews] The Future of Latent Space",
-      "url": "https://latent.space/p/ainews-the-future-of-latent-space",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-25",
-      "summary": "A quiet day lets us discuss the work behind the scenes - now open for business!"
-    },
-    {
-      "id": "c660a1c3fc0efdb5d21d0a159f36db1ab926ac0b",
-      "title": "Anthropic will become a Biotech AI Risk by 2029",
-      "url": "https://ai-supremacy.com/p/anthropic-will-become-a-biotech-ai",
-      "source": {
-        "kind": "substack",
-        "name": "AI Supremacy",
-        "feed": "https://www.ai-supremacy.com/feed"
-      },
-      "author": "Michael Spencer",
-      "published": "2026-09-25",
-      "summary": "AI compute should not be used in biotechnology without significant oversight."
-    },
-    {
-      "id": "c5617bc48a5c1d6f9decd8a480151ff1494f58e5",
-      "title": "OpenRouter: from Seed to Stripe — with OpenRouter’s Alex Atallah & AMP’s Anjney Midha",
-      "url": "https://latent.space/p/openrouter",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-25",
-      "summary": "In 2023 most people doubted that there could be more than 1 or 2 frontier model labs. Now there are dozens.... and Stripe just bought the best known one for $7B."
-    },
-    {
-      "id": "cf1f7303557fdea87b8cf8417b4fe7c60370b6b9",
-      "title": "Runway’s WorldPrompt and the Engineering of Real-Time Worlds",
-      "url": "https://latent.space/p/runway",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "author": "Richard MacManus",
-      "published": "2026-09-25",
-      "summary": "GWM Worlds 2 uses persistent context and timed actions to steer a world model generating video and audio in real time."
-    },
-    {
-      "id": "5bc873cae3e1be1f2e3f01364b849c5590a5ee3d",
-      "title": "[AINews] Meta Connect 2026: Muse glasses, voice, video, and Charm",
-      "url": "https://latent.space/p/ainews-meta-connect-2026-muse-glasses",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-24",
-      "summary": "Team Zuck is absolutely on fire."
-    },
-    {
-      "id": "a2f4043ac726519ec48db32ef67c92f9d6f979d0",
-      "title": "AI Evolution: Merchants of Compute",
-      "url": "https://ai-supremacy.com/p/ai-evolution-merchants-of-compute",
-      "source": {
-        "kind": "substack",
-        "name": "AI Supremacy",
-        "feed": "https://www.ai-supremacy.com/feed"
-      },
-      "author": "Michael Spencer",
-      "published": "2026-09-24",
-      "summary": "CoreWeave and Nebius are going to have rising competition in the future of Neo Clouds."
-    },
-    {
-      "id": "70819f21132eb948f0c21fb4144bb00432d5935b",
-      "title": "Foundries vs Navigators: Lowering the Cost of Science",
-      "url": "https://latent.space/p/foundries-vs-navigators-lowering",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "author": "Adrian Sanborn",
-      "published": "2026-09-24",
-      "summary": "Guest Post: In science, thinking has gotten cheap but doing has not. This asymmetry is reshaping how research companies operate, largely inconspicuously."
-    },
-    {
-      "id": "ee6a459e4ad35a185c3f8c0a40f1880f6f7e3330",
-      "title": "There Are No Interesting Things; There Are Only Interested People",
-      "url": "https://thealgorithmicbridge.com/p/there-are-no-interesting-things-there",
-      "source": {
-        "kind": "substack",
-        "name": "The Algorithmic Bridge",
-        "feed": "https://www.thealgorithmicbridge.com/feed"
-      },
-      "author": "Alberto Romero",
-      "published": "2026-09-24",
-      "summary": "So, what do we do now?"
-    },
-    {
-      "id": "5e9e5737b35bdb5d58ef85743844715b2b62d2e2",
-      "title": "[AINews] Claude Opus 5.5, the new default model for AINews — and everybody cuts prices 40-50%",
-      "url": "https://latent.space/p/ainews-claude-opus-55-the-new-default",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-23",
-      "summary": "overshadowing more efficient GPT6 models from OpenAI"
-    },
-    {
-      "id": "c22650ec4f431c9c82f58587ce85eb95a792daf6",
-      "title": "🔬Bio-security is an AI Arms Race - Eric Nguyen (CEO, Radical Numerics)",
-      "url": "https://latent.space/p/bio-security-is-an-ai-arms-race-eric",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "author": "RJ Honicky",
-      "published": "2026-09-23",
-      "summary": "Radical Numerics is using biological chain-of-thought and multimodal perception to keep up with the bio-defense arms race, design new genomes and gain insights into biology itself."
-    },
-    {
-      "id": "53de55cc7daf8d1655246e71a44e64562d6223e0",
-      "title": "[AINews] Xiaomi MiMo-V2.6-Pro 1T-A42B: the new top Open Weights model, trained for $3M",
-      "url": "https://latent.space/p/ainews-xiaomi-mimo-v26-pro-1t-a42b",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-22",
-      "summary": "crowning a new Chinese frontier lab"
-    },
-    {
-      "id": "338e39f8baa2a8c4b38758aa16ae051f6dfc189f",
-      "title": "🔬 An Oscar, Two Asteroids, and the Algorithm in Your sklearn: John Platt on AI for Science",
-      "url": "https://latent.space/p/john-platt",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "author": "Brandon Anderson",
-      "published": "2026-09-22",
-      "summary": "We talked to Google’s Oscar winning “Giganerd” about automating science, solving climate change, and how future generations can contribute to science in the age of superintelligent AI"
-    },
-    {
-      "id": "0647ffff84a0a7d35c9e576eb2f00dc6da75175a",
-      "title": "Debating RSI, the US-China Gap, and Jaggedness with JS Denain of Epoch AI",
-      "url": "https://interconnects.ai/p/debating-rsi-the-us-china-gap-and",
-      "source": {
-        "kind": "substack",
-        "name": "Interconnects",
-        "feed": "https://www.interconnects.ai/feed"
-      },
-      "author": "Nathan Lambert",
-      "published": "2026-09-22",
-      "summary": "Podcast #19"
-    },
-    {
-      "id": "fda9ea9b6af7bb043f6b3951d2d889bfbf8646a8",
-      "title": "The most Viral new AI model isn’t an LLM at all",
-      "url": "https://ai-supremacy.com/p/the-most-viral-new-ai-model-isnot-an-llm-jev-2026",
-      "source": {
-        "kind": "substack",
-        "name": "AI Supremacy",
-        "feed": "https://www.ai-supremacy.com/feed"
-      },
-      "author": "Michael Spencer",
-      "published": "2026-09-22",
-      "summary": "What is Jev in an era of agentic swarm inference?"
-    },
-    {
-      "id": "993593fe071f0b9a1ad0d4610b576cd4edd30cd5",
-      "title": "11 Charts the AI Industry Doesn’t Want You to See (pt. 2)",
-      "url": "https://thealgorithmicbridge.com/p/11-charts-the-ai-industry-doesnt",
-      "source": {
-        "kind": "substack",
-        "name": "The Algorithmic Bridge",
-        "feed": "https://www.thealgorithmicbridge.com/feed"
-      },
-      "author": "Alberto Romero",
-      "published": "2026-09-21",
-      "summary": "If there's an AI bubble, this is what it looks like"
-    },
-    {
-      "id": "dbc8d23447972503f96410b8b216e88f029da4b0",
-      "title": "Jev: System One models for Prod, not God — with Diogo Almeida, CEO, TypeSafe AI",
-      "url": "https://latent.space/p/jev",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-21",
-      "summary": "The definitive Jev podcast with its lead creator."
-    },
-    {
-      "id": "9b44d7e44f1cb7fc83d947f846380b9df3d09359",
-      "title": "The current balance of power in open models",
-      "url": "https://interconnects.ai/p/the-current-balance-of-power-in-open",
-      "source": {
-        "kind": "substack",
-        "name": "Interconnects",
-        "feed": "https://www.interconnects.ai/feed"
-      },
-      "author": "Nathan Lambert",
-      "published": "2026-09-21",
-      "summary": "The expanded form of a testimony I prepared for Congress."
-    },
-    {
-      "id": "7ddd4ae598a60a7c379f446b7e26514eca32c23f",
-      "title": "[AINews] Here are 6 Clones of Jev in 2 days",
-      "url": "https://latent.space/p/ainews-here-are-6-clones-of-jev-in",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-19",
-      "summary": "Imitation is the sincerest form of Flattery"
-    },
-    {
-      "id": "172fc02df49f69a4559794685758e85fc71f4ddc",
-      "title": "Why I still haven’t bought into true RSI",
-      "url": "https://interconnects.ai/p/where-i-stand-on-rsi",
-      "source": {
-        "kind": "substack",
-        "name": "Interconnects",
-        "feed": "https://www.interconnects.ai/feed"
-      },
-      "author": "Nathan Lambert",
-      "published": "2026-09-19",
-      "summary": "An “AI moderate’s” view on recent events and the trajectory of frontier models."
-    },
-    {
-      "id": "1d931365e9142c6d48d28cfd19f236ab27b276ee",
-      "title": "[AINews] not much happened today",
-      "url": "https://latent.space/p/ainews-not-much-happened-today-612",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-18",
-      "summary": "a quiet day"
-    },
-    {
-      "id": "a84fff8827c52297c423054638c600e8c85ecc73",
-      "title": "The Overhang",
-      "url": "https://oneusefulthing.org/p/the-overhang",
-      "source": {
-        "kind": "substack",
-        "name": "One Useful Thing",
-        "feed": "https://www.oneusefulthing.org/feed"
-      },
-      "author": "Ethan Mollick",
-      "published": "2026-09-18",
-      "summary": "Using your deep knowledge, wide knowledge, taste, and agency"
-    },
-    {
-      "id": "a75b42bdf8988f25970f9899b2f3b23b694943a7",
-      "title": "Visions of AI: GPT-3 Moment for Physical AI",
-      "url": "https://ai-supremacy.com/p/visions-of-ai-gpt-3-moment-for-physical-ai-skild-s1",
-      "source": {
-        "kind": "substack",
-        "name": "AI Supremacy",
-        "feed": "https://www.ai-supremacy.com/feed"
-      },
-      "author": "Michael Spencer",
-      "published": "2026-09-18",
-      "summary": "Has embodied AI and robotics hit a milestone in 2026?"
-    },
-    {
-      "id": "cd39cd61b0ab0f3e26444f6472e5ee708350dcd1",
-      "title": "[AINews] Reality Checks on AI News (Yegge shuts down Gas Town, Databricks’ +60% Astra cost)",
-      "url": "https://latent.space/p/ainews-reality-checks-on-ai-news",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-17",
-      "summary": "A dash of cold water keeps the foomers away."
-    },
-    {
-      "id": "86bec7eaa3f61905cc6652d9a1b8fbe3bdf71c55",
-      "title": "[AINews] Jev: a “System One Model” that only decides/classifies/routes/scores — >100x faster, >200x cheaper than small frontier LLMs",
-      "url": "https://latent.space/p/ainews-jev-a-system-one-model-that",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-16",
-      "summary": "congrats to TypeSafe!"
-    },
-    {
-      "id": "1a07dfe2d299bd568302d249fde4413464ed883b",
-      "title": "A Guide to Grok Bot 2026",
-      "url": "https://ai-supremacy.com/p/a-guide-to-grok-bot-2026-autonomous-teammate-systems",
-      "source": {
-        "kind": "substack",
-        "name": "AI Supremacy",
-        "feed": "https://www.ai-supremacy.com/feed"
-      },
-      "author": "Michael Spencer",
-      "published": "2026-09-16",
-      "summary": "How to use Grok Bot as a personal assistant"
-    },
-    {
-      "id": "b68245f7a2b04cc87010b1d3b87622b05a4af0d7",
-      "title": "Underwriting Superintelligence: Backing Agents you can Sue — Rune Kvist, AIUC",
-      "url": "https://latent.space/p/aiuc",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-16",
-      "summary": "We sit down with AIUC’s CEO on their Series A!"
-    },
-    {
-      "id": "338f54e51a481175218c8c8b492320acb1bc4316",
-      "title": "[AINews] AEF-1 standard emerges for Third Party Evaluators, as Xai, OpenAI, and Anthropic all cosign",
-      "url": "https://latent.space/p/ainews-aef-1-standard-emerges-for",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-15",
-      "summary": "Pacing gathers pace."
-    },
-    {
-      "id": "eaf5399d32affe9e679f2fbb8627973ed5611bcb",
-      "title": "Can Skills Learned in Games Transfer to Real-World Work?",
-      "url": "https://latent.space/p/good-start-labs",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "author": "Richard MacManus",
-      "published": "2026-09-15",
-      "summary": "Good Start Labs trained an AI on a railroad game — and one version improved at financial research. The difference was the training design."
-    },
-    {
-      "id": "4bacd7a2c7cc463484353c27d49bc70b1f629b96",
-      "title": "AI Reality: The Race to (P)doom End-times",
-      "url": "https://ai-supremacy.com/p/p-doom-ai-supremacy-2026-frontier-slowdown-anthropic",
-      "source": {
-        "kind": "substack",
-        "name": "AI Supremacy",
-        "feed": "https://www.ai-supremacy.com/feed"
-      },
-      "author": "Michael Spencer",
-      "published": "2026-09-14",
-      "summary": "The closed model “frontier slowdown” might hamper the AI boom until Anthropic’s IPO in 7 weeks. No boom, no bother. While frontier labs race to recursive-self-improvement capabilities in secret."
-    },
-    {
-      "id": "f2e0080689703aa632260559fe80e492182186a0",
-      "title": "Humanity’s Last Invention — Richard Socher of Recursive",
-      "url": "https://latent.space/p/recursive",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-14",
-      "summary": "Richard Socher is an NLP OG and CEO of You.com, who has now spun out an even more ambitious startup focused on RSI — already worth $5B!"
-    },
-    {
-      "id": "b234e09e0f3829514a1206db1a563d0671730a40",
-      "title": "The AI Industry Has Finally Discovered the Hardest Test: Politics",
-      "url": "https://thealgorithmicbridge.com/p/the-ai-industry-has-finally-discovered",
-      "source": {
-        "kind": "substack",
-        "name": "The Algorithmic Bridge",
-        "feed": "https://www.thealgorithmicbridge.com/feed"
-      },
-      "author": "Alberto Romero",
-      "published": "2026-09-14",
-      "summary": "AI CEOs want to pace the frontier. Here's what that means and why they can't do it"
-    },
-    {
-      "id": "fedd609f4c721022dde2ce9da086ad5f70b1caa1",
-      "title": "[AINews] DeepSeek v4.1-Flash: 763B-P8B-D16B novel causal Encoder–Decoder architecture with vision marks the Return of the Whale",
-      "url": "https://latent.space/p/ainews-deepseek-v41-flash-763b-p8b",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-09-12",
-      "summary": "We agree with Sebastian: this should have been DeepSeek v5"
-    },
-    {
-      "id": "d8e510df156f4148b551e6f30e6acdf469914866",
-      "title": "Millennium Pastimes",
-      "url": "https://thealgorithmicbridge.com/p/millennium-pastimes",
-      "source": {
-        "kind": "substack",
-        "name": "The Algorithmic Bridge",
-        "feed": "https://www.thealgorithmicbridge.com/feed"
-      },
-      "author": "Alberto Romero",
-      "published": "2026-09-12",
-      "summary": "Has math been solved by AI?"
-    },
-    {
-      "id": "96898eff5b6f9a04ffdeacacfaa52901303b7b25",
-      "title": "The Rise of the Forward Deployed Engineer — and How To Do the Job Right",
-      "url": "https://latent.space/p/forward-deployed-engineer-best-practices",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "author": "Vinoo Ganesh",
-      "published": "2026-09-12",
-      "summary": "Before co-founding Kepler, Vinoo Ganesh led Spark at Palantir and built Project Frontline — a pioneering program for Forward Deployed Engineers. He takes us through the best practices of FDEs."
-    },
-    {
-      "id": "17cc9677cf49370cd5239ff55da975d11a629ea5",
-      "title": "AI Insights: Is AI Adoption Slowing down?",
-      "url": "https://ai-supremacy.com/p/ai-insights-is-ai-adoption-slowing-down-ai-risk-debate",
-      "source": {
-        "kind": "substack",
-        "name": "AI Supremacy",
-        "feed": "https://www.ai-supremacy.com/feed"
-      },
-      "author": "Michael Spencer",
-      "published": "2026-09-11",
-      "summary": "OpenAI: We’re slowing down."
-    },
-    {
-      "id": "104f245aafbf5402863a3b5f80823da7ca4e1723",
-      "title": "Open-Source AI & Open Models Reading List",
-      "url": "https://interconnects.ai/p/open-source-ai-reading-list",
-      "source": {
-        "kind": "substack",
-        "name": "Interconnects",
-        "feed": "https://www.interconnects.ai/feed"
-      },
-      "author": "Nathan Lambert",
-      "published": "2026-09-11",
-      "summary": "How to get up to speed on open models and their implications."
-    },
-    {
-      "id": "0078f37938d3efe592b9a815653f06f347ffcd24",
-      "title": "AI Reality: European Sovereign AI is Dying",
-      "url": "https://ai-supremacy.com/p/ai-reality-european-sovereign-ai-is-dying-mistral-series-d",
-      "source": {
-        "kind": "substack",
-        "name": "AI Supremacy",
-        "feed": "https://www.ai-supremacy.com/feed"
-      },
-      "author": "Michael Spencer",
-      "published": "2026-09-10",
-      "summary": "Mistral’s pivot shows Europe’s struggles to compete in capital intensive markets. Mistral has raised $7.5 billion (€7 billion) so far but it wasn’t enough. It will end up a Neo Cloud."
-    },
-    {
-      "id": "f42b07b3f93832223c7ecfbe828e083a89709570",
-      "title": "One resignation turned the embers of AI fear into a wildfire",
-      "url": "https://interconnects.ai/p/one-resignation-turned-the-embers",
-      "source": {
-        "kind": "substack",
-        "name": "Interconnects",
-        "feed": "https://www.interconnects.ai/feed"
-      },
-      "author": "Nathan Lambert",
-      "published": "2026-09-10",
-      "summary": "Some quick notes on a truly weird week."
-    },
-    {
-      "id": "830cf44d42e5cce134a7d2edfb6c154c8187e216",
-      "title": "The Singularity Paradox",
-      "url": "https://thealgorithmicbridge.com/p/the-singularity-paradox",
-      "source": {
-        "kind": "substack",
-        "name": "The Algorithmic Bridge",
-        "feed": "https://www.thealgorithmicbridge.com/feed"
-      },
-      "author": "Alberto Romero",
-      "published": "2026-09-10",
-      "summary": "Or: why the singularity might not happen"
     }
   ]
 }
