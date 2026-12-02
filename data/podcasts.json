@@ -1,9 +1,24 @@
 {
   "schemaVersion": "boardless-stream/1",
   "stream": "podcasts",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "windowDays": 60,
   "items": [
+    {
+      "id": "1eb51accd6476effa6c4eff2d538b7463000594a",
+      "title": "How A.I. Is Transforming Mathematics",
+      "url": "https://nytimes.com/column/hard-fork",
+      "source": {
+        "kind": "rss",
+        "name": "Hard Fork",
+        "feed": "https://feeds.simplecast.com/l2i9YnTd"
+      },
+      "author": "hardfork@nytimes.com (The New York Times)",
+      "published": "2026-11-27",
+      "summary": "Terence Tao is one of the world’s leading mathematicians, and is watching — along with the rest of us — as artificial intelligence transforms his field. He joins Max this week to explain what he’s been seeing. An interview with the mathematician Terence Tao, a Fields Medal winne…",
+      "show": "Hard Fork",
+      "durationSec": 2270
+    },
     {
       "id": "7adef1ab4e31752d10dcd625266387c499a878c4",
       "title": "Humans in a Post-Human World",

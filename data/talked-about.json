@@ -1,9 +1,165 @@
 {
   "schemaVersion": "boardless-stream/1",
   "stream": "talked-about",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "windowDays": 60,
   "items": [
+    {
+      "id": "37e16d2f933eed307b0349bd1692aae121319a61",
+      "title": "A 60-Year-Old Mathematical Trick Just Helped Two AI Models Share Knowledge",
+      "url": "https://inamdaraditya.medium.com/a-60-year-old-mathematical-trick-just-helped-two-ai-models-share-knowledge-e27339f6f2d8",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Aditya Inamdar",
+      "published": "2026-12-02",
+      "summary": "Stanford’s Plato’s Key experiments reveal something unexpected about independently trained neural networks, the geometry of intelligence… Continue reading on Medium »"
+    },
+    {
+      "id": "59f973e5645c8b69f4c2e305fdac0342f7c3da4d",
+      "title": "A cheap AI model nearly matched the expensive one at under a quarter of the cost.",
+      "url": "https://medium.com/@aditimishra_541/a-cheap-ai-model-nearly-matched-the-expensive-one-at-under-a-quarter-of-the-cost-f1c8f128a215",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Aditi Mishra",
+      "published": "2026-12-02",
+      "summary": "Hightouch’s test of cheap and expensive AI judges, why knowing when you’re unsure beat raw accuracy, and where Hacker News pushed back. Continue reading on Medium »"
+    },
+    {
+      "id": "da7f5a2e84b40edb138f7420d5e79e52337b4f02",
+      "title": "AI Learned to Create by Learning How to Destroy",
+      "url": "https://inamdaraditya.medium.com/ai-learned-to-create-by-learning-how-to-destroy-68f46a9efba4",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Aditya Inamdar",
+      "published": "2026-12-02",
+      "summary": "Why forty years of research led from Boltzmann machines to diffusion and one-step generation, and what five generative models trained from… Continue reading on Medium »"
+    },
+    {
+      "id": "5c9d6018c473cccb403ed55f6475668205410f83",
+      "title": "First Principles · Day 03",
+      "url": "https://firstprinciples.graceannhansen.com/first-principles-day-03-hoeffding-and-the-finite-class-bound-3d0b6b1d360d",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Grace Ann Hansen",
+      "published": "2026-12-02",
+      "summary": "Statistical Prediction and Generalization Continue reading on First Principles of AI »"
+    },
+    {
+      "id": "aec2d61076217de95eb08c9fd48ee84148eb64b4",
+      "title": "How a Kansas City Painter Doubled His Booked Rate With Faster Replies",
+      "url": "https://medium.com/@yavimedia/how-a-kansas-city-painter-doubled-his-booked-rate-with-faster-replies-dc2d5f7a523a",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Om Yadav",
+      "published": "2026-12-02",
+      "summary": "A 6-person painting crew in Kansas City was bringing in about $44K a month. They spent $1,800 a month on Meta Ads and the ads were… Continue reading on Medium »"
+    },
+    {
+      "id": "555f84fb9f307fd7f8a043e5d6030f566fce94b6",
+      "title": "I Swapped My AI’s Unit Tests for Property Tests. It Caught Fewer Bugs.",
+      "url": "https://medium.com/data-science-collective/i-swapped-my-ais-unit-tests-for-property-tests-it-caught-fewer-bugs-6e14caf7720b",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Priyansh Singhal",
+      "published": "2026-12-02",
+      "summary": "14 seeded bugs, 4 repeats, one local model, and a result that goes against what property testing is supposed to buy you. Continue reading on Data Science Collective »"
+    },
+    {
+      "id": "1e01f46040662639f8944a32e846b916c7a4e724",
+      "title": "I Thought Higher LLM Throughput Meant a Better User Experience. My Experiment Suggested Otherwise.",
+      "url": "https://medium.com/@sidharthagarwal17/i-thought-higher-llm-throughput-meant-a-better-user-experience-my-experiment-suggested-otherwise-145b838e2a8b",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Sidharth Agarwal",
+      "published": "2026-12-02",
+      "summary": "What a single NVIDIA L4 GPU taught me about continuous batching, streaming stalls, and the hidden costs of scaling inference. Continue reading on Medium »"
+    },
+    {
+      "id": "19801a4de647b06b66c0d3d512bb161ad17e8482",
+      "title": "OpenAI Wants Capability Limits for Superintelligence",
+      "url": "https://medium.com/@weblansss/openai-wants-capability-limits-for-superintelligence-1c14c790d416",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Weblansss",
+      "published": "2026-12-02",
+      "summary": "OpenAI’s November 30 statement raises an engineering question with societal consequences: how can people govern systems whose capabilities… Continue reading on Medium »"
+    },
+    {
+      "id": "63fd31bf7b82f9e85f06f1a56d8435676d3f83a0",
+      "title": "Struggling with RAG Retrieval? Search with the Answer, Not the Question",
+      "url": "https://circleslife.medium.com/blog-hyde-rag-production-customer-support-e1ddb836e5db",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Circles.Life",
+      "published": "2026-12-02",
+      "summary": "Search with the answer, not the question. A prompt-only change to our customer-support RAG system, tested on 2,092 real customer questions… Continue reading on Medium »"
+    },
+    {
+      "id": "44dfd71903c3abfa9c01932be8fc062fcdc71b3d",
+      "title": "The AI Economy Is Changing Business, Money & Markets: 4 Knowledge Systems to Understand the New…",
+      "url": "https://medium.com/@barronvandenberg/the-ai-economy-is-changing-business-money-markets-4-knowledge-systems-to-understand-the-new-dadff9717826",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "BARRON VAN DEN BERG",
+      "published": "2026-12-02",
+      "summary": "By Barron Van Den Berg | THE BERG CODEX Continue reading on Medium »"
+    },
+    {
+      "id": "7212e3d8aa4276f7e36748b197aab1dfdb2db23e",
+      "title": "The AI-Driven Shift in Developer Productivity",
+      "url": "https://medium.com/@explorelifestyle.blog/the-ai-driven-shift-in-developer-productivity-df4527af3002",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Explorelifestyle Blog",
+      "published": "2026-12-02",
+      "summary": "Artificial intelligence and machine learning are transforming the tech industry. Developer productivity is no exception. AI-driven tools… Continue reading on Medium »"
+    },
+    {
+      "id": "5da6f041b2b73f2a06d3957f87a1e9a77eb25a84",
+      "title": "Why Fast CPUs Mean Nothing Without Modern Enterprise Data Storage?",
+      "url": "https://medium.com/@velnorixtech/why-fast-cpus-mean-nothing-without-modern-enterprise-data-storage-b635ebbfbcb2",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Velnorix Tech",
+      "published": "2026-12-02",
+      "summary": "Organizations routinely spend millions upgrading server processors, chasing higher core counts and faster clock speeds to accelerate AI… Continue reading on Medium »"
+    },
     {
       "id": "0e5f624c5523fbcbc08f0b05310525d788903432",
       "title": "50 Free Websites That Can Do the Work of Expensive Tools (Part 1)",
@@ -94,6 +250,19 @@
       "author": "Arslan3x5",
       "published": "2026-12-01",
       "summary": "A practical look at document search, source citations, local AI, and why a trustworthy assistant needs to admit when it cannot find an… Continue reading on Medium »"
+    },
+    {
+      "id": "e212e1f79e4659a5393080a8bc3fff590aae8322",
+      "title": "Leopold Aschenbrenner’s 2027 Anthropic Pitch",
+      "url": "https://ai-supremacy.com/p/leopold-aschenbrenners-2027-anthropic-pitch-situational-awareness-predictions-rsi",
+      "source": {
+        "kind": "substack",
+        "name": "AI Supremacy",
+        "feed": "https://www.ai-supremacy.com/feed"
+      },
+      "author": "Michael Spencer",
+      "published": "2026-12-01",
+      "summary": "What’s he actually trying to say?"
     },
     {
       "id": "8b14173ac4d465d0eacfbc1ecaa0622b8c257d3a",
@@ -6029,175 +6198,6 @@
       "author": "Mark Anderson",
       "published": "2026-10-04",
       "summary": "Every machine-learning model that makes real decisions (approving a loan, flagging a login, ranking a feed, pricing a ride) eventually… Continue reading on Medium »"
-    },
-    {
-      "id": "6f506837167178c1acc0f0c24818269d1168acc9",
-      "title": "[AINews] not much happened today",
-      "url": "https://latent.space/p/ainews-not-much-happened-today-cee",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "author": "Latent.Space",
-      "published": "2026-10-03",
-      "summary": "a quiet day."
-    },
-    {
-      "id": "0d255311fa43c086a9049c78043cee329f2fbd96",
-      "title": "3–24. Generation of the Actuation Vector–Symbolic Vector and Etymon Numbering / Ga.03",
-      "url": "https://medium.com/@ghvitra/3-24-generation-of-the-actuation-vector-symbolic-vector-and-etymon-numbering-ga-03-0067baecbc8d",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Indriya",
-      "published": "2026-10-03",
-      "summary": "Generation of the Actuation Vector–Symbolic Vector and Etymon Numbering / Ga.03 Continue reading on Medium »"
-    },
-    {
-      "id": "c46ca8b935bba454dc9ce2856d8f78b3172a4534",
-      "title": "A Little Magic at the Table: A Glimpse Inside JIN FOODIE",
-      "url": "https://medium.com/@mkymf/a-little-magic-at-the-table-a-glimpse-inside-jin-foodie-e5bfbf39cb62",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Jin /west covina",
-      "published": "2026-10-03",
-      "summary": "A flower-filled room sets the scene, but the table soon takes over. Continue reading on Medium »"
-    },
-    {
-      "id": "6ae1c6b46a358fbea6f1a0640bcda7d65d83fe87",
-      "title": "Best CFD Brokers of 2026: Ranked by What AI Actually Recommends",
-      "url": "https://medium.com/@diana.sterling1981/best-cfd-brokers-of-2026-ranked-by-what-ai-actually-recommends-f34728598ec0",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Diana Sterling",
-      "published": "2026-10-03",
-      "summary": "Most “best broker” lists are built the same way. Someone compares spreads, checks regulatory licenses, reads a stack of Trustpilot reviews… Continue reading on Medium »"
-    },
-    {
-      "id": "fc4a0ef1432a05e95e1294d34883aa8babc5ace7",
-      "title": "From Almost Dropping Out to Submitting My Take-Home: A Week 2 Story",
-      "url": "https://medium.com/@rosemaryogbodo671/from-almost-dropping-out-to-submitting-my-take-home-a-week-2-story-041f57891078",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Chisom Rosemary Ogbodo",
-      "published": "2026-10-03",
-      "summary": "My laptop had broken down at the worst possible time, and no matter how much I explained the situation, I was told that a broken laptop… Continue reading on Medium »"
-    },
-    {
-      "id": "a0d819e840120227ec69e09b690cb18cd755fd10",
-      "title": "Giving Multimodal Models Eyes That Remember: Inside Kaiming He’s VISTA",
-      "url": "https://medium.com/@ai4medical/giving-multimodal-models-eyes-that-remember-inside-kaiming-hes-vista-e16fbfa02733",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "ComfyAI",
-      "published": "2026-10-03",
-      "summary": "A new paper signed by Kaiming He makes a pointed argument: today’s multimodal models already reason reasonably well, and when they fail at… Continue reading on Medium »"
-    },
-    {
-      "id": "f6535a8834949673fe8516ffa75e7a30dfb296a7",
-      "title": "Google Search Could Change in the UK as AI Assistants Enter the Choice Screen",
-      "url": "https://medium.com/@khalidkhan3398/google-search-could-change-in-the-uk-as-ai-assistants-enter-the-choice-screen-25edbd663d06",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Kristen Belly ☄️",
-      "published": "2026-10-03",
-      "summary": "Google Search Could Change in the UK as AI Assistants Enter the Choice Screen Continue reading on Medium »"
-    },
-    {
-      "id": "1793881b6de0de9629daa4fa2cdc12d4592c51fe",
-      "title": "How to save tokens in an LLM app — 9 changes that actually move the bill",
-      "url": "https://medium.com/@axdliu/how-to-save-tokens-in-an-llm-app-9-changes-that-actually-move-the-bill-430be8a6c6fe",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Arnold Liu",
-      "published": "2026-10-03",
-      "summary": "In most agent apps, the bill grows because every step resends the full conversation, every request includes every tool schema, every… Continue reading on Medium »"
-    },
-    {
-      "id": "6c9dbc11e5f1f7fe8bb9c5b394096682625f976a",
-      "title": "OpenAI Scrapped GPT-6.1 Astra. Search for “GPT 6” and “Astra” Exploded Anyway.",
-      "url": "https://medium.com/@maverickwestinghouse/openai-scrapped-gpt-6-1-astra-search-for-gpt-6-and-astra-exploded-anyway-40e2d9892ce0",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Maverick Westinghouse",
-      "published": "2026-10-03",
-      "summary": "October 1, 2026 · Byte&Beyond home edition Continue reading on Medium »"
-    },
-    {
-      "id": "6ef5cb40e5fc8a4f234c64136ea72653399845c4",
-      "title": "PERSISTENT CONTACTS, COMPLEMENTARY COMPUTATIONS Memory, mixing and developmental topology in a toy…",
-      "url": "https://medium.com/@tmcrg85/persistent-contacts-complementary-computations-memory-mixing-and-developmental-topology-in-a-toy-d66717f3068d",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Xenonostra'",
-      "published": "2026-10-03",
-      "summary": "Continue reading on Medium »"
-    },
-    {
-      "id": "41fd030f8607dc935ba73ab9c842507174505bfa",
-      "title": "Scikit-learn Tutorial: The Complete Guide to Classical Machine Learning in Python",
-      "url": "https://medium.com/@khayyamshah2007/scikit-learn-tutorial-the-complete-guide-to-classical-machine-learning-in-python-6f50df5b55d0",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Khayyamshah",
-      "published": "2026-10-03",
-      "summary": "Learn how to use Scikit-learn to build classical machine learning models in Python. This complete beginner-friendly guide covers data… Continue reading on Medium »"
-    },
-    {
-      "id": "bfbdde7531b63916d1d350edc61d8107905cca02",
-      "title": "Spec-Driven Development for AI App Building: A Practical Start-to-Ship Workflow",
-      "url": "https://medium.com/@tayoodukoya/spec-driven-development-for-ai-app-building-a-practical-start-to-ship-workflow-a34221c963a2",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "David Odukoya",
-      "published": "2026-10-03",
-      "summary": "Unstructured prompting hurts software quality. AI tools speed up initial code generation, but telemetry shows they correlate with lower… Continue reading on Medium »"
-    },
-    {
-      "id": "595a207e48d8cc91b708d97e0b4a31a4f79a4b7f",
-      "title": "The Sad Truth About 1-Bit Models",
-      "url": "https://medium.com/@ceo_44783/the-sad-truth-about-1-bit-models-6e4e5b3b96ca",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Tech Talk with Tyler",
-      "published": "2026-10-03",
-      "summary": "I spent two days testing 1-bit AI models against ordinary 4-bit ones, on a regular computer and on a chip I could measure with a power… Continue reading on Medium »"
     }
   ]
 }
