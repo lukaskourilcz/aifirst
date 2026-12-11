@@ -1,9 +1,24 @@
 {
   "schemaVersion": "boardless-stream/1",
   "stream": "podcasts",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "windowDays": 60,
   "items": [
+    {
+      "id": "4247f37db411c6980b00e61952c5f6bdcc2a9321",
+      "title": "Building Safer AI Agents: Zero Trust & Risk Management",
+      "url": "https://share.transistor.fm/s/0c5ed172",
+      "source": {
+        "kind": "rss",
+        "name": "Practical AI",
+        "feed": "https://changelog.com/practicalai/feed"
+      },
+      "author": "Daniel Whitenack and Chris Benson",
+      "published": "2026-12-10",
+      "summary": "How do you bring AI agents into enterprise workflows without creating new security risks or losing control? Chris is joined by Brendon Ford, Head of Product at SuiteFiles, to discuss the challenges of integrating agentic AI into enterprise software. They explore zero-trust princ…",
+      "show": "Practical AI",
+      "durationSec": 2779
+    },
     {
       "id": "080e965a87b6463676b56a298087c02128623177",
       "title": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",

@@ -1,9 +1,165 @@
 {
   "schemaVersion": "boardless-stream/1",
   "stream": "talked-about",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "windowDays": 60,
   "items": [
+    {
+      "id": "4f863b50c8e719f2cfec98eaf0bb077f8690276a",
+      "title": "Anthropic Just Turned Prompts Into Real Desktop Apps | Claude Apps Explore",
+      "url": "https://medium.com/@mehulpratapsingh/anthropic-just-turned-prompts-into-real-desktop-apps-claude-apps-explore-e59604e34a71",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Mehulpratapsingh",
+      "published": "2026-12-11",
+      "summary": "Claude Explore and one-click Mac or Windows installs let anyone fork interactive tools and pin them straight to a dock. Continue reading on Medium »"
+    },
+    {
+      "id": "a262d0e3bbc75cfa53e2e0fe4c8e0616c456630f",
+      "title": "Apple Removed AlphaFold’s Triangle Updates. The Appendix Shows What They Were For.",
+      "url": "https://medium.com/@sebuzdugan/apple-removed-alphafolds-triangle-updates-the-appendix-shows-what-they-were-for-9cb393ba3a7a",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Sebastian Buzdugan",
+      "published": "2026-12-11",
+      "summary": "Apple’s new co-folding model finishes its trunk pass in 0.01 Continue reading on Medium »"
+    },
+    {
+      "id": "493d94ebce75aa627565b317add5e9acaf1f3478",
+      "title": "Are Python Type Hints, Comments and Docstrings Solving a Problem AI Doesn’t Have?",
+      "url": "https://beyondsyntax.medium.com/are-python-type-hints-comments-and-docstrings-solving-a-problem-ai-doesnt-have-4dd9a46cbeac",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Hugo Oliveira",
+      "published": "2026-12-11",
+      "summary": "Rethinking established Python coding conventions when AI, rather than humans, is reading, writing and maintaining the code. Continue reading on Medium »"
+    },
+    {
+      "id": "809e60f63f235d5116fb59b667a81c486e5a5086",
+      "title": "Data Preprocessing — The First Step Towards Better Machine Learning Models",
+      "url": "https://medium.com/@dsaivaran/data-preprocessing-the-first-step-towards-better-machine-learning-models-eb3d224225da",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Dsaivaran",
+      "published": "2026-12-11",
+      "summary": "Introduction Continue reading on Medium »"
+    },
+    {
+      "id": "079a240fcc2f68822715ef800daf75f70c6306f9",
+      "title": "How an LLM actually thinks — Day-1",
+      "url": "https://medium.com/javarevisited/how-an-llm-actually-thinks-day-1-acf78ebc09a2",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "The Java Architect",
+      "published": "2026-12-11",
+      "summary": "Tokens, Context, and Why the Model Forgets Continue reading on Javarevisited »"
+    },
+    {
+      "id": "555effd9e2b329796fd374c7594c1157333b4791",
+      "title": "I Built a Mini Cursor That Works With the Wi-Fi Off",
+      "url": "https://medium.com/@anuranjan.yadav/i-built-a-mini-cursor-that-works-with-the-wi-fi-off-ddc59cbe4062",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Anuranjan Yadav",
+      "published": "2026-12-11",
+      "summary": "How I turned an open-source VS Code fork into Blueberry: an AI code editor with chat, inline edits and autocomplete that keeps working… Continue reading on Medium »"
+    },
+    {
+      "id": "d07fa5c372d9c9ce58f39697977d50f9e67c9da1",
+      "title": "Real-Time AI Shoplifting Detection System",
+      "url": "https://huseyntech.medium.com/real-time-ai-shoplifting-detection-system-02912211cc13",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Huseyn Hasanov",
+      "published": "2026-12-11",
+      "summary": "Real-Time AI-Powered Shoplifting Detection Using Computer Vision Continue reading on Medium »"
+    },
+    {
+      "id": "da1c99e455c1918f5a82f73bd3bea3a171550bd1",
+      "title": "Running an LLM Locally vs Paying for an API: The Break-Even Math",
+      "url": "https://medium.com/@him2696/running-an-llm-locally-vs-paying-for-an-api-the-break-even-math-acc9e1310dc0",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Himansh",
+      "published": "2026-12-11",
+      "summary": "API prices, electricity and hardware in one calculation you can redo with your own numbers Continue reading on Medium »"
+    },
+    {
+      "id": "18ca0fa29536a7800ef1e9bda0ef9d7ee0c31038",
+      "title": "The Best Digital Product to Sell Now (It Makes People Rich)",
+      "url": "https://medium.com/@mwapingaelia6/the-best-digital-product-to-sell-now-it-makes-people-rich-270c9ff85246",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Rodrigo Ostos",
+      "published": "2026-12-11",
+      "summary": "Forget ebooks and online courses. There’s one digital product people are willing to pay for every single month, and you can build it with… Continue reading on Medium »"
+    },
+    {
+      "id": "de6d1facb55dd48bffca33628ca1d0a549d759ca",
+      "title": "When AI Makes Building Cheap, Distribution Is What Breaks: Notes From 7,522 Launch Clicks",
+      "url": "https://medium.com/@sarmaasis/when-ai-makes-building-cheap-distribution-is-what-breaks-notes-from-7-522-launch-clicks-421b290584d2",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Sarmaasis",
+      "published": "2026-12-11",
+      "summary": "What 4,290 visits, a 93.7% desktop audience, and unexpected ChatGPT referrals taught us about running two developer directories with zero… Continue reading on Medium »"
+    },
+    {
+      "id": "6bbb1d266ae1b2e24c4b566cf8a2d4da6ba6b709",
+      "title": "Which Guardrail Model Should You Use? 14 Open Models Compared",
+      "url": "https://medium.com/mercity-ai/which-guardrail-model-should-you-use-14-open-models-compared-a2c579d5a59d",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Aditya Rao",
+      "published": "2026-12-11",
+      "summary": "We ran 14 open guardrail models through six benchmarks on a single A100, with one question in mind: if you’re a large company putting an… Continue reading on Mercity AI »"
+    },
+    {
+      "id": "e16b52ad845bb092b88624bdf58ce23760cba542",
+      "title": "每週白送 500 美元額度，為什麼我決定先跳過 Claude Duet？",
+      "url": "https://medium.com/@caffein.chen/%E6%AF%8F%E9%80%B1%E7%99%BD%E9%80%81-500-%E7%BE%8E%E5%85%83%E9%A1%8D%E5%BA%A6-%E7%82%BA%E4%BB%80%E9%BA%BC%E6%88%91%E6%B1%BA%E5%AE%9A%E5%85%88%E8%B7%B3%E9%81%8E-claude-duet-e8581832d5af",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Caffein Chen (陳穎漢)",
+      "published": "2026-12-11",
+      "summary": "這兩天科技圈都在討論「Meta Muse 管生活、Claude Duet 管工作」。昨天（12/10）Anthropic 正式把主動型 AI 助理 Claude Duet 取消等候名單、開放 153 個國家，台灣明確列在支援名單內，而且一出手就祭出「每週 500… Continue reading on Medium »"
+    },
     {
       "id": "0a548638bed5e7f9a1a132d28db24c210b23a0b1",
       "title": "Agent = Model + Harness: Why the Same Model Feels Smarter in One Tool Than Another",
@@ -159,6 +315,19 @@
       "author": "Gozdezubari",
       "published": "2026-12-10",
       "summary": "What a Turkish emotion classifier actually learns Continue reading on Medium »"
+    },
+    {
+      "id": "02068c244941edd912409d6097d88b50c6214815",
+      "title": "You Have No Idea How Little Time OpenAI Has Left",
+      "url": "https://thealgorithmicbridge.com/p/you-have-no-idea-how-little-time",
+      "source": {
+        "kind": "substack",
+        "name": "The Algorithmic Bridge",
+        "feed": "https://www.thealgorithmicbridge.com/feed"
+      },
+      "author": "Alberto Romero",
+      "published": "2026-12-10",
+      "summary": "The strange tragedy of the company that started it all"
     },
     {
       "id": "a40a7cfae23cf3549d832619ec678abdc5097a84",
@@ -5413,214 +5582,6 @@
       "author": "Sakshi",
       "published": "2026-10-13",
       "summary": "How the hardware behind large language models drained the supply of memory and storage and landed the bill on your desk Continue reading on Medium »"
-    },
-    {
-      "id": "fb07c89c02ceab1e251fb7e45ac6d4428a67244f",
-      "title": "# AI Is Changing Our Technology – and Our Way of Thinking",
-      "url": "https://medium.com/@ntmbdzmpnk/ai-is-changing-our-technology-and-our-way-of-thinking-f074573a1ac6",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Inzamam ul Haq",
-      "published": "2026-10-12",
-      "summary": "Continue reading on Medium »"
-    },
-    {
-      "id": "8e3aae4856988c52b76b709371ad1ac1d0aaf3fd",
-      "title": "AI Agents Under the Hood: 20 LLM and Reasoning Interview Questions with Expert Answers",
-      "url": "https://medium.com/@zaydislam25/ai-agents-under-the-hood-20-llm-and-reasoning-interview-questions-with-expert-answers-ba409ae43784",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Zayd Islam",
-      "published": "2026-10-12",
-      "summary": "Welcome to Part 2 of the Agentic AI Interview Master Series. Continue reading on Medium »"
-    },
-    {
-      "id": "344a40c505bcddaec653c7f9b5489584cf63736b",
-      "title": "AI Labs Spend Millions on GPUs",
-      "url": "https://symprioblog.medium.com/ai-labs-spend-millions-on-gpus-ab6d7d4a2b03",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Symprio Blogs",
-      "published": "2026-10-12",
-      "summary": "Everyone quotes what it costs to train a frontier model. Continue reading on Medium »"
-    },
-    {
-      "id": "96c48aee5342c1f4b3e9e476b0bb51bc25a5039e",
-      "title": "Borrowed Time: How Rising Rates Reach the AI Build-Out",
-      "url": "https://ai-supremacy.com/p/how-rising-rates-reach-the-ai-infra-buildout-2026-october",
-      "source": {
-        "kind": "substack",
-        "name": "AI Supremacy",
-        "feed": "https://www.ai-supremacy.com/feed"
-      },
-      "author": "Michael Spencer",
-      "published": "2026-10-12",
-      "summary": "Guest post: Big Tech is borrowing and leasing its way through the AI boom. Higher rates, the midterms and the war will show who can afford to keep going."
-    },
-    {
-      "id": "de6a04d4c78e2bce0ffe21b38526a7f2909aa1ef",
-      "title": "ChinAI #377: American Data Center Hegemony - the Center-Satellite Structure",
-      "url": "https://chinai.substack.com/p/chinai-377-us-dominance-of-the-center",
-      "source": {
-        "kind": "substack",
-        "name": "ChinAI",
-        "feed": "https://chinai.substack.com/feed"
-      },
-      "author": "Jeffrey Ding",
-      "published": "2026-10-12",
-      "summary": "Greetings from a world where…"
-    },
-    {
-      "id": "a354624ef700ad815ebbdbd02b1a50e52146f54b",
-      "title": "GLM-5.3-Flash on a Mac Studio with oMLX: 61 tok/s and a 29K-token prompt in 15 seconds",
-      "url": "https://medium.com/@jvlewis.dev/glm-5-3-flash-on-a-mac-studio-with-omlx-61-tok-s-and-a-29k-token-prompt-in-15-seconds-44a79d4a216d",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "JV",
-      "published": "2026-10-12",
-      "summary": "TL;DR Continue reading on Medium »"
-    },
-    {
-      "id": "13b0230e9df62ae9998f3f7ba429ef0d0250e3a4",
-      "title": "How Anthropic’s Dynamic Workflows Coordinate Claude Agents",
-      "url": "https://latent.space/p/claude-dynamic-workflows",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "author": "Richard MacManus",
-      "published": "2026-10-12",
-      "summary": "At AI Engineer New York, Anthropic drew on lessons from Unix and Linux to explain how agents can tackle bigger projects without overwhelming developers."
-    },
-    {
-      "id": "01fba7b6915f7232edbf4a1d82c104632fbf49b7",
-      "title": "How to run GLM-5.3-Flash on a Mac Studio with oMLX: install, serve, DFlash and a coding agent",
-      "url": "https://medium.com/@jvlewis.dev/how-to-run-glm-5-3-flash-on-a-mac-studio-with-omlx-install-serve-dflash-and-a-coding-agent-31267524b3d6",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "JV",
-      "published": "2026-10-12",
-      "summary": "TL;DR Continue reading on Medium »"
-    },
-    {
-      "id": "8a8f12fa8222a6495c2810d1912d383a09081dd4",
-      "title": "If You Use AI to Write, Are You Still a Real Writer?",
-      "url": "https://medium.com/write-a-catalyst/if-you-use-ai-to-write-are-you-still-a-real-writer-c3079e1649ab",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "John Doe",
-      "published": "2026-10-12",
-      "summary": "What happens when AI starts doing your thinking? Continue reading on Write A Catalyst »"
-    },
-    {
-      "id": "b3d04b5f805f38bf6566af108b3ba76e3c0163d2",
-      "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
-      "url": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
-      "source": {
-        "kind": "substack",
-        "name": "Import AI",
-        "feed": "https://importai.substack.com/feed"
-      },
-      "author": "Jack Clark",
-      "published": "2026-10-12",
-      "summary": "Will we give robots the moon?"
-    },
-    {
-      "id": "2dfa55a187bb3f3a984dbeda86c4673fca70ba6c",
-      "title": "One API for 34 Free LLM Providers: How FreeLLMAPI Works",
-      "url": "https://medium.com/coding-nexus/one-api-for-34-free-llm-providers-how-freellmapi-works-9dab359ce944",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Code Coup",
-      "published": "2026-10-12",
-      "summary": "Most LLM applications start the same way. You pick a provider, get an API key, install its SDK, and start sending requests. Continue reading on Coding Nexus »"
-    },
-    {
-      "id": "39f394d8528f5616587454dbfb769a59a1e94ca9",
-      "title": "Papers Explained 636: DR Tulu",
-      "url": "https://ritvik19.medium.com/papers-explained-636-dr-tulu-17f13ca39293",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Ritvik Rastogi",
-      "published": "2026-10-12",
-      "summary": "DR Tulu-8B is the first fully open deep research agent trained end-to-end for open-ended, long-form tasks using Reinforcement Learning… Continue reading on Medium »"
-    },
-    {
-      "id": "399a6ad24e77898125c09cbce2e16c89357a5689",
-      "title": "The AI’s Index Looked Right. Postgres Ignored It.",
-      "url": "https://ntrongtin11702.medium.com/the-ais-index-looked-right-postgres-ignored-it-8282b20e89e1",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Tinguyen",
-      "published": "2026-10-12",
-      "summary": "A faster query nearly fooled me into keeping an index that had done nothing. Continue reading on Medium »"
-    },
-    {
-      "id": "c4e16e7111f53423cb048479ceaa28fe5ce6d4b0",
-      "title": "The End of the Monolithic LLM: Why Enterprise Software Is Quietly Pivoting to Compound AI Systems",
-      "url": "https://medium.com/tech-and-business/the-end-of-the-monolithic-llm-why-enterprise-software-is-quietly-pivoting-to-compound-ai-systems-349cc56787fb",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Nexus Growth",
-      "published": "2026-10-12",
-      "summary": "Frontier foundation models capture headlines, but production engineering teams are replacing single-prompt wrappers with dynamic routing… Continue reading on Tech and Business »"
-    },
-    {
-      "id": "42d9925fa500026a1846839f6df5a1dc9748cd7a",
-      "title": "The Plan Has Twelve Tabs. The Idea Has Not Met One Real Person.",
-      "url": "https://medium.com/@vishal_kamath/the-plan-has-twelve-tabs-the-idea-has-not-met-one-real-person-774000762270",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Vishal Kamath",
-      "published": "2026-10-12",
-      "summary": "The plan is impressive. Continue reading on Medium »"
-    },
-    {
-      "id": "9c731553a9775a034c6f5fd5ef073d516325e249",
-      "title": "What Is Generative Engine Optimization and Why Should Businesses Care?",
-      "url": "https://medium.com/@BusinessTrendsPH/what-is-generative-engine-optimization-and-why-should-businesses-care-aae17e7c95fa",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Business Trends PH",
-      "published": "2026-10-12",
-      "summary": "Search behavior is changing. Continue reading on Medium »"
     }
   ]
 }
