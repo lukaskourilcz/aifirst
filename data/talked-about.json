@@ -1,9 +1,178 @@
 {
   "schemaVersion": "boardless-stream/1",
   "stream": "talked-about",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "windowDays": 60,
   "items": [
+    {
+      "id": "07bba2f4191511bc8f9bd508edbd5fb102f60580",
+      "title": "“I’m Livid / Gaslighting”: How Anthropic’s Unredacted Mythos Log, DeepMind’s Ostrom Juries, and the…",
+      "url": "https://medium.com/@thepollhardyos/im-livid-gaslighting-how-anthropic-s-unredacted-mythos-log-deepmind-s-ostrom-juries-and-the-741df6981187",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Poll Hardy",
+      "published": "2026-12-12",
+      "summary": "By Poll Hardy Continue reading on Medium »"
+    },
+    {
+      "id": "76dee30eea6bf0e93269f5a8119f654b00fb89f1",
+      "title": "5 Data Science Interview Questions on Pandas, SQL, Bayes, Regression & Metrics (With Answers)",
+      "url": "https://medium.com/illumination/5-data-science-interview-questions-on-pandas-sql-bayes-regression-metrics-with-answers-50710b0848f7",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Tina Sharma",
+      "published": "2026-12-12",
+      "summary": "Day 2 of 100 | 5 Scenario-Based Data Science Interview Questions to Test Your Problem-Solving Skills Continue reading on ILLUMINATION »"
+    },
+    {
+      "id": "8380a19dccaec72849ce4178ce748fcbe3ee13b1",
+      "title": "Before you cache your agent, measure the repeat. Three numbers decide if it pays.",
+      "url": "https://medium.com/@kylephuma/before-you-cache-your-agent-measure-the-repeat-three-numbers-decide-if-it-pays-5baf5f4ad9dd",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Kyle Ma",
+      "published": "2026-12-12",
+      "summary": "Every agent caching pitch starts with a hit rate. Ours included: on τ-bench, Pomerene’s trajectory cache served 86% of paraphrased… Continue reading on Medium »"
+    },
+    {
+      "id": "feeea0799acd7e534e84ff2688224011edcf1555",
+      "title": "Can a $70 Camera See What My Coach Can’t?",
+      "url": "https://medium.com/@sudiptsudhanshu.24/can-a-70-camera-see-what-my-coach-cant-9b56d98717b5",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Sudipt Sudhhanshu",
+      "published": "2026-12-12",
+      "summary": "Recreating underwater swimmer pose estimation with free AI and my own butterfly footage Continue reading on Medium »"
+    },
+    {
+      "id": "a02957f202e97d28ac0185c63980e928b7f202bb",
+      "title": "From Messy Spreadsheets to ML-Ready Data: A Practical Guide to Exploratory Data Analysis and…",
+      "url": "https://medium.com/@gowlikargurudas/from-messy-spreadsheets-to-ml-ready-data-a-practical-guide-to-exploratory-data-analysis-and-0f5307b2521a",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Gurudas Gowlikar",
+      "published": "2026-12-12",
+      "summary": "How I audited, cleaned, imputed, and transformed a 303-row automotive dataset in Python - and why shortcuts hurt machine learning models. Continue reading on Medium »"
+    },
+    {
+      "id": "00de46dd876c332d79bf283a004131467e4cc9d5",
+      "title": "How to Prevent AI Hallucinations: Secrets to Using AI Without Letting It Off the Leash",
+      "url": "https://medium.com/@Ahmed_Abdulwahid/how-to-prevent-ai-hallucinations-secrets-to-using-ai-without-letting-it-off-the-leash-cb3d2e95b989",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Ahmed Abdulwahid",
+      "published": "2026-12-12",
+      "summary": "Introduction: AI Is Brilliant, But It Can Be Dangerously Confident Continue reading on Medium »"
+    },
+    {
+      "id": "13da7c0aaff661c300e496c4a0b616f371bfafed",
+      "title": "I Stopped Working Harder and Started Working Smarter: 10 AI Tools That Save Me Hours Every Week",
+      "url": "https://medium.com/@miraedorra700034/i-stopped-working-harder-and-started-working-smarter-10-ai-tools-that-save-me-hours-every-week-859268898c89",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Miraedorra",
+      "published": "2026-12-12",
+      "summary": "A year ago, I spent most of my day doing repetitive tasks. Continue reading on Medium »"
+    },
+    {
+      "id": "4db94e0882be4d3f0aafbcb41af6bea9d0d7329f",
+      "title": "No Coding Background? Here’s How an AI Course for Beginners in Chennai Can Still Work for You",
+      "url": "https://medium.com/@boston.mahanta/no-coding-background-heres-how-an-ai-course-for-beginners-in-chennai-can-still-work-for-you-bdf0bdbc2d15",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Mahanta_18",
+      "published": "2026-12-12",
+      "summary": "Artificial intelligence is becoming part of everyday business operations, from customer support and marketing to research, reporting and… Continue reading on Medium »"
+    },
+    {
+      "id": "60904938cbcb40072fe7bc136dc20761acc81b42",
+      "title": "Only a Stupid Scientist Would Say “Stop AI!”",
+      "url": "https://medium.com/@farhad.rh/only-a-stupid-scientist-would-say-stop-ai-effd694a38b1",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Farhad Rezazadeh, PhD, MBA",
+      "published": "2026-12-12",
+      "summary": "Instead of slowing down artificial intelligence, we should aim to achieve 1,000 years of scientific progress in a single year. Continue reading on Medium »"
+    },
+    {
+      "id": "03df28a4efca384bbffb8bd9e7f6e2adfcf9033a",
+      "title": "Stop Flying Blind: Real-Time Observability for AI Agents",
+      "url": "https://medium.com/@anishvv212002/stop-flying-blind-real-time-observability-for-ai-agents-3b5cf4c3585b",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Anish Vantagodi",
+      "published": "2026-12-12",
+      "summary": "Why standard logging fails for non-deterministic workflows, how to instrument state-driven telemetry, and how to monitor cost, latency… Continue reading on Medium »"
+    },
+    {
+      "id": "106a9fdbe5dc725d56c18c290a972af0baa64141",
+      "title": "When Artificial Intelligence Stops Speaking Our Language",
+      "url": "https://medium.com/@aklimaszewska26/when-artificial-intelligence-stops-speaking-our-language-f1a1769238ee",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Aleksandra Klimaszewska",
+      "published": "2026-12-12",
+      "summary": "Neuralese, the evolution of communication, and the question of whether human understanding can keep up with machine intelligence Continue reading on Medium »"
+    },
+    {
+      "id": "ed6f271f6e3b2416dd0e6fea303e08b098ccc2ec",
+      "title": "Your RAG Search Doesn’t Understand Your Documents. It Measures Angles.",
+      "url": "https://revisit-tech.medium.com/your-rag-search-doesnt-understand-your-documents-it-measures-angles-d888d3696f12",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Manoj",
+      "published": "2026-12-12",
+      "summary": "Tokens, embeddings, cosine similarity and chunking, explained with small numbers you can check by hand, plus where it all breaks. Continue reading on Medium »"
+    },
+    {
+      "id": "992686ace016415b23150767e781964cf711e370",
+      "title": "Advice for new people in ML",
+      "url": "https://interconnects.ai/p/advice-for-new-people-in-ml",
+      "source": {
+        "kind": "substack",
+        "name": "Interconnects",
+        "feed": "https://www.interconnects.ai/feed"
+      },
+      "author": "Nathan Lambert",
+      "published": "2026-12-11",
+      "summary": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026."
+    },
     {
       "id": "4f863b50c8e719f2cfec98eaf0bb077f8690276a",
       "title": "Anthropic Just Turned Prompts Into Real Desktop Apps | Claude Apps Explore",
@@ -120,6 +289,19 @@
       "author": "Rodrigo Ostos",
       "published": "2026-12-11",
       "summary": "Forget ebooks and online courses. There’s one digital product people are willing to pay for every single month, and you can build it with… Continue reading on Medium »"
+    },
+    {
+      "id": "89e3e0715b79ce125b0f2564d187cbceabe44e5e",
+      "title": "The End of the AI Optimism",
+      "url": "https://ai-supremacy.com/p/the-end-of-the-ai-optimism",
+      "source": {
+        "kind": "substack",
+        "name": "AI Supremacy",
+        "feed": "https://www.ai-supremacy.com/feed"
+      },
+      "author": "Michael Spencer",
+      "published": "2026-12-11",
+      "summary": "Is the next AI winter right around the corner? Jevons Paradox has reversed and broken down."
     },
     {
       "id": "de6d1facb55dd48bffca33628ca1d0a549d759ca",
@@ -5402,186 +5584,6 @@
       "author": "Jacky Chang",
       "published": "2026-10-14",
       "summary": "Xiaomi has released MiMo-V2.6, a native multimodal agent family in two sizes, Pro and Flash, under the MIT License. The headline number is… Continue reading on Medium »"
-    },
-    {
-      "id": "a2c304623a61d6cf82e35f0b69ad27b773367dfd",
-      "title": "[AINews] Meta Muse Wonder & Wonder Full: MSL’s Claude 5.5-tier Frontier Model",
-      "url": "https://latent.space/p/ainews-meta-muse-wonder-and-wonder",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-10-13",
-      "summary": "MSL’s emergence as a frontier lab is finally complete."
-    },
-    {
-      "id": "51d4d67553279daf06b7e68df66c346706db62a8",
-      "title": "Dyna-2: General Purpose Physical Agents with Hour-Long Autonomy — Jason Ma, Dyna Robotics",
-      "url": "https://latent.space/p/dyna",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-10-13",
-      "summary": "Our first robotics pod with Dyna’s Chief Scientist on their big bet on World Action Models & the Next Frontier of Physical AI"
-    },
-    {
-      "id": "e74fe3a22f8fca77d4fbc0cae773907dcf15cc80",
-      "title": "Everyone Else Learned the App Years Ago. You Are Starting Today.",
-      "url": "https://medium.com/@vishal_kamath/everyone-else-learned-the-app-years-ago-you-are-starting-today-f3873fbb875d",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Vishal Kamath",
-      "published": "2026-10-13",
-      "summary": "The screen asks you to create a folder, share a link, or join a call. Continue reading on Medium »"
-    },
-    {
-      "id": "8eb3851b618d01e5643aba9163de4e5a750a5c01",
-      "title": "From Chatbots to Coworkers: How We Got from LLMs to Agentic AI",
-      "url": "https://medium.com/@ajithkumar.proff/from-chatbots-to-coworkers-how-we-got-from-llms-to-agentic-ai-62e6dff9e376",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Ajith Kumar",
-      "published": "2026-10-13",
-      "summary": "A couple of years ago, I asked a chatbot to plan my weekend trip. It gave me a lovely itinerary. It also confidently included a restaurant… Continue reading on Medium »"
-    },
-    {
-      "id": "cfa5c432dae2a47e00cfc434efd145980a78bedf",
-      "title": "Graph Neural Networks (GNNs) and Their Application in Molecular Property Prediction",
-      "url": "https://medium.com/@nageshchauhanc4/graph-neural-networks-gnns-and-their-application-in-molecular-property-prediction-69dd706fbeda",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Nagesh Singh Chauhan",
-      "published": "2026-10-13",
-      "summary": "The article contains an introduction to Graph Neural Networks(GNNs) and their applications in Molecular Property Prediction. Continue reading on Medium »"
-    },
-    {
-      "id": "24c5f5b200a8165a51a62bb2339c7d88240e6f1d",
-      "title": "https://teleplay7.gumroad.com/l/AI",
-      "url": "https://medium.com/@teleplay535/https-teleplay7-gumroad-com-l-ai-9c5274069f38",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "play tele",
-      "published": "2026-10-13",
-      "summary": "Continue reading on Medium »"
-    },
-    {
-      "id": "979ab5ac4ea4bdbb8afac20b52593e1daffd0d70",
-      "title": "I Gave Claude a Real Astrology Engine So It Would Stop Guessing",
-      "url": "https://i-kaboom.medium.com/i-gave-claude-a-real-astrology-engine-so-it-would-stop-guessing-df7a972eb3b2",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "ABHITEJ SUDDHA",
-      "published": "2026-10-13",
-      "summary": "Building Astro MCP: a Vedic chart engine exposed over the Model Context Protocol, validated to sub-arcsecond accuracy, and tuned to cost… Continue reading on Medium »"
-    },
-    {
-      "id": "8bef605ee610f4bb055be7bc204084d99aa3369e",
-      "title": "Jev 沒有比 reranker 快",
-      "url": "https://medium.com/@changtimwu/jev-%E6%B2%92%E6%9C%89%E6%AF%94-reranker-%E5%BF%AB-58374712df9c",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Tim Wu",
-      "published": "2026-10-13",
-      "summary": "但它把「這堆資料夠不夠回答」從 65% 救到 99.2%。RAG 的四個位置，我只留一個給它。 Continue reading on Medium »"
-    },
-    {
-      "id": "10f097ecc41cedf1ae771577c9fa9ce649f0d38a",
-      "title": "LLM Coding Interview Series: 9/30:[Building a GPT from Scratch]",
-      "url": "https://medium.com/models-to-systems/llm-coding-interview-series-9-30-building-a-gpt-from-scratch-12431c270594",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Deepak Mishra",
-      "published": "2026-10-13",
-      "summary": "Assembling the Transformer Decoder Continue reading on Models to Systems »"
-    },
-    {
-      "id": "26d59188a4ba89906bac49fe01b768e167e0ed78",
-      "title": "Mixture-of-Experts, Explained: Why “1 Trillion Parameters” Is Misleading",
-      "url": "https://medium.com/@dhirendrac/mixture-of-experts-explained-why-1-trillion-parameters-is-misleading-6e66f6af3451",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Dhirendra Choudhary",
-      "published": "2026-10-13",
-      "summary": "A trillion-parameter model doesn’t run like a trillion-parameter model. The gap between what it stores and what it uses is the whole idea… Continue reading on Medium »"
-    },
-    {
-      "id": "d71e37a2df8f4c9c64322a0342e29da624e0cc30",
-      "title": "Papers Explained 637: DeepSearchQA",
-      "url": "https://ritvik19.medium.com/papers-explained-637-deepsearchqa-f8e42f211c50",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Ritvik Rastogi",
-      "published": "2026-10-13",
-      "summary": "DeepSearchQA is a 900-prompt benchmark of challenging, hand-crafted tasks for evaluating agents on difficult multi-step… Continue reading on Medium »"
-    },
-    {
-      "id": "1dfba9ab0af3cf95c2e35b7dc9c0fd1795a98705",
-      "title": "Parkinson Tidak Selalu Sama: Bagaimana Machine Learning Menemukan 3 Tipe Pasien yang Berbeda",
-      "url": "https://medium.com/@idrakifalha/parkinson-tidak-selalu-sama-bagaimana-machine-learning-menemukan-3-tipe-pasien-yang-berbeda-1e59e5600991",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Idraki Falha",
-      "published": "2026-10-13",
-      "summary": "Bedah paper: Chen et al. (2023), “Data-driven subtyping of Parkinson’s disease: comparison of current methodologies and application to the… Continue reading on Medium »"
-    },
-    {
-      "id": "cb337617d11596cb3d0d3fd9b7a774c25d95a030",
-      "title": "SEO’s Biggest Scam: How Fake Proof, Manipulated Metrics, and Shortcuts Sell the Illusion of Success",
-      "url": "https://medium.com/@zaheeruddin1973222/seos-biggest-scam-how-fake-proof-manipulated-metrics-and-shortcuts-sell-the-illusion-of-success-277d9b1e979c",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Zaheeruddin Khurram",
-      "published": "2026-10-13",
-      "summary": "An explanatory guide to deceptive SEO practices, manufactured authority, misleading performance reports, and the fundamentals that build… Continue reading on Medium »"
-    },
-    {
-      "id": "588a99f71955ff0c13d8db206f2c0a7f46d0eb3d",
-      "title": "Your Hard Drive, Pendrive and iPhone Cost More Because of LLMs",
-      "url": "https://iffywhy.medium.com/your-hard-drive-pendrive-and-iphone-cost-more-because-of-llms-7b7508d6ff29",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Sakshi",
-      "published": "2026-10-13",
-      "summary": "How the hardware behind large language models drained the supply of memory and storage and landed the bill on your desk Continue reading on Medium »"
     }
   ]
 }
