@@ -1,9 +1,165 @@
 {
   "schemaVersion": "boardless-stream/1",
   "stream": "talked-about",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "windowDays": 60,
   "items": [
+    {
+      "id": "a9e5a0973ef24d4a2486b6f46d143026d80a2227",
+      "title": "AI Made Your Phone More Expensive. When Does It Get Cheaper?",
+      "url": "https://medium.com/@harishkumar.k99/ai-made-your-phone-more-expensive-when-does-it-get-cheaper-8de6f49c4c4b",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Harish Kumar Krishnappa",
+      "published": "2026-12-13",
+      "summary": "AI data centres are eating the memory chips that go into phones and laptops. Continue reading on Medium »"
+    },
+    {
+      "id": "4e455a0c85b3003a40e4e13e00026dd1742436f3",
+      "title": "Anatomy of an AI Agent Hijack: Stealing Funds with a Single Prompt",
+      "url": "https://handhikayp.medium.com/anatomy-of-an-ai-agent-hijack-stealing-funds-with-a-single-prompt-8f98c965d649",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Handhika Yanuar Pratama",
+      "published": "2026-12-13",
+      "summary": "I built a vulnerable Docker lab to prove how autonomous AI agents can be hijacked to drain databases and how to prevent it. Continue reading on Medium »"
+    },
+    {
+      "id": "1a98c57670ba49a4f374e86deea24397cbce907b",
+      "title": "Building an Explainable AI-Based Diabetes Risk Prediction System with XGBoost, SHAP, and FastAPI",
+      "url": "https://medium.com/@sina.hash98/building-an-explainable-ai-based-diabetes-risk-prediction-system-with-xgboost-shap-and-fastapi-237e5e4b2bf2",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Seyedsina Seyedhashemi",
+      "published": "2026-12-13",
+      "summary": "How I developed an end-to-end machine learning decision-support prototype using real-world health survey data, model calibration, and… Continue reading on Medium »"
+    },
+    {
+      "id": "bf709f146be1618fbb30b1b57d2495144ce9745b",
+      "title": "Can We Trust AI to Detect Misinformation?",
+      "url": "https://medium.com/@theveraproject/can-we-trust-ai-to-detect-misinformation-970dd7de2c9d",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "The Vera Project",
+      "published": "2026-12-13",
+      "summary": "A systematic review of 102 studies reveals the potential and limitations of artificial intelligence in detecting fake news and deceptive… Continue reading on Medium »"
+    },
+    {
+      "id": "80993c5e43b2fadba939ffe1f87538e1bb5c4f48",
+      "title": "Claude Code: Trust, but Check - Code Review and Context",
+      "url": "https://medium.com/@Sanjjushri/claude-code-trust-but-check-code-review-and-context-76bdf6b332d2",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Sanjjushri Varshini R",
+      "published": "2026-12-13",
+      "summary": "Claude gives you a summary when it finishes a task. That summary can be completely true and still leave out changes you would want to know… Continue reading on Medium »"
+    },
+    {
+      "id": "d203408bda33fcaa43e55c42d3e4ee2444c3f67f",
+      "title": "Get Started With Claude Code: Setup and Workflow",
+      "url": "https://medium.com/@Sanjjushri/get-started-with-claude-code-setup-and-workflow-4c0cfcfcebed",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Sanjjushri Varshini R",
+      "published": "2026-12-13",
+      "summary": "Claude Code is an AI coding tool from Anthropic. It reads your codebase, edits files, runs commands, and works with the developer tools… Continue reading on Medium »"
+    },
+    {
+      "id": "8e22a22a505515aec2d36079be132fc058f81cb7",
+      "title": "How to Revise a Waterproof Backpack Claim When the Zipper Leaks",
+      "url": "https://medium.com/@backtrue_24010/how-to-revise-a-waterproof-backpack-claim-when-the-zipper-leaks-984996415ff2",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "YuTing Chiu",
+      "published": "2026-12-13",
+      "summary": "Match every launch claim to its exact version, tested part, and condition so you know what to narrow, withdraw, or retest Continue reading on Medium »"
+    },
+    {
+      "id": "ab75765bcdd4ba0e3cebdff11cac7c83387690d0",
+      "title": "O financiamento por trás da corrida global pela IA e a pergunta que o mercado ainda precisa…",
+      "url": "https://medium.com/@thekingoftech/o-financiamento-por-tr%C3%A1s-da-corrida-global-pela-ia-e-a-pergunta-que-o-mercado-ainda-precisa-195eb7e132b1",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "THe KINg Of TECh",
+      "published": "2026-12-13",
+      "summary": "A inteligência artificial generativa se tornou parte do nosso cotidiano em uma velocidade impressionante. Continue reading on Medium »"
+    },
+    {
+      "id": "6a8b095e6aac76f6dc31e642a0a38ce679c6236f",
+      "title": "Scaling LLM Inference on Kubernetes: AI-Aware Traffic Management with Istio",
+      "url": "https://hannaholukoye.medium.com/scaling-llm-inference-on-kubernetes-ai-aware-traffic-management-with-istio-41daf5458e58",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Hannah Olukoye",
+      "published": "2026-12-13",
+      "summary": "Round-robin has the memory of a goldfish and, unfortunately, the purchasing authority of your GPU budget. Continue reading on Medium »"
+    },
+    {
+      "id": "9f928b63f8b3931e7bccaabfc59a931200220f18",
+      "title": "The AI Trading Command Center: How Artificial Intelligence Is Reshaping Trading Research, Market…",
+      "url": "https://medium.com/@barronvandenberg/the-ai-trading-command-center-how-artificial-intelligence-is-reshaping-trading-research-market-b96e79874fbc",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "BARRON VAN DEN BERG",
+      "published": "2026-12-13",
+      "summary": "From market structure and quantitative research to risk management and algorithmic execution, the modern trading environment demands a… Continue reading on Medium »"
+    },
+    {
+      "id": "97a3739e2f8356c3e70c27513b7642a7a66c5199",
+      "title": "The physical world needs a model it can trust",
+      "url": "https://paradoxailab.medium.com/the-physical-world-needs-a-model-it-can-trust-4cff142879fa",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "ParadoxAI Lab",
+      "published": "2026-12-13",
+      "summary": "Why we’re building open world models from Lucknow, and why we publish the losses too. Continue reading on Medium »"
+    },
+    {
+      "id": "e2678dc0cfeb52ca3d7d6b3ae9463f6d9fed24fb",
+      "title": "Your AI Agent Can Draft the Email. Who Gave It Permission to Send?",
+      "url": "https://medium.com/@everythingtechandAI/your-ai-agent-can-draft-the-email-who-gave-it-permission-to-send-dec227cf72c3",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Tech Alien",
+      "published": "2026-12-13",
+      "summary": "A small outbox and three fake data tests before your assistant gets a real Send button. Continue reading on Medium »"
+    },
     {
       "id": "07bba2f4191511bc8f9bd508edbd5fb102f60580",
       "title": "“I’m Livid / Gaslighting”: How Anthropic’s Unredacted Mythos Log, DeepMind’s Ostrom Juries, and the…",
@@ -5376,214 +5532,6 @@
       "author": "Alberto Romero",
       "published": "2026-10-15",
       "summary": "The signs have aligned"
-    },
-    {
-      "id": "2c1c2c493e6e992d79539dce3b409ea71919bda2",
-      "title": "[AINews] AI Engineer NYC: Gemini 4 Argon, Vals AI Benchmarks",
-      "url": "https://latent.space/p/ainews-ai-engineer-nyc-gemini-4-argon",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "author": "Latent.Space",
-      "published": "2026-10-14",
-      "summary": "Gemini 4 Argon went GA today, but we already gave it title story 2 weeks ago and most benchmarks, like CursorBench, simply independently confirm their claims."
-    },
-    {
-      "id": "25d34767cc27f75d63de53df69b177ea6060f4fb",
-      "title": "7 AI Automation Projects That Feel Like Cheating (And Can Save Hours Every Week)",
-      "url": "https://python.plainenglish.io/7-ai-automation-projects-that-feel-like-cheating-and-can-save-hours-every-week-276daee31c95",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Mohsin Abro",
-      "published": "2026-10-14",
-      "summary": "7 AI Automation Projects That Feel Like Cheating at Work Continue reading on Python in Plain English »"
-    },
-    {
-      "id": "0e25bdbab4af2e6752dcdfaa5f0c33fb5c368972",
-      "title": "A free local model matched paid ones on coding tasks, once the harness gave it feedback",
-      "url": "https://medium.com/@mlemes_78277/a-free-local-model-matched-paid-ones-on-coding-tasks-once-the-harness-gave-it-feedback-330390bdfe95",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Marcus Vinicius Lemes de Oliveira",
-      "published": "2026-10-14",
-      "summary": "Can a small open model on a gaming GPU take routine coding work off a paid hosted model? In a harness that ran the tests and retried, it… Continue reading on Medium »"
-    },
-    {
-      "id": "81473b0b5176b164de0519e1d395894ba2947e79",
-      "title": "AI로 개발을 통제하려다 실패했다",
-      "url": "https://medium.com/@uhmhaha/ai%EB%A1%9C-%EA%B0%9C%EB%B0%9C%EC%9D%84-%ED%86%B5%EC%A0%9C%ED%95%98%EB%A0%A4%EB%8B%A4-%EC%8B%A4%ED%8C%A8%ED%96%88%EB%8B%A4-ff0ff86bf55c",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "양승권",
-      "published": "2026-10-14",
-      "summary": "AI 게이트웨이 실패기 0 — 왜 실패를 쓰는가 Continue reading on Medium »"
-    },
-    {
-      "id": "dce75990284e3a366acab7a8c9c1b0a36e2eb5b4",
-      "title": "Beyond the AI Chatbot: How I Built DataGuard AI, an Agentic Data Security Platform",
-      "url": "https://medium.com/@shirazcse/beyond-the-ai-chatbot-how-i-built-dataguard-ai-an-agentic-data-security-platform-cb14eb1fb809",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Shirazcse",
-      "published": "2026-10-14",
-      "summary": "A hands-on journey through AI agents, machine learning, RAG, multi-agent orchestration, evaluation, guardrails, and responsible AI. Continue reading on Medium »"
-    },
-    {
-      "id": "f992f00e022a5af818f8a6c243325e52279b6c28",
-      "title": "Crossing the Threshold: How OpenAI and Anthropic Approach Autonomy and Safety in Financial Agents",
-      "url": "https://latent.space/p/crossing-the-threshold",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "author": "Richard MacManus",
-      "published": "2026-10-14",
-      "summary": "At AI Engineer New York, frontier labs and financial firms explored how to give agents useful autonomy while keeping consequential decisions under control."
-    },
-    {
-      "id": "2b7e1bde39efaba6ced73998e64d4df9c93d0b6d",
-      "title": "Explore 39 Blogs for Advanced AI and Technology Guides",
-      "url": "https://medium.com/@khayyamshah2007/explore-39-blogs-for-advanced-ai-and-technology-guides-e604fee98a9b",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Khayyamshah",
-      "published": "2026-10-14",
-      "summary": "Looking for advanced guides on Artificial Intelligence, Machine Learning, Neural Networks, AI Agents, Automation, Programming, and… Continue reading on Medium »"
-    },
-    {
-      "id": "5c43e67135238b28e99ee571a6e7160656054b82",
-      "title": "From Calling a Model to Building a System: What You Hand Over When AI Takes the Repetitive Work",
-      "url": "https://medium.com/jin-system-architect/from-calling-a-model-to-building-a-system-what-you-hand-over-when-ai-takes-the-repetitive-work-2b336068593c",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "JIN",
-      "published": "2026-10-14",
-      "summary": "Python, structured prompts and API orchestration, then reliability engineering, cost control, and commercial delivery. Read as five… Continue reading on JIN System Architect »"
-    },
-    {
-      "id": "d6ae05888890416206b7eedbd7f3d17c17418104",
-      "title": "Is Meta Muse Too Good to be True?",
-      "url": "https://ai-supremacy.com/p/is-meta-muse-too-good-to-be-true-2026",
-      "source": {
-        "kind": "substack",
-        "name": "AI Supremacy",
-        "feed": "https://www.ai-supremacy.com/feed"
-      },
-      "author": "Michael Spencer",
-      "published": "2026-10-14",
-      "summary": "Argon, Anthropic and the great AI Boom risk factors. AI in Infographics continued. October theme."
-    },
-    {
-      "id": "b6bc6eaa39157467e94a1f34f971cb5e2a21be42",
-      "title": "Lab-in-the-Loop at Compute Speed — Ian Quigley, Leash Bio",
-      "url": "https://latent.space/p/lab-in-the-loop-at-compute-speed",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "author": "Brandon Anderson",
-      "published": "2026-10-14",
-      "summary": "How Leash Bio tamed DELs, the assay that traumatizes everyone, and used the data to catch cheating models. And why that same data is perfect for AI agents learning to think like chemists."
-    },
-    {
-      "id": "6e399c3b18ba11d4d7b48b343d1adc925ec5e596",
-      "title": "LLM Coding Interview Series:12/30[KV Cache and Efficient Autoregressive Inference]",
-      "url": "https://medium.com/@deepakcse2k5/llm-coding-interview-series-12-30-kv-cache-and-efficient-autoregressive-inference-aa4eb1de9832",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Deepak Mishra",
-      "published": "2026-10-14",
-      "summary": "Part 12 of the LLM Coding Interview Series · 🔴 Advanced Continue reading on Medium »"
-    },
-    {
-      "id": "24a3ce56a0bf576be8c950e86d03bf445d793888",
-      "title": "Sharing a Databricks Genie Agent: Who Can See What?",
-      "url": "https://medium.com/@ankity09/sharing-a-databricks-genie-agent-who-can-see-what-6cf7a158e651",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Ankit Yadav",
-      "published": "2026-10-14",
-      "summary": "Follow a regional briefing from shared agent access to each analyst’s data, documents, and write approvals. Continue reading on Medium »"
-    },
-    {
-      "id": "f556bd2a39e7d6017dd2f738cbab4724c7a59636",
-      "title": "Stop Paying for API Keys? The Real Win Is Making LLM Cost an Engineering System",
-      "url": "https://medium.com/jin-system-architect/stop-paying-for-api-keys-the-real-win-is-making-llm-cost-an-engineering-system-8809c3fcbaff",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "JIN",
-      "published": "2026-10-14",
-      "summary": "From Groq’s fast inference to free tiers, model routing, local deployment, and graceful degradation: a practical guide to making LLM spend… Continue reading on JIN System Architect »"
-    },
-    {
-      "id": "a24f84e95a6e9c95930f002029edcaf7f978bed7",
-      "title": "Swap 1 Word in 4 and an AI Text Watermark Can Mostly Disappear",
-      "url": "https://medium.com/@vepanjerigovind/swap-1-word-in-4-and-an-ai-text-watermark-can-mostly-disappear-2ea14826170f",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Govinda Reddy",
-      "published": "2026-10-14",
-      "summary": "How text watermarking uses word-choice patterns, what published evaluations suggest, and why a missing watermark cannot establish who… Continue reading on Medium »"
-    },
-    {
-      "id": "d98721cc3bf76f86fad5d16d1aebf1ed38536b0a",
-      "title": "Week 5, Day 12: My First Steps into Power BI",
-      "url": "https://medium.com/@idrisyusuff/week-5-day-12-my-first-steps-into-power-bi-9fdafce2dd33",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Idris Yusuff",
-      "published": "2026-10-14",
-      "summary": "As I continue my Data Analytics journey at Apex Tech Forge Academy, we have now started exploring Power BI, a business intelligence tool… Continue reading on Medium »"
-    },
-    {
-      "id": "84c1c1a418346e9a09a33830af4519155d010ba1",
-      "title": "Xiaomi MiMo-V2.6: Training in Public, and Why the Model Race Is Still Open",
-      "url": "https://medium.com/@a1078636609/xiaomi-mimo-v2-6-training-in-public-and-why-the-model-race-is-still-open-7182ce712ac2",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Jacky Chang",
-      "published": "2026-10-14",
-      "summary": "Xiaomi has released MiMo-V2.6, a native multimodal agent family in two sizes, Pro and Flash, under the MIT License. The headline number is… Continue reading on Medium »"
     }
   ]
 }
