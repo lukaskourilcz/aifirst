@@ -1,9 +1,165 @@
 {
   "schemaVersion": "boardless-stream/1",
   "stream": "talked-about",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "windowDays": 60,
   "items": [
+    {
+      "id": "6b84350785a994f203ddc0a225bee7c56d2d5765",
+      "title": "An Agent Can’t Enforce a Rule on Evidence It Never Retrieved",
+      "url": "https://medium.com/@igoreduardoai/an-agent-cant-enforce-a-rule-on-evidence-it-never-retrieved-efd77dcb5c9d",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Igor Eduardo",
+      "published": "2026-12-14",
+      "summary": "By Igor Eduardo · Austin, TX · https://igoreduardo.com Continue reading on Medium »"
+    },
+    {
+      "id": "939d5846a52e3b6b8d72eecaf04111c6affca67e",
+      "title": "ElevenLabs Free vs Starter vs Creator: Which Plan a UK Freelancer Actually Needs",
+      "url": "https://medium.com/@curtsdigital/elevenlabs-free-vs-starter-vs-creator-which-plan-a-uk-freelancer-actually-needs-70180b3fda86",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Curt Digital",
+      "published": "2026-12-14",
+      "summary": "The free plan is not licensed for client work. Here is what each plan really buys you, with prices checked on 14 December 2026. Continue reading on Medium »"
+    },
+    {
+      "id": "830702ed5d0d740bc2311f0bc7a5598be4c48c5d",
+      "title": "Is Your Content Ready for RAG? A Document Readiness Check Before You Hire RAG Development Services",
+      "url": "https://medium.com/@starknox9/is-your-content-ready-for-rag-a-document-readiness-check-before-you-hire-rag-development-services-388431756dfc",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Starknox",
+      "published": "2026-12-14",
+      "summary": "Retrieval-augmented generation, usually shortened to RAG, lets an AI model look up your own documents before it answers. The idea is… Continue reading on Medium »"
+    },
+    {
+      "id": "c9708da8b0154b0ee7b9ce311221b168800a73f7",
+      "title": "Langchain’daki ChatOpenRouter Nasıl Kullanılır — 2026",
+      "url": "https://medium.com/@sevki6463/langchaindaki-chatopenrouter-nas%C4%B1l-kullan%C4%B1l%C4%B1r-2026-7cc865092a82",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Şevki Dumankaya",
+      "published": "2026-12-14",
+      "summary": "Merhaba, bugün sizlere ChatOpenRouter’ın ne olduğunu ve nasıl kullanabileceğinizi göstereceğim Continue reading on Medium »"
+    },
+    {
+      "id": "4598d7efe2e23c47a3c9d27c32224e08a4e1f3c4",
+      "title": "SAP Consulting Firms in India: How to Choose the Right Partner for AI-Driven Business…",
+      "url": "https://medium.com/@rpminfotech7/sap-consulting-firms-in-india-how-to-choose-the-right-partner-for-ai-driven-business-c1e636f22cd8",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "RPM Infotech",
+      "published": "2026-12-14",
+      "summary": "India’s business environment is becoming increasingly technology-driven. Organisations across manufacturing, pharmaceuticals, distribution… Continue reading on Medium »"
+    },
+    {
+      "id": "95f12e3544e8102a0bfa9b9906b3501f1c31123a",
+      "title": "Spec Kit: Put the Checks in the Spec, Then Prove They Actually Ran",
+      "url": "https://medium.com/@promptmastershop/spec-kit-put-the-checks-in-the-spec-then-prove-they-actually-ran-505ed4fe3e19",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "PromptMaster",
+      "published": "2026-12-14",
+      "summary": "“All tests pass” is a sentence a coding agent can say truthfully while nothing was checked. The test runner found no tests. Or it found… Continue reading on Medium »"
+    },
+    {
+      "id": "4fc97cc1ad4be29dae5b03f195d8a4f63996f2e4",
+      "title": "Vector Databases, Explained: Finding a Match Without Checking Everything",
+      "url": "https://medium.com/@sunayrevad2005/vector-databases-explained-finding-a-match-without-checking-everything-854e539de587",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Sunayrevad",
+      "published": "2026-12-14",
+      "summary": "How an app searches millions of embeddings in milliseconds, and what it quietly gives up to do it. Continue reading on Medium »"
+    },
+    {
+      "id": "7ce473ee5ba191965338dc7782a09144312a35ff",
+      "title": "What Is the Best AI Training in Bangalore in 2026? Courses, Skills, Fees and Career Opportunities",
+      "url": "https://medium.com/@techshiftto/what-is-the-best-ai-training-in-bangalore-in-2026-courses-skills-fees-and-career-opportunities-3b8c13403c44",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "shifttotech",
+      "published": "2026-12-14",
+      "summary": "Artificial Intelligence is transforming the technology industry. Businesses are using AI to automate operations, analyse large datasets… Continue reading on Medium »"
+    },
+    {
+      "id": "379b8c68f1214cd3fb07d0bc83650fe9b11fd8f5",
+      "title": "What is ZAYA1.5? A Free 8B Coder That Fixes Bugs on Your Mac Mini",
+      "url": "https://medium.com/@lvntblsn/what-is-zaya1-5-a-free-8b-coder-that-fixes-bugs-on-your-mac-mini-bcb5d23867d3",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Levent Bulusan",
+      "published": "2026-12-14",
+      "summary": "Zyphra’s new open model drafts seven tokens at once and scores 61% on SWE-bench Verified. Continue reading on Medium »"
+    },
+    {
+      "id": "028049cf4d3dfcc773fd43b74c1849fb8c87dde3",
+      "title": "When Mobile Money Runs Dry: Predicting Liquidity Stress 30 Days Ahead",
+      "url": "https://medium.com/@gafuaman/when-mobile-money-runs-dry-predicting-liquidity-stress-30-days-ahead-9e70cab38159",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Gafuaman",
+      "published": "2026-12-14",
+      "summary": "How six months of wallet behaviour becomes an early-warning score — and what a 0.90 ROC-AUC actually buys a financial provider. Continue reading on Medium »"
+    },
+    {
+      "id": "31380ede3b101d0962392789cbc13f632c9dbfd5",
+      "title": "Why Correlation Traps Great Models: Shortcut Learning in ML",
+      "url": "https://medium.com/@shaun.siby/why-correlation-traps-great-models-shortcut-learning-in-ml-ad9a607e34c9",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Shaun Siby",
+      "published": "2026-12-14",
+      "summary": "Explains shortcut learning, Clever Hans Effect and why high accuracy can hide total failure. Continue reading on Medium »"
+    },
+    {
+      "id": "a62c193e3a692701302cb14ce78bd4d71b0eb968",
+      "title": "Your AI agent’s refusal rate is not a security control",
+      "url": "https://medium.com/@ashutosh_veriprajna/ai-agent-prompt-injection-testing-refusal-rate-c57b3c538591",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Ashutosh Singhal",
+      "published": "2026-12-14",
+      "summary": "After the fix went in, the test ran the attack email through the support agent 20 times. Continue reading on Medium »"
+    },
     {
       "id": "a9e5a0973ef24d4a2486b6f46d143026d80a2227",
       "title": "AI Made Your Phone More Expensive. When Does It Get Cheaper?",
@@ -5351,187 +5507,6 @@
       "author": "Rohith P",
       "published": "2026-10-16",
       "summary": "Learn how to organize AI instructions using role, context, task, constraints, and output format to generate more useful testing results. Continue reading on Medium »"
-    },
-    {
-      "id": "7908d899cb3e3fcc9a4b43b847f9c3f2a54fd87f",
-      "title": "[AINews] Modal’s $1B ARR, $16B Series D makes it NYC’s newest AI Infra Decacorn, 3x usage and 3x valuation in 5 months, 15x in 1 yr",
-      "url": "https://latent.space/p/ainews-modals-1b-arr-16b-series-d",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-10-15",
-      "summary": "Sandboxes are all you need."
-    },
-    {
-      "id": "c083bd79ae9e75ecde4a794b8db0b816de5d426b",
-      "title": "09370673570شماره خاله #شماره خاله# تهران #شماره خاله# اصفهان شماره خاله #شماره خاله# تهران #شماره…",
-      "url": "https://medium.com/@zzzxx7mm/09370673570%D8%B4%D9%85%D8%A7%D8%B1%D9%87-%D8%AE%D8%A7%D9%84%D9%87-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-%D8%AE%D8%A7%D9%84%D9%87-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-%D8%AE%D8%A7%D9%84%D9%87-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-%D8%AE%D8%A7%D9%84%D9%87-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-%D8%AE%D8%A7%D9%84%D9%87-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-031f93bb2baf",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "7",
-      "published": "2026-10-15",
-      "summary": "شماره خاله #شماره خاله# تهران #شماره خاله# اصفهان شماره خاله #شماره خاله# تهران #شماره خاله# اصفهانf شماره خاله #شماره خاله# تهران #شماره… Continue reading on Medium »"
-    },
-    {
-      "id": "04b4cbace9c84dea69f0b498497aef44ce2d914b",
-      "title": "09370673570شماره خاله #شماره خاله# تهران #شماره خاله# اصفهان شماره خاله #شماره خاله# تهران #شماره…",
-      "url": "https://medium.com/@zzzxx7mm/09370673570%D8%B4%D9%85%D8%A7%D8%B1%D9%87-%D8%AE%D8%A7%D9%84%D9%87-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-%D8%AE%D8%A7%D9%84%D9%87-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-%D8%AE%D8%A7%D9%84%D9%87-%D8%A7%D8%B5%D9%81%D9%87%D8%A7%D9%86-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-%D8%AE%D8%A7%D9%84%D9%87-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-%D8%AE%D8%A7%D9%84%D9%87-%D8%AA%D9%87%D8%B1%D8%A7%D9%86-%D8%B4%D9%85%D8%A7%D8%B1%D9%87-065423c23106",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "7",
-      "published": "2026-10-15",
-      "summary": "شماره خاله #شماره خاله# تهران #شماره خاله# اصفهان شماره خاله #شماره خاله# تهران #شماره خاله# اصفهانf شماره خاله #شماره خاله# تهران #شماره… Continue reading on Medium »"
-    },
-    {
-      "id": "72cf91baea4783a747072f9c81103cb58c240c31",
-      "title": "AI Assurance Discusses Industrial Competitiveness in the AI Era with Japan’s MIC and Hiroshima…",
-      "url": "https://medium.com/@hide.pollini.kenkou/ai-assurance-discusses-industrial-competitiveness-in-the-ai-era-with-japans-mic-and-hiroshima-7ec917606bf2",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "AI Assurance , Inc.",
-      "published": "2026-10-15",
-      "summary": "AI Assurance, Inc. participated in a conference session exploring quality and trust in the AI era from three distinct perspectives… Continue reading on Medium »"
-    },
-    {
-      "id": "ef2e455b50ac0cd4cf9100bdab4b7496a729ba79",
-      "title": "Bagaimana Cara Membuat Sistem Rekomendasi seperti Netflix dengan Deep Learning?",
-      "url": "https://medium.com/@ditafebywordpress/bagaimana-cara-membuat-sistem-rekomendasi-seperti-netflix-dengan-deep-learning-8330c42b70e3",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Ditafeby",
-      "published": "2026-10-15",
-      "summary": "The takeaway Continue reading on Medium »"
-    },
-    {
-      "id": "be7864d99b6373b7de8a3a0ae1b76d8a73a6d702",
-      "title": "Beyond the Window: Engineering Autonomous Systems with Meta’s Muse Wonder",
-      "url": "https://medium.com/ai-simplified-in-plain-english/beyond-the-window-engineering-autonomous-systems-with-metas-muse-wonder-0b5bc60bcb2a",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Frank Morales Aguilera",
-      "published": "2026-10-15",
-      "summary": "Frank Morales Aguilera, BEng, MEng, SMIEEE Continue reading on AI Simplified in Plain English »"
-    },
-    {
-      "id": "f52efefe8143ebc38e63b2ebcb0680957942c7ef",
-      "title": "LLM Coding Interview Series: 14/30 [Efficient Attention]",
-      "url": "https://medium.com/@deepakcse2k5/llm-coding-interview-series-14-30-efficient-attention-c816415b6b04",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Deepak Mishra",
-      "published": "2026-10-15",
-      "summary": "Online Softmax and the Idea Behind FlashAttention Continue reading on Medium »"
-    },
-    {
-      "id": "1d00a1bc2d17aff193b8afe087252137dbaa17a6",
-      "title": "SARIMA, Prophet and DeepAR Head-to-Head: Load History and Dates Only, against the Same Day Last…",
-      "url": "https://medium.com/@sakamoto2000.kim/sarima-prophet-and-deepar-head-to-head-load-history-and-dates-only-against-the-same-day-last-9c235aa6ecb4",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Kasumi",
-      "published": "2026-10-15",
-      "summary": "Part 5 of the ARIMA, GluonTS and fbprophet series Continue reading on Medium »"
-    },
-    {
-      "id": "c9a90bffe61cf891bba089ea829d744f0fc129dc",
-      "title": "SARIMA、Prophet、DeepAR 同場回測：只用負載歷史與日期，對照「上週同一天」",
-      "url": "https://medium.com/@sakamoto2000.kim/sarima-prophet-deepar-%E5%90%8C%E5%A0%B4%E5%9B%9E%E6%B8%AC-%E5%8F%AA%E7%94%A8%E8%B2%A0%E8%BC%89%E6%AD%B7%E5%8F%B2%E8%88%87%E6%97%A5%E6%9C%9F-%E5%B0%8D%E7%85%A7-%E4%B8%8A%E9%80%B1%E5%90%8C%E4%B8%80%E5%A4%A9-6c1964d4febb",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Kasumi",
-      "published": "2026-10-15",
-      "summary": "SARIMA, Prophet and DeepAR Head-to-Head: Load History and Dates Only, against the Same Day Last Week — Part 5 of the ARIMA, GluonTS and… Continue reading on Medium »"
-    },
-    {
-      "id": "c42e959230fe1c04d8935f925de2cda26af932bb",
-      "title": "Suno Can Now Talk, and It Scores Its Own Soundtrack. Here’s How to Get Good Results From Speech",
-      "url": "https://medium.com/@krunalkrish123/suno-can-now-talk-and-it-scores-its-own-soundtrack-heres-how-to-get-good-results-from-speech-379278eb42c7",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Krish",
-      "published": "2026-10-15",
-      "summary": "Suno has always been about songs. On October 1, it opened a beta of something different: Speech, a mode that generates a spoken voice and… Continue reading on Medium »"
-    },
-    {
-      "id": "d5773b2f60b8071c950e7345268d40cf6c7f99f3",
-      "title": "Teaching Machines What Similarity Means: A 2005 Paper That Helps Explain Representation Learning",
-      "url": "https://vnaghshin.medium.com/teaching-machines-what-similarity-means-a-2005-paper-that-helps-explain-representation-learning-5e2e752748bc",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Vahid Naghshin",
-      "published": "2026-10-15",
-      "summary": "What a 2005 face verification paper teaches us about what neural networks learn to care about Continue reading on Medium »"
-    },
-    {
-      "id": "cdb01fe8cb1e2de2a1f424e7164af86f2e24d640",
-      "title": "The Smarter Model Made Your Feature Worse",
-      "url": "https://medium.com/@jaberadam2001/the-smarter-model-made-your-feature-worse-ef97f7ceaacd",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Adam Jaber",
-      "published": "2026-10-15",
-      "summary": "Picture a pull request with a one-line diff. Continue reading on Medium »"
-    },
-    {
-      "id": "dc8e4ddf028e7cb6e04035a347b26e10c7fc21f5",
-      "title": "Turn Insights Into Real Website Growth!",
-      "url": "https://medium.com/@aiseoandgeo/turn-insights-into-real-website-growth-311a65f23d7f",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "AISEOgic - AI SEO & GEO Growth Audit",
-      "published": "2026-10-15",
-      "summary": "Want better rankings, more relevant visitors, and stronger online visibility? The key is understanding what’s holding your website back… Continue reading on Medium »"
-    },
-    {
-      "id": "41c3c04694055f9db1d85fa2334efad46b7af29c",
-      "title": "You Have No Idea How Close the AI Bubble Is to Popping",
-      "url": "https://thealgorithmicbridge.com/p/you-have-no-idea-how-close-the-ai",
-      "source": {
-        "kind": "substack",
-        "name": "The Algorithmic Bridge",
-        "feed": "https://www.thealgorithmicbridge.com/feed"
-      },
-      "author": "Alberto Romero",
-      "published": "2026-10-15",
-      "summary": "The signs have aligned"
     }
   ]
 }
