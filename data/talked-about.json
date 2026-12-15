@@ -1,9 +1,165 @@
 {
   "schemaVersion": "boardless-stream/1",
   "stream": "talked-about",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "windowDays": 60,
   "items": [
+    {
+      "id": "102c8a5848b22a25d92ed11327ca2651f3baee53",
+      "title": "3 LLM Servers, 2 Different Jobs: Pick vLLM, SGLang or llama.cpp by Your Hardware, Not the Hype",
+      "url": "https://revisit-tech.medium.com/3-llm-servers-2-different-jobs-pick-vllm-sglang-or-llama-cpp-by-your-hardware-not-the-hype-d0ae3e0fcffd",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Manoj",
+      "published": "2026-12-15",
+      "summary": "Picture a SaaS team in Kochi that builds support automation for Indian lenders. (I made this team up, but you’ve probably sat in this… Continue reading on Medium »"
+    },
+    {
+      "id": "9740d79190bdf4b4b3fef4ab07abf6be67bd233b",
+      "title": "AI, My Heart & My Head",
+      "url": "https://ion-oaie.medium.com/ai-my-heart-my-head-d6470f41df9b",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "calculito",
+      "published": "2026-12-15",
+      "summary": "The other day I opened my favorite AI and typed, “I’m not doing well today.” Back came: “I’m sorry you’re not feeling well today. Take a… Continue reading on Medium »"
+    },
+    {
+      "id": "0abc95fc272254fd6b3cb1fe6212fe2106e2b751",
+      "title": "Billed before step 1: 4.5–8.5 minutes of cold start on a rented RTX 4090",
+      "url": "https://medium.com/@whiteandy21321/billed-before-step-1-4-5-8-5-minutes-of-cold-start-on-a-rented-rtx-4090-53403d3bb373",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Whiteandy",
+      "published": "2026-12-15",
+      "summary": "Sticker $/hr starts when the instance is up. Training wall time starts later. On short fine-tunes the gap is not noise — it is a separate… Continue reading on Medium »"
+    },
+    {
+      "id": "5d797a8671c2cc33f8ae714245370564cac74d58",
+      "title": "Google Agent Gateway Tutorial: Shared LLM Token Budget Policies",
+      "url": "https://medium.com/@tidianestano/google-agent-gateway-tutorial-shared-llm-token-budget-policies-0cf35bc04f49",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Tidianestano",
+      "published": "2026-12-15",
+      "summary": "Learn to configure Google Agent Gateway token aggregation, shared token pools, dry-run policies, HTTP 429 enforcement, and Cloud Monitoring. Continue reading on Medium »"
+    },
+    {
+      "id": "2385b1ddde94f220e37e965e40fec1eb57348ac0",
+      "title": "How Data Science and Computer Vision Can Detect Foreign Materials in the Cashew Processing Industry",
+      "url": "https://medium.com/@moorthykrishna8311/how-data-science-and-computer-vision-can-detect-foreign-materials-in-the-cashew-processing-industry-797905405829",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Moorthykrishna",
+      "published": "2026-12-15",
+      "summary": "A Practical Application of Artificial Intelligence in Food Quality Inspection Continue reading on Medium »"
+    },
+    {
+      "id": "a76a184e18a4880a0c9019dd204d98d4ecb6a5ca",
+      "title": "How I use Hermes and Claude to turn a voice note into a launch plan",
+      "url": "https://medium.com/@kelvin.kwan3188/how-i-use-hermes-and-claude-to-turn-a-voice-note-into-a-launch-plan-bac057dad305",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Mart Kwan",
+      "published": "2026-12-15",
+      "summary": "One agent gathers the evidence. Another creates the drafts. My business notes keep the work connected, and I approve what goes out. Continue reading on Medium »"
+    },
+    {
+      "id": "23111c5ae7ef08a95fc391e8cce9c64786420671",
+      "title": "I Gave a GLM-OCR 900M 30 Invoices. It Turned Every One Into Correct JSON.",
+      "url": "https://inamdaraditya.medium.com/i-gave-a-glm-ocr-900m-30-invoices-it-turned-every-one-into-correct-json-5e8088eb163f",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Aditya Inamdar",
+      "published": "2026-12-15",
+      "summary": "Z.ai’s 900M-parameter document model, 240 measured runs on a 6 GB RTX 3060. All 30 invoices returned valid JSON with every field matching… Continue reading on Medium »"
+    },
+    {
+      "id": "730455cc04366c3484c58e7ff06e00d7ebf7a0b6",
+      "title": "I Ran Two Tiny Vision-Language Models on My GPU. The Smaller One Was 13 Times Slower.",
+      "url": "https://inamdaraditya.medium.com/i-ran-two-tiny-vision-language-models-on-my-gpu-the-smaller-one-was-13-times-slower-4c5b1d2d7d16",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Aditya Inamdar",
+      "published": "2026-12-15",
+      "summary": "What 464 OCR benchmark runs on an RTX 3060 taught me about LightOnOCR, linear attention, GPU kernels and the surprising difference between… Continue reading on Medium »"
+    },
+    {
+      "id": "3ec22a2df548cda17a5dfcbec465dbb492d7e3c9",
+      "title": "Multi-Agent Crash Recovery in langchainrust: Reusing Subtasks and Controlling Duplicate Execution",
+      "url": "https://medium.com/@1989575022/multi-agent-crash-recovery-in-langchainrust-reusing-subtasks-and-controlling-duplicate-execution-b377b520bdb2",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "laolei",
+      "published": "2026-12-15",
+      "summary": "Project repository: https://github.com/atliliw/langchainrust Continue reading on Medium »"
+    },
+    {
+      "id": "56d9f9a56e1f9101a011704be8d860dc30b95516",
+      "title": "Stop Re-Explaining Yourself to AI: Build a Personal Context File in 15 Minutes",
+      "url": "https://medium.com/the-sunday-journal/stop-re-explaining-yourself-to-ai-build-a-personal-context-file-in-15-minutes-ab61875fb4ba",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Justin Brobbs",
+      "published": "2026-12-15",
+      "summary": "One reusable text file tells any AI who you are, what you’re working on, and how you want it done, so every new chat starts where the last… Continue reading on The Sunday Journal »"
+    },
+    {
+      "id": "3a6b29d2b0063f7810a8829cf20b234badf69f33",
+      "title": "U or Jij? How to Choose the Right “You” When You Speak Dutch",
+      "url": "https://medium.com/@support_73420/u-or-jij-how-to-choose-the-right-you-when-you-speak-dutch-c6f41b200382",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "HelloPanda",
+      "published": "2026-12-15",
+      "summary": "A practical guide to formal and informal address in Dutch, and how to make the choice without stopping mid sentence Continue reading on Medium »"
+    },
+    {
+      "id": "11d79fea50df8568d9dd124770fdd258b4505c90",
+      "title": "Your 6 Million Vectors Probably Don’t Need a Vector Database. Do This Math First",
+      "url": "https://revisit-tech.medium.com/your-6-million-vectors-probably-dont-need-a-vector-database-do-this-math-first-c3ad76d6c764",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Manoj",
+      "published": "2026-12-15",
+      "summary": "An e-commerce company in Pune runs customer support on PostgreSQL. (Made-up company, very real meeting.) About 2 million help articles… Continue reading on Medium »"
+    },
     {
       "id": "6b84350785a994f203ddc0a225bee7c56d2d5765",
       "title": "An Agent Can’t Enforce a Rule on Evidence It Never Retrieved",
@@ -55,6 +211,19 @@
       "author": "Şevki Dumankaya",
       "published": "2026-12-14",
       "summary": "Merhaba, bugün sizlere ChatOpenRouter’ın ne olduğunu ve nasıl kullanabileceğinizi göstereceğim Continue reading on Medium »"
+    },
+    {
+      "id": "9dfd42f21d79766e30458db777d32f0a226d173b",
+      "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+      "url": "https://interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+      "source": {
+        "kind": "substack",
+        "name": "Interconnects",
+        "feed": "https://www.interconnects.ai/feed"
+      },
+      "author": "Florian Brand",
+      "published": "2026-12-14",
+      "summary": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo"
     },
     {
       "id": "4598d7efe2e23c47a3c9d27c32224e08a4e1f3c4",
@@ -5339,174 +5508,6 @@
       "author": "Saksham Chaudhary",
       "published": "2026-10-17",
       "summary": "Lessons from my first Capture The Flag competition as a beginner. Continue reading on Medium »"
-    },
-    {
-      "id": "483d6307e687a2d8c3a870289c58f09535bb969c",
-      "title": "[AINews] Agents disprove Polysemanticity; greatly improve Interpretability & Alignment",
-      "url": "https://latent.space/p/ainews-agents-disprove-polysemanticity",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-10-16",
-      "summary": "Nick Cammarata out of nowhere with some major claims!"
-    },
-    {
-      "id": "b7d65282369f2e5c9638d13f16083d3dace75638",
-      "title": "4 Under-the-Radar AI Tools",
-      "url": "https://medium.com/git-connected/4-under-the-radar-ai-tools-ee091f076fe5",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Graham Waters",
-      "published": "2026-10-16",
-      "summary": "Number 3 surprised me Continue reading on GlassBox »"
-    },
-    {
-      "id": "d22d7952b0647578256dec61d344485819d54cae",
-      "title": "5 Remote Jobs So Desperate for Workers (They’ll Hire You on the Spot)",
-      "url": "https://medium.com/@its4everyone0/5-remote-jobs-so-desperate-for-workers-theyll-hire-you-on-the-spot-cd32a0e7a0c2",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Its4everyone",
-      "published": "2026-10-16",
-      "summary": "Discover five remote job opportunities. Continue reading on Medium »"
-    },
-    {
-      "id": "112fe4a81c68ce43c105c19384a91e7432964c04",
-      "title": "Beyond Deployment: Building Self-Healing Machine Learning Pipelines with MLOps",
-      "url": "https://medium.com/@faisaldarjee9/beyond-deployment-building-self-healing-machine-learning-pipelines-with-mlops-0db0fb21fad1",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Faisaldarjee",
-      "published": "2026-10-16",
-      "summary": "Deploying your model is not the finish line. It’s the moment it starts to decay. Continue reading on Medium »"
-    },
-    {
-      "id": "dfe3f7e135b5c3fb9d5c832cdf9bf73a0dc0bb32",
-      "title": "Canary Deployment: Safer Releases for Machine Learning Models",
-      "url": "https://medium.com/@khanmantasha67890/canary-deployment-safer-releases-for-machine-learning-models-9b33b1dc1aa1",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Khan Mantasha",
-      "published": "2026-10-16",
-      "summary": "Your new model beat the old one in the notebook. Production might disagree. Here’s how to release ML models to 5% of traffic first, and… Continue reading on Medium »"
-    },
-    {
-      "id": "620f76b6b533549d7433687cbda4591a8d15a24a",
-      "title": "Inside the Machine: How LLMs and Small Language Models Really Work",
-      "url": "https://medium.com/@pabodha726/inside-the-machine-how-llms-and-small-language-models-really-work-018f985d3cd2",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Pabodha Wanniarachchi",
-      "published": "2026-10-16",
-      "summary": "A simple guide for people who use AI but wonder what is happening inside it. Continue reading on Medium »"
-    },
-    {
-      "id": "f402f3e5404844ad735fc0120ba30a3b95635cb7",
-      "title": "LLM Coding Interview Series: 16/30 [Parameter-Efficient Fine-Tuning]",
-      "url": "https://medium.com/models-to-systems/llm-coding-interview-series-16-30-parameter-efficient-fine-tuning-cd882b18519b",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Deepak Mishra",
-      "published": "2026-10-16",
-      "summary": "Implementing LoRA from Scratch Continue reading on Models to Systems »"
-    },
-    {
-      "id": "8a1a9164fd94bdcd8651b7ac503eb96c9ca7d9f6",
-      "title": "ML Technical Debt: The Hidden Cost of Machine Learning Systems",
-      "url": "https://medium.com/@ayeshakhatoon.c/ml-technical-debt-the-hidden-cost-of-machine-learning-systems-ea3c8a1439a0",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Ayesha Khatoon",
-      "published": "2026-10-16",
-      "summary": "Why a model that works today can become difficult and expensive to maintain tomorrow Continue reading on Medium »"
-    },
-    {
-      "id": "82d0ec8479de2685ad87d4a4bf4804efa33a22f3",
-      "title": "NVIDIA Nemotron 3.5",
-      "url": "https://medium.com/codetodeploy/nvidia-nemotron-3-5-96b97f5f01b6",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Greek Ai",
-      "published": "2026-10-16",
-      "summary": "With 120 billion parameters, multimodal reasoning, customizable open weights, and a new 24GB local model, NVIDIA is making a strong case… Continue reading on CodeToDeploy »"
-    },
-    {
-      "id": "af4e8727cf0bd1fb49c19e8ddf2938e7b6c63e4a",
-      "title": "Opus 5.5 Is 20% Cheaper Than Opus 5. But Browser-Based Scraping Can Cost 17× More in One Scenario.",
-      "url": "https://medium.com/@andywilson0924/opus-5-5-is-20-cheaper-than-opus-5-but-browser-based-scraping-can-cost-17-more-in-one-scenario-c0c1b9b26853",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Andy Wilson",
-      "published": "2026-10-16",
-      "summary": "Claude Opus 5.5 is 20% cheaper than Opus 5 at the API list-price level. Anthropic also reports that a typical workload in its own tests… Continue reading on Medium »"
-    },
-    {
-      "id": "018aaa4d53437c77bf1cd6ec34a9c918e88de329",
-      "title": "Prompt Versioning and Regression Testing in LLMOps: Treat Your Prompts Like Production Code",
-      "url": "https://medium.com/@mhp2/prompt-versioning-and-regression-testing-in-llmops-treat-your-prompts-like-production-code-4d1f6929cb63",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Mhp",
-      "published": "2026-10-16",
-      "summary": "Subtitle: Why “I just tweaked the wording” is the most dangerous sentence in an LLM team, and how to make it safe. Continue reading on Medium »"
-    },
-    {
-      "id": "a628aea274c5c693e3214d5c8a1c5eff3ab41cfb",
-      "title": "Shadow Deployment: Testing ML Models Without Affecting Users",
-      "url": "https://medium.com/@ayeshakhatoon.c/shadow-deployment-testing-ml-models-without-affecting-users-7c7707494347",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Ayesha Khatoon",
-      "published": "2026-10-16",
-      "summary": "A practical look at testing a new model before letting it make real decisions Continue reading on Medium »"
-    },
-    {
-      "id": "6d7d5393d0578997b341d4afea5c3a0071840bfc",
-      "title": "What Is Structured Prompting? A Practical Guide for QA Engineers",
-      "url": "https://medium.com/@rohithgowda1993/what-is-structured-prompting-a-practical-guide-for-qa-engineers-fc57f1ff446a",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Rohith P",
-      "published": "2026-10-16",
-      "summary": "Learn how to organize AI instructions using role, context, task, constraints, and output format to generate more useful testing results. Continue reading on Medium »"
     }
   ]
 }
