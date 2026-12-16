@@ -1,9 +1,165 @@
 {
   "schemaVersion": "boardless-stream/1",
   "stream": "talked-about",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "windowDays": 60,
   "items": [
+    {
+      "id": "0522d7526720fdccb7c59db06d4926d7bd5ce79b",
+      "title": "AI Doesn’t Make You Smarter. It Makes You Lazy and Dependent",
+      "url": "https://medium.com/skillstuff/ai-doesnt-make-you-smarter-it-makes-you-lazy-and-dependent-db185ab28ee5",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Shayan Ali",
+      "published": "2026-12-16",
+      "summary": "We gave machines the job of thinking for us. Now we’re slowly forgetting how to think without them. Continue reading on Skill Stuff »"
+    },
+    {
+      "id": "329f85d08411d176cd7c5ec784fa64451d0a1300",
+      "title": "Deterministic Guardrails Around Probabilistic LLMs",
+      "url": "https://medium.com/@jvarmani/deterministic-guardrails-around-probabilistic-llms-960ca016ff4a",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Joe Armani",
+      "published": "2026-12-16",
+      "summary": "Originally published on joearmani.com. This Medium version is syndicated for distribution. The original version lives on joearmani.com. Continue reading on Medium »"
+    },
+    {
+      "id": "81d4905cb7f8429056f7ae445c3344247fadd0c6",
+      "title": "Everyone Is Building AI Agents. But Who Is Making Them Reliable?",
+      "url": "https://medium.com/@prasadsajjan81/everyone-is-building-ai-agents-but-who-is-making-them-reliable-366b29e27a5d",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Basavprasad Sajjanshetty",
+      "published": "2026-12-16",
+      "summary": "Everyone Is Building AI Agents. But Who Is Making Them Reliable? Continue reading on Medium »"
+    },
+    {
+      "id": "86a7250334bcbacce4e9be12023b55a57ecb1f21",
+      "title": "How GPUs Actually Work: From Transistors to LLM Inference | GPU Architecture Explained",
+      "url": "https://devopslearning.medium.com/how-gpus-actually-work-from-transistors-to-llm-inference-gpu-architecture-explained-3c8cb22e2eec",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Prashant Lakhera",
+      "published": "2026-12-16",
+      "summary": "Have you ever wondered what happens inside a GPU when you ask ChatGPT a simple question like “What is Artificial Intelligence?” Continue reading on Medium »"
+    },
+    {
+      "id": "9a8bd6aa1b6f91706016c560e384d2c800f866fa",
+      "title": "I Compared 5 Ways to Add AI to an Existing Application. The Differences Matter More Than You Think.",
+      "url": "https://ai.plainenglish.io/i-compared-5-ways-to-add-ai-to-an-existing-application-the-differences-matter-more-than-you-think-d61e016ee296",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Muhammad Qasim",
+      "published": "2026-12-16",
+      "summary": "From simple API integrations to autonomous agents, choosing the right AI architecture can determine whether your feature becomes a useful… Continue reading on Artificial Intelligence in Plain English »"
+    },
+    {
+      "id": "e9a079d3d0b6a479fd478510d96053f35372c663",
+      "title": "Machine Learning vs Deep Learning vs Generative AI: Difference Explained Simply for Students",
+      "url": "https://medium.com/@blackboardbytes/machine-learning-vs-deep-learning-vs-generative-ai-difference-explained-simply-for-students-33b2bdf51818",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Blackboard Bytes",
+      "published": "2026-12-16",
+      "summary": "Machine learning, deep learning and generative AI are not three separate subjects competing with each other. They fit inside one another… Continue reading on Medium »"
+    },
+    {
+      "id": "30b6b5ee1b4008aec41070f96ee64b091c89dafd",
+      "title": "My Revenue Went From $20,000 to $30,000 a Month. It Cost Me Nothing.",
+      "url": "https://yana-g-y.medium.com/my-revenue-went-from-20-000-to-30-000-a-month-it-cost-me-nothing-291f88b6f7a6",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Yana G.Y.",
+      "published": "2026-12-16",
+      "summary": "Same tools, same subscriptions. My only thought was, why didn’t I do it earlier? Continue reading on Medium »"
+    },
+    {
+      "id": "7bd34cdc1e0f5c3f4defc7d725e484978c67d42a",
+      "title": "Papers Explained 648: DR Tulu 2",
+      "url": "https://ritvik19.medium.com/papers-explained-648-dr-tulu-2-ef30e1637b32",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Ritvik Rastogi",
+      "published": "2026-12-16",
+      "summary": "DR-Anything is a framework that co-designs research tasks and simulated search environments for long-horizon RL. Given a document… Continue reading on Medium »"
+    },
+    {
+      "id": "ce849e7b466b720042f66543eb6f90af99ac0ecd",
+      "title": "The job autofill extension I do recommend",
+      "url": "https://techwizard-x.medium.com/the-job-autofill-extension-i-do-recommend-7076bb2b3705",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "TechWizard",
+      "published": "2026-12-16",
+      "summary": "The part of job hunting I dreaded Continue reading on Medium »"
+    },
+    {
+      "id": "5bd3093f75ee6b38191e815d2e10a4d234eb23f2",
+      "title": "Title: How to Learn AI From Scratch: A Beginner’s Roadmap for Students",
+      "url": "https://medium.com/@bloomtuskstechnologies/title-how-to-learn-ai-from-scratch-a-beginners-roadmap-for-students-d044f8019028",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Bloomtusks Technologies",
+      "published": "2026-12-16",
+      "summary": "“I want to learn AI, but where do I even start?” Almost every beginner asks this. Videos throw around words like machine learning, deep… Continue reading on Medium »"
+    },
+    {
+      "id": "99cffc9255ebc39e7a0cc76336765e4591d3bf04",
+      "title": "What Companies Look for Before Scaling Physical AI: Reliability, Scalability, and Continuous…",
+      "url": "https://medium.com/nc-ai/what-companies-look-for-before-scaling-physical-ai-reliability-scalability-and-continuous-e249d5c84feb",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "NC AI",
+      "published": "2026-12-16",
+      "summary": "Lessons from Motional’s robotaxis, Boston Dynamics’ Stretch at DHL, and Amazon’s AI-driven lab with Lila Sciences Continue reading on NC AI »"
+    },
+    {
+      "id": "8b548565efcfe5429966b803c38056de5b4e2312",
+      "title": "What Happens When AI Agents Work Together?",
+      "url": "https://medium.com/@fluxadvertiseagency/what-happens-when-ai-agents-work-together-d0a405466f06",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Muhammad Muzamil",
+      "published": "2026-12-16",
+      "summary": "Can you picture a situation in which an AI application is being asked to formulate a business, conduct a research, create a report, and… Continue reading on Medium »"
+    },
     {
       "id": "102c8a5848b22a25d92ed11327ca2651f3baee53",
       "title": "3 LLM Servers, 2 Different Jobs: Pick vLLM, SGLang or llama.cpp by Your Hardware, Not the Hype",
@@ -42,6 +198,32 @@
       "author": "Whiteandy",
       "published": "2026-12-15",
       "summary": "Sticker $/hr starts when the instance is up. Training wall time starts later. On short fine-tunes the gap is not noise — it is a separate… Continue reading on Medium »"
+    },
+    {
+      "id": "cb4355d7a4e316fe379d01395c16d3d7dbdd3c69",
+      "title": "Can you trust Hugging Face downloads as a metric of success?",
+      "url": "https://interconnects.ai/p/can-you-trust-hugging-face-downloads",
+      "source": {
+        "kind": "substack",
+        "name": "Interconnects",
+        "feed": "https://www.interconnects.ai/feed"
+      },
+      "author": "Nathan Lambert",
+      "published": "2026-12-15",
+      "summary": "+ a constant acceleration in local model adoption across 2026."
+    },
+    {
+      "id": "65b2d7e32547e4d7029fadafa726077c5b85ccc9",
+      "title": "Claude Duet, Skydive and the path to an AI Operating System",
+      "url": "https://ai-supremacy.com/p/claude-duet-skydive-and-the-ai-native-operating-system-her-2026",
+      "source": {
+        "kind": "substack",
+        "name": "AI Supremacy",
+        "feed": "https://www.ai-supremacy.com/feed"
+      },
+      "author": "Michael Spencer",
+      "published": "2026-12-15",
+      "summary": "The scaffolding of how an AI OS might work is coming into shape. You ready to dive in? Brief impressions and guide."
     },
     {
       "id": "5d797a8671c2cc33f8ae714245370564cac74d58",
@@ -146,6 +328,19 @@
       "author": "HelloPanda",
       "published": "2026-12-15",
       "summary": "A practical guide to formal and informal address in Dutch, and how to make the choice without stopping mid sentence Continue reading on Medium »"
+    },
+    {
+      "id": "5d89b7da4c7aa77dcb46cdec4af517e805b99837",
+      "title": "Why Making ChatGPT 1,000x Smarter Won’t Solve OpenAI’s Problems",
+      "url": "https://thealgorithmicbridge.com/p/why-making-chatgpt-1000x-smarter",
+      "source": {
+        "kind": "substack",
+        "name": "The Algorithmic Bridge",
+        "feed": "https://www.thealgorithmicbridge.com/feed"
+      },
+      "author": "Alberto Romero",
+      "published": "2026-12-15",
+      "summary": "The diminishing returns of intelligence"
     },
     {
       "id": "11d79fea50df8568d9dd124770fdd258b4505c90",
@@ -5327,187 +5522,6 @@
       "author": "Tim Wu",
       "published": "2026-10-18",
       "summary": "客人說「我要一碗鱸魚粥」。 Continue reading on Medium »"
-    },
-    {
-      "id": "dc3d830e0a0da47370bc164d94efeb764de46e29",
-      "title": "[AINews] High Taste Testers Ep. 1",
-      "url": "https://latent.space/p/ainews-high-taste-testers-ep-1",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-10-17",
-      "summary": "a quiet day lets us pilot a new show"
-    },
-    {
-      "id": "bc208933ecc5142d1495b57427f776c0ec2b0267",
-      "title": "3–49. Generation of the Actuation Vector–Symbolic Vector and Etymon Numbering / Go.05",
-      "url": "https://medium.com/@ghvitra/3-49-generation-of-the-actuation-vector-symbolic-vector-and-etymon-numbering-go-05-791c8b9a28fb",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Indriya",
-      "published": "2026-10-17",
-      "summary": "Generation of the Actuation Vector–Symbolic Vector and Etymon Numbering / Go.05 Continue reading on Medium »"
-    },
-    {
-      "id": "c81516ce0bcbe24ad42827020c2b08dca68e2134",
-      "title": "Create High-Performing X (Twitter) Posts in 1 Minute Using Grok & AI: The Ultimate Rewriting Guide",
-      "url": "https://medium.com/@kmal777/create-high-performing-x-twitter-posts-in-1-minute-using-grok-ai-the-ultimate-rewriting-guide-74403aa56b27",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Tessa kss",
-      "published": "2026-10-17",
-      "summary": "Prologue: Why Is Your X Account Stuck Despite Hours of Work? Continue reading on Medium »"
-    },
-    {
-      "id": "1be51fb890e337531d728f0e0c8c7ffa7aca4ce6",
-      "title": "How I Built an AI Trading Bot That Turns Plain English Into Backtested Strategies",
-      "url": "https://medium.com/@kefibechir36/how-i-built-an-ai-trading-bot-that-turns-plain-english-into-backtested-strategies-23e7ad8ee342",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Mohamed Bechir Kefi",
-      "published": "2026-10-17",
-      "summary": "LLM to JSON, schema validation, a self-repair loop and an event-driven backtester in Python. What worked, what broke, and what my logs… Continue reading on Medium »"
-    },
-    {
-      "id": "26acdbb473887b9aed435dfe1cbe06e205cceeaa",
-      "title": "How to build AI systems that remember the right things at the right time",
-      "url": "https://medium.com/@kundanscode/how-to-build-ai-systems-that-remember-the-right-things-at-the-right-time-ef0154e1b1e7",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "~Kundan",
-      "published": "2026-10-17",
-      "summary": "Core idea: A language model can use the context supplied to it, but the application must decide what to preserve, where to store it, when… Continue reading on Medium »"
-    },
-    {
-      "id": "25ae03e2bf6fdc350585d53f4ace7d72d488650a",
-      "title": "LangChain Part 7: Middleware Untuk Mengendalikan Agen di Setiap Titik Eksekusi",
-      "url": "https://medium.com/@fikarchamiiiim/langchain-part-7-middleware-untuk-mengendalikan-agen-di-setiap-titik-eksekusi-d4f523a1c3d1",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Zulfikar Chamim",
-      "published": "2026-10-17",
-      "summary": "Pada bagian sebelumnya, anda sudah membuat agen yang mampu menjawab pertanyaan berdasarkan dokumen milik sendiri. Namun, semakin dekat… Continue reading on Medium »"
-    },
-    {
-      "id": "3e230293fdca34a2e709cfa1b8ad11e6ecabc742",
-      "title": "LLM Coding Interview Series: 18/30 [Retrieval-Augmented Generation (RAG)]",
-      "url": "https://medium.com/models-to-systems/llm-coding-interview-series-18-30-retrieval-augmented-generation-rag-00864084fcf8",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Deepak Mishra",
-      "published": "2026-10-17",
-      "summary": "Chunking, Retrieval, BM25, and Reranking from Scratch Continue reading on Models to Systems »"
-    },
-    {
-      "id": "b76ad812f94bab008ad5c4cdc9cd2ec687c197fb",
-      "title": "MCP Explained: What Happens When AI Connects to the Outside World?",
-      "url": "https://medium.com/@sameerathore4624/mcp-explained-what-happens-when-ai-connects-to-the-outside-world-f9adfbf22393",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Sameer Rathore",
-      "published": "2026-10-17",
-      "summary": "Continue reading on Medium »"
-    },
-    {
-      "id": "2524f385929c5deba54e1ed1e1c150c7e8846203",
-      "title": "Meta shakes up the frontiers, open and closed",
-      "url": "https://interconnects.ai/p/meta-shakes-up-the-frontiers-open",
-      "source": {
-        "kind": "substack",
-        "name": "Interconnects",
-        "feed": "https://www.interconnects.ai/feed"
-      },
-      "author": "Nathan Lambert",
-      "published": "2026-10-17",
-      "summary": "US open weights are back!"
-    },
-    {
-      "id": "a82684974ac624727ae15e4b75d546a13b6270eb",
-      "title": "SARIMAX Load Forecasting (2): Load plus Temperature and Calendar, against SARIMA and the Same Day…",
-      "url": "https://medium.com/@sakamoto2000.kim/sarimax-load-forecasting-2-load-plus-temperature-and-calendar-against-sarima-and-the-same-day-bffc7984a5c8",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Kasumi",
-      "published": "2026-10-17",
-      "summary": "Part 7 of the ARIMA, GluonTS, and fbprophet Series Continue reading on Medium »"
-    },
-    {
-      "id": "365068ef34e73ecac8781584808dc66a61119171",
-      "title": "SARIMAX 用電預測（二）：負載加氣溫與日曆，對照 SARIMA 與「上週同一天」",
-      "url": "https://medium.com/@sakamoto2000.kim/sarimax-%E7%94%A8%E9%9B%BB%E9%A0%90%E6%B8%AC-%E4%BA%8C-%E8%B2%A0%E8%BC%89%E5%8A%A0%E6%B0%A3%E6%BA%AB%E8%88%87%E6%97%A5%E6%9B%86-%E5%B0%8D%E7%85%A7-sarima-%E8%88%87-%E4%B8%8A%E9%80%B1%E5%90%8C%E4%B8%80%E5%A4%A9-293d4a3b0c3c",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Kasumi",
-      "published": "2026-10-17",
-      "summary": "SARIMAX Load Forecasting (2): Load plus Temperature and Calendar, against SARIMA and the Same Day Last Week — Part 7 of the ARIMA, GluonTS… Continue reading on Medium »"
-    },
-    {
-      "id": "49f61e5e7b47ee25e71c37ca9b25b8f2f1d8ff70",
-      "title": "The Abundance Paradox: When Intelligence Belongs to Everyone, What Matters to Anyone?",
-      "url": "https://medium.com/@adityaaundhekar311/the-abundance-paradox-when-intelligence-belongs-to-everyone-what-matters-to-anyone-40b97a961ec9",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "aditya aundhekar",
-      "published": "2026-10-17",
-      "summary": "Continue reading on Medium »"
-    },
-    {
-      "id": "230c0daeb25cc106ef7f1e6d2137aa9b5ecfd493",
-      "title": "The Most Useful Thing You Can Give AI Is a Better Brief",
-      "url": "https://medium.com/@andiebuk/the-most-useful-thing-you-can-give-ai-is-a-better-brief-dbf85ca923bc",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Andiebuk",
-      "published": "2026-10-17",
-      "summary": "There’s a particular kind of disappointment that comes from asking AI to make something. Continue reading on Medium »"
-    },
-    {
-      "id": "a982fa5e58df119cd0f87bb1847f665d7aed5439",
-      "title": "What My First CTF Taught Me About Cybersecurity",
-      "url": "https://medium.com/@chaudharysaksham980/what-my-first-ctf-taught-me-about-cybersecurity-087eaddb89c6",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Saksham Chaudhary",
-      "published": "2026-10-17",
-      "summary": "Lessons from my first Capture The Flag competition as a beginner. Continue reading on Medium »"
     }
   ]
 }
