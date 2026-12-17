@@ -1,9 +1,24 @@
 {
   "schemaVersion": "boardless-stream/1",
   "stream": "podcasts",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "windowDays": 60,
   "items": [
+    {
+      "id": "03f5a0ecba34e4148e8e03f59edf75c116bcfcfd",
+      "title": "An AI Agent Walks Into a Bank…",
+      "url": "https://share.transistor.fm/s/687949d4",
+      "source": {
+        "kind": "rss",
+        "name": "Practical AI",
+        "feed": "https://changelog.com/practicalai/feed"
+      },
+      "author": "Chris Benson",
+      "published": "2026-12-17",
+      "summary": "Chris Benson studied finance and became an engineer. Aser Blanco studied engineering and became a banker. Get the two of them together on Practical AI and, naturally, they end up talking about shoes. Specifically, how do you give an AI agent permission to spend up to $300 on a p…",
+      "show": "Practical AI",
+      "durationSec": 3086
+    },
     {
       "id": "4247f37db411c6980b00e61952c5f6bdcc2a9321",
       "title": "Building Safer AI Agents: Zero Trust & Risk Management",
