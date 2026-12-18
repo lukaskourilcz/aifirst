@@ -1,9 +1,165 @@
 {
   "schemaVersion": "boardless-stream/1",
   "stream": "talked-about",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "windowDays": 60,
   "items": [
+    {
+      "id": "f058f5cb96f93af4620d22ebf9b6fd06c417a73c",
+      "title": "A Judge That Never Saw the Result",
+      "url": "https://medium.com/@omerfkoc/a-judge-that-never-saw-the-result-e7e98ce8ea72",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Ömer Faruk Koç",
+      "published": "2026-12-18",
+      "summary": "A customer asks a support agent for the status of their order. The agent looks the order up and answers with its status, amount and date… Continue reading on Medium »"
+    },
+    {
+      "id": "6cd216644df0b8ff1f563c5ba82da9c85ef4d380",
+      "title": "Anthropic STOPPED Building a New AI Agent for Every Job. Here’s What It Builds Instead",
+      "url": "https://medium.com/@YousefMathis/anthropic-stopped-building-a-new-ai-agent-for-every-job-heres-what-it-builds-instead-8e1a8b537b9d",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Yousef Mathis",
+      "published": "2026-12-18",
+      "summary": "In under a week, a wave of videos claiming Anthropic killed AI agents passed a million views. Continue reading on Medium »"
+    },
+    {
+      "id": "0c0deb2b60f6c65f4bd2f00aa7f9b2e05c86feda",
+      "title": "Do Not Take the Agent’s Word for Its Tool Calls",
+      "url": "https://medium.com/@omerfkoc/do-not-take-the-agents-word-for-its-tool-calls-e81560177e22",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Ömer Faruk Koç",
+      "published": "2026-12-18",
+      "summary": "Most checks on what an AI agent did read the agent’s own trace. The agent emits a span for each tool call, and the evaluator reads the… Continue reading on Medium »"
+    },
+    {
+      "id": "744efdf83e8c9ddf1d657611a7301e6174a802d6",
+      "title": "Four open models, one DGX Spark: an UI build test",
+      "url": "https://medium.com/@yogesh.bhardwaj/four-open-models-one-dgx-spark-an-ui-build-test-d2f83c0e18b5",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Yogesh Bhardwaj",
+      "published": "2026-12-18",
+      "summary": "I gave the same front-end task to four builds from two open-weight model families, each running alone on one DGX Spark. NVIDIA’s 4-bit… Continue reading on Medium »"
+    },
+    {
+      "id": "e21903ca22bd55f6bf6509fbadedd62c2c8c7515",
+      "title": "How to Go From Cartography to Machine Learning With Python",
+      "url": "https://tierrainsights.buzz/how-to-go-from-cartography-to-machine-learning-with-python-384927c8ab11",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Stephen Chege",
+      "published": "2026-12-18",
+      "summary": "From mapmaking to predictive modelling: Learning Python, spatial data science, and machine learning through practical geospatial… Continue reading on Tierra Insights »"
+    },
+    {
+      "id": "a9a12d457f5dc48bfd2ae4267650c38510f57c24",
+      "title": "I taught a 2B model to call tools in Hindi and Hinglish on a free GPU",
+      "url": "https://medium.com/@henilsinhrajraj/i-taught-a-2b-model-to-call-tools-in-hindi-and-hinglish-on-a-free-gpu-da2dba3f0495",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Henilsinh Raj",
+      "published": "2026-12-18",
+      "summary": "Indraa-Agent-2B: exact tool calls in Hindi went from 50% to 72.7%, and it learned when not to call a tool. Continue reading on Medium »"
+    },
+    {
+      "id": "1a0f7b21e68bc3edcf737132dde740f81a4c9b69",
+      "title": "I will write an ats optimized technology, IT and ai resume and cover letter",
+      "url": "https://medium.com/@chimambah989/i-will-write-an-ats-optimized-technology-it-and-ai-resume-and-cover-letter-6358db889e6a",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Chimambah",
+      "published": "2026-12-18",
+      "summary": "Is your technology resume getting overlooked by ATS systems or recruiters? Missing keywords, weak achievement statements, and poor… Continue reading on Medium »"
+    },
+    {
+      "id": "111544bb337178b4ad4e16271d2db493f42bc596",
+      "title": "LLM vs Agent Harness: What Actually Makes an AI Agent?",
+      "url": "https://medium.com/@shuvadebnathbd/llm-vs-agent-harness-what-actually-makes-an-ai-agent-f1cb725b6b71",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Shuva Deb Nath",
+      "published": "2026-12-18",
+      "summary": "An LLM is the engine. But an engine alone cannot drive a car. Continue reading on Medium »"
+    },
+    {
+      "id": "ee72998fa5c8bda3c5b73852a54e4316b9c8345a",
+      "title": "Nobody notices the sound until it’s wrong",
+      "url": "https://medium.com/@obsidianstudios/nobody-notices-the-sound-until-its-wrong-f193852bf83f",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Obsidian Studios",
+      "published": "2026-12-18",
+      "summary": "Everyone arguing about AI video is looking at the picture. Frames and faces, and whether the product label stayed readable. I did the same… Continue reading on Medium »"
+    },
+    {
+      "id": "3a538eb7332834f2e466ecddc80a71c87e4126d6",
+      "title": "One Digit Changed, Four Approvals Skipped",
+      "url": "https://medium.com/@omerfkoc/one-digit-changed-four-approvals-skipped-9639bedef673",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Ömer Faruk Koç",
+      "published": "2026-12-18",
+      "summary": "AgentReliability decides whether a new version of an AI agent is safe to ship. For its first weeks it was tested on one agent: a demo… Continue reading on Medium »"
+    },
+    {
+      "id": "f35b7fc641c4f24c803024d83eee6bf6762444fc",
+      "title": "The Oracle Paradox : Ketika Kebenaran Tidak Lagi Membutuhkan Pemahaman",
+      "url": "https://medium.com/@rizkid39zyplack/the-oracle-paradox-ketika-kebenaran-tidak-lagi-membutuhkan-pemahaman-c44dbe1986c5",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Muhammad Nur Rizki Fadillah",
+      "published": "2026-12-18",
+      "summary": "Continue reading on Medium »"
+    },
+    {
+      "id": "cf6dae4af530cd372e7208e806952f0d8a412502",
+      "title": "The Pneumonia AI That Was Really Learning Which Hospital the X-Ray Came From",
+      "url": "https://medium.com/@smitshah4080/the-pneumonia-ai-that-was-really-learning-which-hospital-the-x-ray-came-from-355bd52aeb0f",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Smit Shah",
+      "published": "2026-12-18",
+      "summary": "Shortcut learning: how models score brilliantly for the wrong reasons, and how to catch it before it reaches the real world. Continue reading on Medium »"
+    },
     {
       "id": "cd66bdbd6cbc2943072110e054ee4f5145f1e077",
       "title": "「有什麼東西能證明它做對了？」讀完 Daniel 的文章，我回頭比對書中的 AI 客服",
@@ -5340,188 +5496,6 @@
       "author": "Outermostkt",
       "published": "2026-10-20",
       "summary": "Technological progress and investment returns are separate matters. Bubble concerns mainly stem from the latter. The fact that AI is… Continue reading on Medium »"
-    },
-    {
-      "id": "f9a633457e2405cf96439a9e6deee0a3523f435e",
-      "title": "ChinAI #378: China’s Two-day Weekend Defenders",
-      "url": "https://chinai.substack.com/p/chinai-378-chinas-two-day-weekend",
-      "source": {
-        "kind": "substack",
-        "name": "ChinAI",
-        "feed": "https://chinai.substack.com/feed"
-      },
-      "author": "Jeffrey Ding",
-      "published": "2026-10-19",
-      "summary": "Greetings from a world where…"
-    },
-    {
-      "id": "406488da13c8393047489463b69d124e08dcaf33",
-      "title": "DeepSeek V4.1",
-      "url": "https://medium.com/@lvyang860/deepseek-v4-1-fe516cb4b85f",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Wilson LU",
-      "published": "2026-10-19",
-      "summary": "A 510 GB, 763B-parameter model squeezed to 114 GB and run on one Mac Studio at 35 tokens a second. On 20 recent LiveCodeBench problems it… Continue reading on Medium »"
-    },
-    {
-      "id": "28db528fb44ef88d8510ed8008b33b8b5fcf9d50",
-      "title": "Deezer Is Letting Listeners Exclude AI Music",
-      "url": "https://medium.com/@lemuelmaraan/deezer-is-letting-listeners-exclude-ai-music-29f68419c06c",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Santelmo ⭐",
-      "published": "2026-10-19",
-      "summary": "So!! Continue reading on Medium »"
-    },
-    {
-      "id": "7835b701a9168b3927344e7575143bd9554afbd9",
-      "title": "Financial Crime in a Changing World | 1/5",
-      "url": "https://medium.com/@khiter.s/financial-crime-in-a-changing-world-1-5-bcd276c3116a",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Samir K",
-      "published": "2026-10-19",
-      "summary": "Are Financial Crime Controls Changing Fast Enough? Continue reading on Medium »"
-    },
-    {
-      "id": "c743cad90ab10a00e1e4f4ab0ffcb14c3b88f798",
-      "title": "From Blocked to Confident: How I Cut QA Out of the Deploy-Time Critical Path",
-      "url": "https://medium.com/a-a-brothers/from-blocked-to-confident-how-i-cut-qa-out-of-the-deploy-time-critical-path-8007cef02897",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Andika Bhaskara",
-      "published": "2026-10-19",
-      "summary": "What if the pipeline itself could tell the developer what a failure means? Continue reading on A&A Brothers »"
-    },
-    {
-      "id": "dd92228b1f1b75c733d90892255c189f184c61e1",
-      "title": "Import AI 477: In which I tell the IMF the Singularity has begun",
-      "url": "https://importai.substack.com/p/import-ai-477-in-which-i-tell-the",
-      "source": {
-        "kind": "substack",
-        "name": "Import AI",
-        "feed": "https://importai.substack.com/feed"
-      },
-      "author": "Jack Clark",
-      "published": "2026-10-19",
-      "summary": "What do you think?"
-    },
-    {
-      "id": "8f3458910153885e414f746115961b44ed2c5026",
-      "title": "Machine Ethics in the Information Era",
-      "url": "https://heartistheart.medium.com/machine-ethics-in-the-information-era-538284c27dd7",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "DR. HEāRT",
-      "published": "2026-10-19",
-      "summary": "A framework inquiry in the philosophy of psychology & human machine ethics the school of Acādemia | Human & Machine Ethics, since 2022 Continue reading on Medium »"
-    },
-    {
-      "id": "28b6b3085a27f3aee95df6e1ff50f9a5cab2eccf",
-      "title": "My Journey to Completing All 4 Claude Certifications by Anthropic — From AI Curiosity to Agentic AI…",
-      "url": "https://medium.com/@rohit.tripathisg/my-journey-to-completing-all-4-claude-certifications-by-anthropic-from-ai-curiosity-to-agentic-ai-34111253fa0b",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Rohit Tripathi",
-      "published": "2026-10-19",
-      "summary": "How I expanded my journey from Java, cloud architecture, and microservices into Claude, AI-powered development, and agentic systems. Continue reading on Medium »"
-    },
-    {
-      "id": "c424ccc4962f311a5db3187ec08e889b55c8202b",
-      "title": "Quantization Showdown: Running Llama 3 on Consumer Hardware",
-      "url": "https://medium.com/@erwindev/quantization-showdown-running-llama-3-on-consumer-hardware-5b33c3aae8df",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Erwin Hermanto",
-      "published": "2026-10-19",
-      "summary": "GGUF vs. GPTQ vs. AWQ — quality, speed, and memory benchmarks on a MacBook M3 Continue reading on Medium »"
-    },
-    {
-      "id": "a63343996c77f2ab0095acb733218bc215cc210a",
-      "title": "Rules vs Examples for In-Context Learning Across 5 Task Types",
-      "url": "https://medium.com/@gene.rastignac8/rules-vs-examples-for-in-context-learning-across-5-task-types-0fa8db747095",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Eugène Rastignac",
-      "published": "2026-10-19",
-      "summary": "You can state the rule or show worked examples. One study measured which one the model follows more accurately. Continue reading on Medium »"
-    },
-    {
-      "id": "bca987bb13ca66d698882b8a193dd92256fc78da",
-      "title": "Testing AI Agents — Part 2",
-      "url": "https://medium.com/@sha.jamdar/testing-ai-agents-part-2-003c02319ba2",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Shashavali J",
-      "published": "2026-10-19",
-      "summary": "Can an AI Agent Understand What You Actually Want? Continue reading on Medium »"
-    },
-    {
-      "id": "61cbded3a150df201c428f4a509bd44b71679d31",
-      "title": "The Economics of Small Language Models: Why Enterprise AI Is Downsizing",
-      "url": "https://medium.com/tech-and-business/the-economics-of-small-language-models-why-enterprise-ai-is-downsizing-c19e872a3560",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Nexus Growth",
-      "published": "2026-10-19",
-      "summary": "Frontier models capture headlines, but specialized, sub-10-billion-parameter architectures are quietly reshaping corporate balance sheets. Continue reading on Tech and Business »"
-    },
-    {
-      "id": "f50b1c06ebccf69a84b760c3a0a00c1c0fc4137d",
-      "title": "Why Agricultural Waste Is Becoming a Real Business in Rural Areas",
-      "url": "https://medium.com/@jopgbanbnhuop/why-agricultural-waste-is-becoming-a-real-business-in-rural-areas-2acd73b3c6f5",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "richipelletmaker",
-      "published": "2026-10-19",
-      "summary": "Rural economies have always produced waste. Stalks, husks, manure, and crop residues were part of farming long before anyone thought about… Continue reading on Medium »"
-    },
-    {
-      "id": "a5e621e0f6e1fface12979d61eafae1c74e66fd1",
-      "title": "You Can Patent the Algorithm. Can You Stop the Clone?",
-      "url": "https://medium.com/@arturormk/you-can-patent-the-algorithm-can-you-stop-the-clone-857af0a38f9c",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Arturo R Montesinos",
-      "published": "2026-10-19",
-      "summary": "How AI-generated software could turn patents into engineering challenges — and proprietary applications into reproducible products. Continue reading on Medium »"
     }
   ]
 }
