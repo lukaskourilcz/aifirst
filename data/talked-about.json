@@ -1,9 +1,165 @@
 {
   "schemaVersion": "boardless-stream/1",
   "stream": "talked-about",
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "windowDays": 60,
   "items": [
+    {
+      "id": "c86d469908ca79942a31c2bfea035156fa5ed60e",
+      "title": "5 Ways to Integrate AI Into More Business Operations",
+      "url": "https://medium.com/@learnwithhercodingtut/5-ways-to-integrate-ai-into-more-business-operations-904cbc057566",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "learn with her",
+      "published": "2026-12-19",
+      "summary": "When people talk about AI in business, they usually mention chatbots, content generation, and automated emails. Continue reading on Medium »"
+    },
+    {
+      "id": "3c53405cbe6644524c29073a4bee7c4ddf0b9283",
+      "title": "From Investigation to Continuous Learning: How Hindsight Makes CognifyAI Better with Human Feedback",
+      "url": "https://medium.com/@devarakondubshanmukha/from-investigation-to-continuous-learning-how-hindsight-makes-cognifyai-better-with-human-feedback-a785abc8f0c3",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "DEVARAKONDUB SHANMUKHA",
+      "published": "2026-12-19",
+      "summary": "Introduction Continue reading on Medium »"
+    },
+    {
+      "id": "8539f6d9d7940ab007b4091bdc1e625d74a7daae",
+      "title": "How Python’s OpenCV Library Can Give Your Projects the Ability to See",
+      "url": "https://python.plainenglish.io/how-pythons-opencv-library-can-give-your-projects-the-ability-to-see-3645c2ae04e8",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Maria Ali",
+      "published": "2026-12-19",
+      "summary": "Imagine building a Python application that can recognize objects, detect faces, track movement, scan documents, or identify changes in… Continue reading on Python in Plain English »"
+    },
+    {
+      "id": "e746bc764e7d2952752e4a037d0b02e9db57e5ab",
+      "title": "I Moved 11 Agent Guardrails Out of the Prompt. Violations Dropped 83%.",
+      "url": "https://medium.com/codetodeploy/i-moved-11-agent-guardrails-out-of-the-prompt-violations-dropped-83-22045237e49a",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Yuya Lab",
+      "published": "2026-12-19",
+      "summary": "Why an Execution Boundary Gate beats prompt-level rules — and the JSON policy template I now ship with every tool. Continue reading on CodeToDeploy »"
+    },
+    {
+      "id": "d48a7e5d1531857406a7b676dab94781cf842be7",
+      "title": "Oops, vLLM Vulnerability: How a Sparse Tensor Became CVE-2025-62164",
+      "url": "https://medium.com/@omri_6925/oops-vllm-vulnerability-how-a-sparse-tensor-became-cve-2025-62164-68707e9ae68d",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Omri Fainaro",
+      "published": "2026-12-19",
+      "summary": "By Omri Fainaro, with Bary Levy Continue reading on Medium »"
+    },
+    {
+      "id": "8a6abd0a3304045f883b06ba9b72508e06a3781e",
+      "title": "Plan Mode and Code Mode: Putting an LLM in Front of Your ERP Without Giving Up Speed, Accuracy or…",
+      "url": "https://aiadvances.org/plan-mode-and-code-mode-putting-an-llm-in-front-of-your-erp-without-giving-up-speed-accuracy-or-9ba3775529c8",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Sajith K",
+      "published": "2026-12-19",
+      "summary": "A small model on your own hardware fills in a form for everyday requests, a strong model writes sandboxed code for the rest, and nothing… Continue reading on AI Advances »"
+    },
+    {
+      "id": "de88c8478521977b80bbe859bbefddc9a2721402",
+      "title": "Smart Logistics Planning Through Predictive Data Analytics",
+      "url": "https://medium.com/@kondichandrasekhar/smart-logistics-planning-through-predictive-data-analytics-887d7398fa48",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Chandra Sekhar Kondi",
+      "published": "2026-12-19",
+      "summary": "Abstract Continue reading on Medium »"
+    },
+    {
+      "id": "d3500602b968fcd83455edbb11061e1e1e33e034",
+      "title": "SVAR-IA Médias : une nouvelle voix pour la gouvernance de l’intelligence artificielle",
+      "url": "https://medium.com/@svaria.pro/svar-ia-m%C3%A9dias-une-nouvelle-voix-pour-la-gouvernance-de-lintelligence-artificielle-0dba01e739f8",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Frederic LOHBRUNNER",
+      "published": "2026-12-19",
+      "summary": "Comprendre. Anticiper. Gouverner. Continue reading on Medium »"
+    },
+    {
+      "id": "e02f1e56a8f6813837e0c4d03cdeb9c20ccf7cb8",
+      "title": "The Falsifiable Clinic",
+      "url": "https://medium.com/@savantframeworkadmin/the-falsifiable-clinic-0618edd506be",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "SAVANT FRAMEWORK",
+      "published": "2026-12-19",
+      "summary": "Series: C — The Blueprints Continue reading on Medium »"
+    },
+    {
+      "id": "9262e09b096c7c67caf800a8f08493344687d1ba",
+      "title": "What Did You Contribute to Civilization by Playing a Game Last Night?",
+      "url": "https://medium.com/@piaoyiwen001/what-did-you-contribute-to-civilization-by-playing-a-game-last-night-54e455810569",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "碳基内鬼",
+      "published": "2026-12-19",
+      "summary": "A player wants a game to run a little faster. Years later, someone looks at the hardware built to satisfy that appetite and sees a way to… Continue reading on Medium »"
+    },
+    {
+      "id": "9e01911206529dc48fb7c798cc979ae91d6c8722",
+      "title": "Why Attention Is Slow on GPUs: The Memory Problem FlashAttention Solves",
+      "url": "https://medium.com/@mayankkhulbe1903/why-attention-is-slow-on-gpus-the-memory-problem-flashattention-solves-afae6e6be493",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Mayank Khulbe",
+      "published": "2026-12-19",
+      "summary": "Part 1 — Standard attention, GPU memory, and where the time really goes Continue reading on Medium »"
+    },
+    {
+      "id": "298b52ea6d02838148da8d96a9f445e0e365ebc1",
+      "title": "Why Distribution Now Matters More Than the AI Model",
+      "url": "https://heviman.medium.com/why-distribution-now-matters-more-than-the-ai-model-3a1aef015fdf",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Heviman systems",
+      "published": "2026-12-19",
+      "summary": "Photo by Vitaly Gariev on Unsplash Continue reading on Medium »"
+    },
     {
       "id": "f058f5cb96f93af4620d22ebf9b6fd06c417a73c",
       "title": "A Judge That Never Saw the Result",
@@ -159,6 +315,19 @@
       "author": "Smit Shah",
       "published": "2026-12-18",
       "summary": "Shortcut learning: how models score brilliantly for the wrong reasons, and how to catch it before it reaches the real world. Continue reading on Medium »"
+    },
+    {
+      "id": "0c4ef6572a3fdae32feb57e5af20a6f30e449e4c",
+      "title": "Why I Don't Trust AI Predictions, Even Those That Have Turned Out Correct",
+      "url": "https://thealgorithmicbridge.com/p/why-i-dont-trust-ai-predictions-even",
+      "source": {
+        "kind": "substack",
+        "name": "The Algorithmic Bridge",
+        "feed": "https://www.thealgorithmicbridge.com/feed"
+      },
+      "author": "Alberto Romero",
+      "published": "2026-12-18",
+      "summary": "Is the AI industry always right?"
     },
     {
       "id": "cd66bdbd6cbc2943072110e054ee4f5145f1e077",
@@ -5277,225 +5446,6 @@
       "author": "intelligentLearn",
       "published": "2026-10-21",
       "summary": "How to rank a field when two thirds of it is preprints that citation metrics cannot see. Continue reading on Medium »"
-    },
-    {
-      "id": "4d5d66fe73afb35f97cece1893fd40c20ce24f34",
-      "title": "[AINews] not much happened today",
-      "url": "https://latent.space/p/ainews-not-much-happened-today-f09",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-10-20",
-      "summary": "Congrats to DeepSeek V4.1 Flash 1017, MiniMax M3.1 Flash, and Mercury 3 (details below) but they’re not going to be in super wide use just yet."
-    },
-    {
-      "id": "ecfa38b3d9901c2e06e2b83e44ea5685f7bc2517",
-      "title": "30 Months on the Exponential (in Charts)",
-      "url": "https://oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
-      "source": {
-        "kind": "substack",
-        "name": "One Useful Thing",
-        "feed": "https://www.oneusefulthing.org/feed"
-      },
-      "author": "Ethan Mollick",
-      "published": "2026-10-20",
-      "summary": "My new book is out today... what happened since the last one"
-    },
-    {
-      "id": "3a64f32311178d1294c66b43508892c32aa2725e",
-      "title": "Building a Cost-Aware LLM Router: Cheapest Model That Still Works",
-      "url": "https://medium.com/@erwindev/building-a-cost-aware-llm-router-cheapest-model-that-still-works-2211066b4156",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Erwin Hermanto",
-      "published": "2026-10-20",
-      "summary": "A few months into running two different products that both talk to LLMs, I noticed something embarrassing in my OpenAI bill: I was paying… Continue reading on Medium »"
-    },
-    {
-      "id": "aea6963511b40a68eb8b78bbd5a52d287183c2ac",
-      "title": "Full Guide to OpenAI dots",
-      "url": "https://ai-supremacy.com/p/full-guide-to-openai-dots-2026",
-      "source": {
-        "kind": "substack",
-        "name": "AI Supremacy",
-        "feed": "https://www.ai-supremacy.com/feed"
-      },
-      "author": "Michael Spencer",
-      "published": "2026-10-20",
-      "summary": "How to set up your Dot, connect it to Slack, and 4 real use cases from X."
-    },
-    {
-      "id": "3b1c007f9b70ecfbab11fbf36bbb88c11d9e2ee9",
-      "title": "I Told My AI to Stop Thinking. It Kept Thinking.",
-      "url": "https://srikanthdoddi.medium.com/i-told-my-ai-to-stop-thinking-it-kept-thinking-80a310f91f31",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Srikanth Doddi",
-      "published": "2026-10-20",
-      "summary": "I flipped the “thinking off” switch to save tokens. A new NeurIPS 2026 paper explains why the model ignored me. Continue reading on Medium »"
-    },
-    {
-      "id": "064ad9927d51a30c6d33e3e3ccd71f15c94ef826",
-      "title": "Latest open artifacts (#25): DeepSeek V4.1 Flash 1017, American-made models, and new regulatory controls in the US & China",
-      "url": "https://interconnects.ai/p/latest-open-artifacts-25-deepseek",
-      "source": {
-        "kind": "substack",
-        "name": "Interconnects",
-        "feed": "https://www.interconnects.ai/feed"
-      },
-      "author": "Florian Brand",
-      "published": "2026-10-20",
-      "summary": "Western open models strike back"
-    },
-    {
-      "id": "19b57cb7c0514ff56b917087e22c174368922c32",
-      "title": "Papers Explained 642: Iris",
-      "url": "https://ritvik19.medium.com/papers-explained-642-iris-d362822b3a0d",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Ritvik Rastogi",
-      "published": "2026-10-20",
-      "summary": "Iris is a family of search agents (Iris-mini and Iris-pro initialized from Qwen3.6–35B-A3B and Qwen3.5–397B-A17B respectively) trained… Continue reading on Medium »"
-    },
-    {
-      "id": "7e9f269df8e85b31e89831117759511b3d60f1e4",
-      "title": "Perch’s Blind 70 Clip Drug Name Test",
-      "url": "https://mohammedusama-56107.medium.com/perchs-blind-70-clip-drug-name-test-008b5f848640",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Mohammed Usama",
-      "published": "2026-10-20",
-      "summary": "What happens when an AI scribe has to hear a drug name it cannot make out Continue reading on Medium »"
-    },
-    {
-      "id": "7abafc64ae22c8c9052e50ad28daff6dfae36b70",
-      "title": "Power BI Copilot: What It Does Well and Where It Falls Short",
-      "url": "https://abhiks1999.medium.com/power-bi-copilot-what-it-does-well-and-where-it-falls-short-74483051a7dc",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "The OutLook",
-      "published": "2026-10-20",
-      "summary": "An honest review after 11+ years of building reports: where Copilot saves me time, where it still gets things wrong, and who should switch… Continue reading on Medium »"
-    },
-    {
-      "id": "379b257eb0352286d8bd7adf39f780d743a85430",
-      "title": "Serving LLMs on Two Free Tesla T4s: A Measurement Study of Batching, KV Cache, Quantization and…",
-      "url": "https://medium.com/@allam.satyanarayana/serving-llms-on-two-free-tesla-t4s-a-measurement-study-of-batching-kv-cache-quantization-and-6528581f392c",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Allam Satyanarayana",
-      "published": "2026-10-20",
-      "summary": "What a 1.5B and a 7B model taught me about GPU inference, using only a free Kaggle notebook and vLLM Continue reading on Medium »"
-    },
-    {
-      "id": "3712a63c7d805e8eb79abc8e9fbbae3fc5566551",
-      "title": "The golden triangle.",
-      "url": "https://medium.com/@akashmaitreya36/the-golden-triangle-0fe29ff85890",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Akashmaitreya",
-      "published": "2026-10-20",
-      "summary": "The line between the two summations x+y=x.y and x+y=x/y are divergent but at 0 or the origin. Continue reading on Medium »"
-    },
-    {
-      "id": "30137ff8d2735f67d5ed893064901e40c7732459",
-      "title": "The Handoffs Deserve More Attention: A Biopharma Perspective",
-      "url": "https://medium.com/@otlen/the-handoffs-deserve-more-attention-a-biopharma-perspective-f1e1a7de30f1",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "OTLEN",
-      "published": "2026-10-20",
-      "summary": "Biopharma depends on specialization. Research teams investigate the science. Clinical teams manage development. Finance teams oversee… Continue reading on Medium »"
-    },
-    {
-      "id": "977d926a0cb6cc70b5f1bc1c64563d503273be51",
-      "title": "The Programmable Data Center — Evan Conrad, SF Compute",
-      "url": "https://latent.space/p/sfcompute2",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-10-20",
-      "summary": "From GPU trading to physical settlement, independent markets, and programmable compute"
-    },
-    {
-      "id": "38861c58fc934b67de9dee6b5c439b487180cb45",
-      "title": "The Side Door Breach: What the ARTEX Bank Attacks Teach Us About AI-Assisted Hacking",
-      "url": "https://gohsoonheng00.medium.com/the-side-door-breach-what-the-artex-bank-attacks-teach-us-about-ai-assisted-hacking-9f9ed0db9565",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Goh Soon Heng",
-      "published": "2026-10-20",
-      "summary": "Recently, hackers used a Chinese artificial-intelligence agent to attack South Korea’s biggest banks and steal the personal information of… Continue reading on Medium »"
-    },
-    {
-      "id": "8d2d6a7ce56564942ad89140a41a6e3e02535f6b",
-      "title": "The War Against AI: The Nuclear Option",
-      "url": "https://medium.com/the-haven/the-war-against-ai-the-nuclear-option-386906a9bfea",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Christine Stevens",
-      "published": "2026-10-20",
-      "summary": "Christine Stevens finally acquires the ultimate weapon against artificial intelligence. Unfortunately, artificial intelligence is… Continue reading on The Haven »"
-    },
-    {
-      "id": "18c305018ea37acc0af3552a200c9672d68af34a",
-      "title": "What is ARTEX and how does it work?",
-      "url": "https://gohsoonheng00.medium.com/what-is-artex-and-how-does-it-work-12d7d19acb08",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Goh Soon Heng",
-      "published": "2026-10-20",
-      "summary": "Following up on my previous blog about ARTEX’s infiltration of a Korean bank, this article provides some fundamental background on ARTEX… Continue reading on Medium »"
-    },
-    {
-      "id": "b5b5a045c194e9cf15ca1951335255bacf400fa1",
-      "title": "Why Does an AI Bubble Seem Likely Even Though AI Progress Is Accelerating Smoothly?",
-      "url": "https://medium.com/@outermostkt/why-does-an-ai-bubble-seem-likely-even-though-ai-progress-is-accelerating-smoothly-f6b57304aad2",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Outermostkt",
-      "published": "2026-10-20",
-      "summary": "Technological progress and investment returns are separate matters. Bubble concerns mainly stem from the latter. The fact that AI is… Continue reading on Medium »"
     }
   ]
 }
