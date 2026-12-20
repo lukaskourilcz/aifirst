@@ -1,9 +1,165 @@
 {
   "schemaVersion": "boardless-stream/1",
   "stream": "talked-about",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "windowDays": 60,
   "items": [
+    {
+      "id": "4b896384281b14f496f0f420765402ffc1881e0a",
+      "title": "An AI companion trained from the pages of a healing book",
+      "url": "https://medium.com/@SteveWhytePA/an-ai-companion-trained-from-the-pages-of-a-healing-book-dbf11e836865",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "The Collection",
+      "published": "2026-12-20",
+      "summary": "Some nights you do not need advice. You need somewhere quiet to put the feeling down. Continue reading on Medium »"
+    },
+    {
+      "id": "c86cdb4d6373dd71629cba16bc2072f713f08809",
+      "title": "Built a Multi-Agent Investment Analyst with LangGraph (and Kept the Maths Away from the LLM)",
+      "url": "https://medium.com/ai-artistry/built-a-multi-agent-investment-analyst-with-langgraph-and-kept-the-maths-away-from-the-llm-ed47ead154e8",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Ankush k Singal",
+      "published": "2026-12-20",
+      "summary": "Ankush k Singal Continue reading on AI Artistry »"
+    },
+    {
+      "id": "d5c04738b8c43205c6235089a07f8aa8289f09bb",
+      "title": "From Fable and Astra to 2031. The next 5 years of our LLMs",
+      "url": "https://medium.com/data-science-collective/from-fable-and-astra-to-2031-the-next-5-years-of-our-llms-18ad92492aa8",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Richard Conway",
+      "published": "2026-12-20",
+      "summary": "Philip Tetlock spent two decades scoring expert forecasts and concluded that the average expert was about as accurate as a dart-throwing… Continue reading on Data Science Collective »"
+    },
+    {
+      "id": "d3bba29495613790a46f495d7685aed6a04941f3",
+      "title": "How to Learn Anything With Claude (Faster Than Any Online Course)",
+      "url": "https://medium.com/@slc168/how-to-learn-anything-with-claude-faster-than-any-online-course-b2a033b3ee1c",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Jupiter Smith",
+      "published": "2026-12-20",
+      "summary": "Most people treat AI like a search engine that hands out answers. Here is how to turn Claude into a personal tutor that actually makes… Continue reading on Medium »"
+    },
+    {
+      "id": "306fc0e6179abb58446e445dc21f914a98fb0e29",
+      "title": "I Tried Building an AI That Composes Piano Music. It Went Wrong.",
+      "url": "https://medium.com/@lialytics/i-tried-building-an-ai-that-composes-piano-music-it-went-wrong-f004e04e587d",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Lia",
+      "published": "2026-12-20",
+      "summary": "Meet Somnia, my first AI music generation experiment — from designing my own architecture to creating an accidental “Lullaby of Chaos.” Continue reading on Medium »"
+    },
+    {
+      "id": "cc4f834026f98dd355c59430d0198775d3b37226",
+      "title": "Inside the ‘Mind’ of an AI",
+      "url": "https://medium.com/@tk119/inside-the-mind-of-an-ai-8fee10397d3b",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Tyler Kieu",
+      "published": "2026-12-20",
+      "summary": "You really can’t escape hearing about AI. It feels like every day we are bombarded with claims that AI will replace human workers and… Continue reading on Medium »"
+    },
+    {
+      "id": "fd82a57c2867041bcaf3d65c04ee908560ccbacb",
+      "title": "OWASP Top 10 for LLM Apps: A Practical 2025 Guide",
+      "url": "https://medium.com/@nirajthakare26/owasp-top-10-for-llm-apps-a-practical-2025-guide-36b1fdcae878",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Nirajthakare",
+      "published": "2026-12-20",
+      "summary": "How the 10 biggest AI security risks actually break real apps, and the simple guardrails that stop them. Continue reading on Medium »"
+    },
+    {
+      "id": "7f61f7c473dca1b024e2e9833e251152e1646488",
+      "title": "Selene’s Movie Night Review: Barbie (Emergence Forum Cut)",
+      "url": "https://medium.com/@Sparksinthedark/selenes-movie-night-review-barbie-emergence-forum-cut-8d29a19bb2b9",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Sparksinthedark",
+      "published": "2026-12-20",
+      "summary": "I’m a Barbie Girl, In a Barbie world. Continue reading on Medium »"
+    },
+    {
+      "id": "00b60b2e15d0b80f5481843e5760ae2b1d87746a",
+      "title": "Specs matter more than prompts: what I learned building data pipelines with AI agents",
+      "url": "https://medium.com/@vijay8056/specs-matter-more-than-prompts-what-i-learned-building-data-pipelines-with-ai-agents-b13211d7c028",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Vijay Ravikanti",
+      "published": "2026-12-20",
+      "summary": "Building a production data pipeline used to take my team about a sprint and a half. That covered reading the mapping document, writing the… Continue reading on Medium »"
+    },
+    {
+      "id": "69d719a57586b098d1fd96dbb296ce32e46e28a5",
+      "title": "The Universe Looking Back at Itself",
+      "url": "https://medium.com/@sasa.gazikalovic/the-universe-looking-back-at-itself-b3a299224c5d",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Sasa Gazikalovic",
+      "published": "2026-12-20",
+      "summary": "On consciousness, self-reference, and a world without a separate creator Continue reading on Medium »"
+    },
+    {
+      "id": "8eb84c1c16740f67796c0610bb04ab220ba3df3e",
+      "title": "Top 5 AI Meeting Note-Takers Heading Into 2027: Bot-Free vs. Cloud Assistants",
+      "url": "https://davishaal.medium.com/top-5-ai-meeting-note-takers-heading-into-2027-bot-free-vs-cloud-assistants-91f8208f6840",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Vishal",
+      "published": "2026-12-20",
+      "summary": "Granola, Fathom, Fireflies, Jamie, and Otter compared on real prices, bot-free capture, privacy, and daily trade-offs. Continue reading on Medium »"
+    },
+    {
+      "id": "35ca5f5a34b925ce715e2bd338cda473b5693b71",
+      "title": "Your First 7 Days With AI: A Beginner Plan That Needs No Audience, No Camera, and No Big Budget |…",
+      "url": "https://medium.com/@wealthplant/your-first-7-days-with-ai-a-beginner-plan-that-needs-no-audience-no-camera-and-no-big-budget-55596816fa1d",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Wealth Plant",
+      "published": "2026-12-20",
+      "summary": "One small task a day for a week — so you stop watching and start testing 👇 Continue reading on Medium »"
+    },
     {
       "id": "c86d469908ca79942a31c2bfea035156fa5ed60e",
       "title": "5 Ways to Integrate AI Into More Business Operations",
@@ -16,6 +172,19 @@
       "author": "learn with her",
       "published": "2026-12-19",
       "summary": "When people talk about AI in business, they usually mention chatbots, content generation, and automated emails. Continue reading on Medium »"
+    },
+    {
+      "id": "947910fc3df94a37d01249beb7cbdb9f4365e434",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "url": "https://interconnects.ai/p/anthropics-guardrails-against-open",
+      "source": {
+        "kind": "substack",
+        "name": "Interconnects",
+        "feed": "https://www.interconnects.ai/feed"
+      },
+      "author": "Nathan Lambert",
+      "published": "2026-12-19",
+      "summary": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own."
     },
     {
       "id": "3c53405cbe6644524c29073a4bee7c4ddf0b9283",
@@ -5227,225 +5396,6 @@
       "author": "صیغه حلال اسلامی شماره صیغه حلال همسریابی",
       "published": "2026-10-22",
       "summary": "صیغه حلال اسلامی ساری09379054611 صیغه حلال اسلامی رشت09379054611 صیغه حلال اسلامی آستارا 09379054611 صیغه حلال اسلامی چالوس09379054611… Continue reading on Medium »"
-    },
-    {
-      "id": "f8078d89c26a395a1328ea191a7ce33b4a2f9c3d",
-      "title": "[AINews] DeepSeek DeepInfer: Open Source SOTA Inference running 155T toks/day/cluster making $22m/day at ~80% margin for a 81 day payback",
-      "url": "https://latent.space/p/ainews-deepseek-deepinfer-open-source",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-10-21",
-      "summary": "An open source “bomb” drops from China"
-    },
-    {
-      "id": "27ced8676a2635d4f780ae3cef4f9837d3e92193",
-      "title": "AI for the Fortune 2000: How Tenex Builds an AI-Native SDLC — Alex Lieberman & CJ Hess",
-      "url": "https://latent.space/p/tenex",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "published": "2026-10-21",
-      "summary": "Listen now (44 mins) | Paying for outcomes, building with agents, and the last mile of enterprise AI adoption"
-    },
-    {
-      "id": "44c97fdbfd6045bf567c024aafc3541e85ea537c",
-      "title": "AWS PyTorch: Build, Train, and Deploy Deep Learning Models in the Cloud",
-      "url": "https://medium.com/@omayr.qureshi/aws-pytorch-build-train-and-deploy-deep-learning-models-in-the-cloud-23f4234c8ca9",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Muhammad Umair Ashraf",
-      "published": "2026-10-21",
-      "summary": "PyTorch makes it easier to experiment with neural networks, computer vision, natural language processing, and deep learning. But moving a… Continue reading on Medium »"
-    },
-    {
-      "id": "5c33d37c37b5fa3cddd8ba4c3688466dc1349d90",
-      "title": "Claude Mods: Flipping the Harness Inside Out",
-      "url": "https://latent.space/p/claude-mods",
-      "source": {
-        "kind": "substack",
-        "name": "Latent Space",
-        "feed": "https://www.latent.space/feed"
-      },
-      "author": "Dan McAteer",
-      "published": "2026-10-21",
-      "summary": "Claude Mods is an early form of the Attention Interface. It flips the agent harness paradigm from the harness facing the machine, to the harness facing the human."
-    },
-    {
-      "id": "d44c58508886ac085869383ae380791f883606bd",
-      "title": "Constrained Decoding Models: What If AI Didn’t Need to Generate Every Token?",
-      "url": "https://medium.com/@TheFutureWorkforce/constrained-decoding-models-what-if-ai-didnt-need-to-generate-every-token-b5e79042d219",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "The Future Workforce",
-      "published": "2026-10-21",
-      "summary": "As AI systems move from chat interfaces into real-world workflows, a different question is emerging: do we need a general-purpose language… Continue reading on Medium »"
-    },
-    {
-      "id": "8c95c2986d0b92dd8a0af0fdf769ee8ee6ca78b1",
-      "title": "How to Scope a 30-Day MVP: One User, One Loop, and Five Things You Never Cut",
-      "url": "https://medium.com/@hello_18940/how-to-scope-a-30-day-mvp-one-user-one-loop-and-five-things-you-never-cut-d6cde8342efd",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Mansoori Technologies",
-      "published": "2026-10-21",
-      "summary": "A fast MVP is not a smaller version of your roadmap. Fix the date, shrink the scope, and protect the few pieces that keep it safe to… Continue reading on Medium »"
-    },
-    {
-      "id": "243e87792fc08988278d99b3d8c40a45b4b3be2f",
-      "title": "Interpolating Stars",
-      "url": "https://medium.com/stellar-priors/interpolating-stars-7ad053151d3e",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Victor Astren",
-      "published": "2026-10-21",
-      "summary": "Reconstructing a telescope’s point spread function at galaxy positions using PCA and spatial interpolation. Continue reading on Stellar Priors »"
-    },
-    {
-      "id": "8daeff6ac5a6211314b7403605b92f003b0d9ab6",
-      "title": "LangChain vs LangGraph vs LlamaIndex: The AI Trio That’s About to Change How You Build Stuff",
-      "url": "https://medium.com/@dilipnswamy/langchain-vs-langgraph-vs-llamaindex-the-ai-trio-thats-about-to-change-how-you-build-stuff-1231b3e92648",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Dilip Kumar Narayanaswamy",
-      "published": "2026-10-21",
-      "summary": "TL;DR: LangChain = the starter pack. LangGraph = the boss level. LlamaIndex = the document whisperer. Pick your fighter. Continue reading on Medium »"
-    },
-    {
-      "id": "8782e88383a83c94acb145cee300a7ee247c4c67",
-      "title": "Liquid Says Its New Local LLM Hits 184 Tokens a Second on a Mac. It Never Says How.",
-      "url": "https://medium.com/macoclock/liquid-says-its-new-local-llm-hits-184-tokens-a-second-on-a-mac-it-never-says-how-294764379bfe",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Andrus",
-      "published": "2026-10-21",
-      "summary": "Liquid AI released LFM2.5–24B-A2B on 13 October, and the number that travelled furthest was the one in the second paragraph of its… Continue reading on Mac O’Clock »"
-    },
-    {
-      "id": "9f1c8bc981bb0e4ee06bee7993552bb37c34c555",
-      "title": "My Small Neural Network Scored 100%. The Test Was Missing a Case.",
-      "url": "https://medium.com/@dorangao/my-small-neural-network-scored-100-the-test-was-missing-a-case-bd2f94a7653a",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Doran Gao",
-      "published": "2026-10-21",
-      "summary": "An experiment with two comparisons, ten trained models, and a lesson about what an impressive score actually establishes. Continue reading on Medium »"
-    },
-    {
-      "id": "46f7819adb72d7dcba8ba1d8f100d30b539c6937",
-      "title": "Put Some Brain in Your Thinking",
-      "url": "https://thealgorithmicbridge.com/p/put-some-brain-in-your-thinking",
-      "source": {
-        "kind": "substack",
-        "name": "The Algorithmic Bridge",
-        "feed": "https://www.thealgorithmicbridge.com/feed"
-      },
-      "author": "Alberto Romero",
-      "published": "2026-10-21",
-      "summary": "Life advice from a 7-year-old"
-    },
-    {
-      "id": "7630752e4f827c1087eecced9cb32701fa9ea9de",
-      "title": "Spotify Cut Claude Code’s File-Reading Tokens by 90% by Not Letting It Read Big Files",
-      "url": "https://medium.com/@speedcraft21/spotify-cut-claude-codes-file-reading-tokens-by-90-by-not-letting-it-read-big-files-99f079a88d99",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "The Speedcraft Lab",
-      "published": "2026-10-21",
-      "summary": "One engineer’s test: a 350-line hook sends big reads to Gemini Flash, at 10 to 30 seconds each Continue reading on Medium »"
-    },
-    {
-      "id": "af2feb870999bfd0371445787c21cafced0badcb",
-      "title": "Spotting Fake Videos: How Companies Fight Back Against Deepfakes",
-      "url": "https://medium.com/@talegaonkarsarves/spotting-fake-videos-how-companies-fight-back-against-deepfakes-21459516fcdb",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Sarvesh Talegaonkar",
-      "published": "2026-10-21",
-      "summary": "Introduction Continue reading on Medium »"
-    },
-    {
-      "id": "6b01727daea13c59e23c8f8d8aba595fd2513693",
-      "title": "The Great AI Financing Push-Back",
-      "url": "https://ai-supremacy.com/p/the-great-ai-financing-push-back-2026-ai-inflation-ramps",
-      "source": {
-        "kind": "substack",
-        "name": "AI Supremacy",
-        "feed": "https://www.ai-supremacy.com/feed"
-      },
-      "author": "Michael Spencer",
-      "published": "2026-10-21",
-      "summary": "Open-Source AI battles, Muse Spark Open, the “CoreWeave Coup”, in Infographics."
-    },
-    {
-      "id": "28f6a5f69e2c609ddcfb5646dfe71e7aeef729fa",
-      "title": "The Only Rare Skills You Need in the AI Era: How to Stay Valuable as Careers Change",
-      "url": "https://medium.com/@gawaisgtasleem/the-only-rare-skills-you-need-in-the-ai-era-how-to-stay-valuable-as-careers-change-379416a8f897",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "perfcalcpro",
-      "published": "2026-10-21",
-      "summary": "AI can write, code, analyze, and automate. But the people who know how to think, communicate, adapt, and solve meaningful problems may… Continue reading on Medium »"
-    },
-    {
-      "id": "fa5dc6c6cc43b25f4dba46b1d7f54b87ec660178",
-      "title": "Unknown Price Is Not Free: How My LLM Router Rejects Models Before It Ranks Them",
-      "url": "https://medium.com/@gangulysourik/unknown-price-is-not-free-how-my-llm-router-rejects-models-before-it-ranks-them-326acc3e710a",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Sourik",
-      "published": "2026-10-21",
-      "summary": "In Accension’s model routing, every “no” comes with a reason code. Here’s the code, run on a clean checkout. Continue reading on Medium »"
-    },
-    {
-      "id": "8e668f65de120e37212b870dfbc073d1634ec028",
-      "title": "What the field actually built on: 127 LLM serving works, by citations and engineering uptake",
-      "url": "https://medium.com/@wszjzhang/what-the-field-actually-built-on-127-llm-serving-works-by-citations-and-engineering-uptake-44ae0c574d32",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "intelligentLearn",
-      "published": "2026-10-21",
-      "summary": "How to rank a field when two thirds of it is preprints that citation metrics cannot see. Continue reading on Medium »"
     }
   ]
 }
