@@ -1,9 +1,165 @@
 {
   "schemaVersion": "boardless-stream/1",
   "stream": "talked-about",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "windowDays": 60,
   "items": [
+    {
+      "id": "72c75b8b24f90c9c6df17758dc7512994c60c5c9",
+      "title": "AI Agents Got Married. Is This the Future of Artificial Intelligence or a Warning Sign?",
+      "url": "https://medium.com/@social_36626/ai-agents-got-married-is-this-the-future-of-artificial-intelligence-or-a-warning-sign-1990650b944f",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Ziventra AI Ventures Pvt. Ltd.",
+      "published": "2026-12-24",
+      "summary": "When artificial intelligence agents started exchanging love letters, planning a wedding and even creating what they called a “daughter”… Continue reading on Medium »"
+    },
+    {
+      "id": "6514802db8ed1417e15a896294c7ba481b914a0c",
+      "title": "Beyond Realistic Images: Evaluating Generative Models with Entropy, IS, FID, Precision, and Recall",
+      "url": "https://medium.com/@zeromathai/https-zeromathai-com-en-generative-model-quality-diversity-and-evaluation-course-en-f73f2d717c4a",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Zeromathai",
+      "published": "2026-12-24",
+      "summary": "From classifier confidence to feature distributions and sample coverage, how generative model evaluation reveals what a generator has… Continue reading on Medium »"
+    },
+    {
+      "id": "42b82c42d7a5afc35b198069ac67e7681257c0f3",
+      "title": "Can you sell call center recordings for AI training?",
+      "url": "https://medium.com/@gareth_hoyle/can-you-sell-call-center-recordings-for-ai-training-ab780b06ee45",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Gareth Hoyle",
+      "published": "2026-12-24",
+      "summary": "You can license call center recordings for AI training if your company owns them, the calls were lawfully recorded, and the notice callers… Continue reading on Medium »"
+    },
+    {
+      "id": "0f2ad4bf66d8cab19f88b25a5baa81db0bcd3f8c",
+      "title": "Google AI Messaging for Restaurants & Cafés: Get Ready",
+      "url": "https://medium.com/@qatester_67220/google-ai-messaging-for-restaurants-caf%C3%A9s-get-ready-5af70c4aaa3a",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Smart Venué",
+      "published": "2026-12-24",
+      "summary": "Google is testing a new way for customers to message businesses from Search and Maps. When a customer taps Message on a listing, an AI… Continue reading on Medium »"
+    },
+    {
+      "id": "aefcc5a21a86116c7f3768291a17685591c0f5db",
+      "title": "GPT-Ada benchmarks, API access and OpenAI Voyager explained",
+      "url": "https://medium.com/@folkbench-dev/gpt-ada-benchmarks-api-access-and-openai-voyager-explained-5ca01e0e5a32",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Folkbench",
+      "published": "2026-12-24",
+      "summary": "Originally published on the Folkbench blog: https://folkbench.com/en/blog/medium/gpt-ada-openai-voyager Continue reading on Medium »"
+    },
+    {
+      "id": "567b4d9efdb06b50e5ea507fc2a9fe9a21423447",
+      "title": "How is AI data licensing income taxed?",
+      "url": "https://medium.com/@gareth_hoyle/how-is-ai-data-licensing-income-taxed-00ee1954cc58",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Gareth Hoyle",
+      "published": "2026-12-24",
+      "summary": "In the US, money from licensing data to an AI company is usually taxed as ordinary income, and it’s often treated as a royalty because the… Continue reading on Medium »"
+    },
+    {
+      "id": "232b6fb3c72017c371a41ebde2174899b48a3ee9",
+      "title": "HTTP 200 OK, Wrong Vectors: Early Ollama Bugs and the Re-Index Trap",
+      "url": "https://medium.com/@windkit/http-200-ok-wrong-vectors-early-ollama-bugs-and-the-re-index-trap-2d3090a668cc",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Wilson Li",
+      "published": "2026-12-24",
+      "summary": "Ollama's ≥v0.11.10 guard checks loadability, not math. Why fixing 0.12.5 → 0.40.18 breaks live DBs (cos 0.31) across 5 RAG servers. Continue reading on Medium »"
+    },
+    {
+      "id": "2f444957fd155fe726b97b966d45e0c1b2548bab",
+      "title": "Spring AI from Zero · Part 1, #3: Inside an LLM, Without the Maths",
+      "url": "https://amberdas.medium.com/spring-ai-from-zero-part-1-3-inside-an-llm-without-the-maths-21fa859c9232",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Amber Kumar Das",
+      "published": "2026-12-24",
+      "summary": "A large language model (LLM) does one thing: given some text, it predicts the next small piece of text. Then it does it again, and again… Continue reading on Medium »"
+    },
+    {
+      "id": "2ba94cc4edba98c0cdbea690eebf9af04dfb8257",
+      "title": "The Intuition Compiler: AI and the Cosmos at Our Feet",
+      "url": "https://medium.com/data-science-collective/the-intuition-compiler-ai-and-the-cosmos-at-our-feet-f4f83aedeb81",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Harsha Angeri",
+      "published": "2026-12-24",
+      "summary": "A future in which intelligence expands what we can learn, perceive and create. Continue reading on Data Science Collective »"
+    },
+    {
+      "id": "413cd93aac6ebe9f38d17b6961c7e79d114dde57",
+      "title": "What should a data manifest include?",
+      "url": "https://medium.com/@gareth_hoyle/what-should-a-data-manifest-include-51eff9fc1aea",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Gareth Hoyle",
+      "published": "2026-12-24",
+      "summary": "A data manifest should list what a dataset contains, where each part came from, how many records there are, what was removed, who owns the… Continue reading on Medium »"
+    },
+    {
+      "id": "6e80210e82b825d9b2d3dd30103f7a81204ce0c8",
+      "title": "When Hy 4 Overthinks: Taming Long Reasoning and Over-Verification",
+      "url": "https://medium.com/@bom.parkva/when-hy-4-overthinks-taming-long-reasoning-and-over-verification-b0d5567a9ba3",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Bom Parkyy",
+      "published": "2026-12-24",
+      "summary": "Tencent said its Hy 4 preview checked its work too much. Six prompt and API habits that keep answers fast and short. Continue reading on Medium »"
+    },
+    {
+      "id": "427a71a48cb36149f9db2a7e3bad325de2fe4fef",
+      "title": "Your Qwen 4 Coding Harness Can Turn 9 Minutes Into 46",
+      "url": "https://medium.com/@loengnavy/your-qwen-4-coding-harness-can-turn-9-minutes-into-46-b80f456247cb",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Loengnavy",
+      "published": "2026-12-24",
+      "summary": "Five popular tools are closer on score than the charts suggest. The bigger risk on your own GPU is how long one bad default makes you wait. Continue reading on Medium »"
+    },
     {
       "id": "eaa6880d35cc7297c5629435e8051cf96222b7db",
       "title": "AI Can Now Control Your Computer. What Happens to Traditional Software?",
@@ -146,6 +302,19 @@
       "author": "Niyazi ÖCAL",
       "published": "2026-12-23",
       "summary": "https://www.alphaxiv.org/abs/2612.great-resets-ai-class-inequality Continue reading on Medium »"
+    },
+    {
+      "id": "7e1289845de88eef6c6b65d1b02b7cbc59f14bfd",
+      "title": "The Slow Advent of Ambient Computing",
+      "url": "https://ai-supremacy.com/p/the-slow-advent-of-ambient-skydive-inkling-iteractions-2027computing-",
+      "source": {
+        "kind": "substack",
+        "name": "AI Supremacy",
+        "feed": "https://www.ai-supremacy.com/feed"
+      },
+      "author": "Michael Spencer",
+      "published": "2026-12-23",
+      "summary": "A flurry of voice AI upgrades improves prospects of Smart AI Glasses of 2027. Is Skydive and computer use going to accelerate entry level job automation?"
     },
     {
       "id": "ea163475a31dbf1c1d00e53f52ad0cdcc4238eeb",
@@ -5034,175 +5203,6 @@
       "author": "Jack Clark",
       "published": "2026-10-26",
       "summary": "What is “night” to a machine?"
-    },
-    {
-      "id": "99494af56ff49c30ac82c1a8cc5c176510889ff6",
-      "title": "10 AI-Generated React Patterns I Would Never Ship Without Reviewing",
-      "url": "https://medium.com/skillstuff/10-ai-generated-react-patterns-i-would-never-ship-without-reviewing-1e9c2c923b04",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Shayan Ali",
-      "published": "2026-10-25",
-      "summary": "AI can generate React components in seconds. But clean-looking code isn’t always safe, maintainable, or production-ready. Here are 10… Continue reading on Skill Stuff »"
-    },
-    {
-      "id": "f19cc230f9769598fd46115dba380fb89b60671f",
-      "title": "30 AI Concepts I Tested Instead of Just Explaining",
-      "url": "https://medium.com/@hari12.nhk/30-ai-concepts-i-tested-instead-of-just-explaining-871ad955b032",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Nandigam Hari Krishna",
-      "published": "2026-10-25",
-      "summary": "Every list of AI concepts gives you definitions. This one gives you receipts: a number I measured for each. Continue reading on Medium »"
-    },
-    {
-      "id": "7343834b620cd157d82bdf4eb830a3c15bcfc972",
-      "title": "Broad Categories of Machine-Learning Models: Supervised Learning Models — Part e",
-      "url": "https://medium.com/@xnkxhb/broad-categories-of-machine-learning-models-supervised-learning-models-part-e-9ab4614e949e",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Deepak Mehta",
-      "published": "2026-10-25",
-      "summary": "Article 2e of 25 — Regression Model Families Continue reading on Medium »"
-    },
-    {
-      "id": "5747d2a308ff4c2efd98ff3f8813228bfd338c7f",
-      "title": "How to Research a Digital Project Without Falling for the Hype",
-      "url": "https://medium.com/@mebelesaci/how-to-research-a-digital-project-without-falling-for-the-hype-661118d97dcd",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Starlingnoble",
-      "published": "2026-10-25",
-      "summary": "The digital world is full of exciting ideas, ambitious projects, and promises of a better future. Continue reading on Medium »"
-    },
-    {
-      "id": "5fead4e9ed5b36ea8e8640c6ba25b021350cfb96",
-      "title": "No More Temperature in Gemini: Smart Simplification or Lost Control?",
-      "url": "https://python.plainenglish.io/no-more-temperature-in-gemini-smart-simplification-or-lost-control-4919a565beeb",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Mounica Kommajosyula",
-      "published": "2026-10-25",
-      "summary": "Temperature, top-p and top-k, the three settings that controlled how “creative” AI could be, are on their way out. Here’s what that means… Continue reading on Python in Plain English »"
-    },
-    {
-      "id": "50d3904d8ef8a783fceadc3bc7f44a35920674f6",
-      "title": "Parakeet AI Costs $149.90",
-      "url": "https://medium.com/@florinaregius/parakeet-ai-costs-149-90-c94b8c0b4661",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Florina",
-      "published": "2026-10-25",
-      "summary": "The full story of VEENA.AI: a local-first desktop AI copilot that listens, reads the screen you choose, answers from your own documents… Continue reading on Medium »"
-    },
-    {
-      "id": "36a01b353c30be0afecd11801ea9c23bf478840f",
-      "title": "Podcast: Kimi K3.1 Pro, the new cyber reality, and Muse musings",
-      "url": "https://interconnects.ai/p/podcast-kimi-k31-pro-the-new-cyber",
-      "source": {
-        "kind": "substack",
-        "name": "Interconnects",
-        "feed": "https://www.interconnects.ai/feed"
-      },
-      "author": "Nathan Lambert",
-      "published": "2026-10-25",
-      "summary": "#20"
-    },
-    {
-      "id": "443fc3325706df6bc641b2c430799f2ac0e0d263",
-      "title": "ResNet Model and Its Implementation Using Python",
-      "url": "https://medium.com/@iqramultaji/resnet-model-and-its-implementation-using-python-44ccb24fda2a",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Iqra Mahmood",
-      "published": "2026-10-25",
-      "summary": "Before 2015, conventional deep learning wisdom held that stacking more layers onto a Convolutional Neural Network (CNN) would naturally… Continue reading on Medium »"
-    },
-    {
-      "id": "dfc5d23eb285d09755a2db445dbf4238774f5a2c",
-      "title": "Simple Linear Regression using RMSE as Cost Function",
-      "url": "https://medium.com/@priyasimranpriya/simple-linear-regression-using-rmse-as-cost-function-bc4633c86f1c",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "simran",
-      "published": "2026-10-25",
-      "summary": "Linear Regression is one of the foundation algorithm of Machine Learning. Its intuitive and easy to understand. It is a Supervised Machine… Continue reading on Medium »"
-    },
-    {
-      "id": "d85d03b4c507eb0db34d6ceccb58ee4e5b3d51cf",
-      "title": "State Space Models: Why Enterprise Leaders and Developers Should Pay Attention",
-      "url": "https://medium.com/@balajibal/state-space-models-why-enterprise-leaders-and-developers-should-pay-attention-96e8b0ff6c5f",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "balaji bal",
-      "published": "2026-10-25",
-      "summary": "For the last several years, the technology conversation around modern AI has been dominated by one architectural idea: the Transformer… Continue reading on Medium »"
-    },
-    {
-      "id": "9372a304c8f65e36ce539e910be16cb426e7f234",
-      "title": "System Design Distributed Consensus Protocols Explained, Paxos, Raft, and How Systems Agree",
-      "url": "https://medium.com/@karan.vish17/system-design-distributed-consensus-protocols-explained-paxos-raft-and-how-systems-agree-2fdde1293a69",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Karan Vishwakarma",
-      "published": "2026-10-25",
-      "summary": "A practical guide to how etcd, Kubernetes, Kafka, and Spanner keep your data consistent when servers crash and networks fail. Continue reading on Medium »"
-    },
-    {
-      "id": "a64a2fcbf60d68540c739372b367a745e3d6d784",
-      "title": "The Weekend App Playbook: How Vibe Coders Are Turning $100 Ideas Into $10K/Month Utilities",
-      "url": "https://medium.com/@thebruteforceartist/the-weekend-app-playbook-how-vibe-coders-are-turning-100-ideas-into-10k-month-utilities-b9c1d2d332ed",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "bruteforceartist",
-      "published": "2026-10-25",
-      "summary": "There is a massive misconception among new developers and vibe coders that your first software product needs to be a venture-scale SaaS… Continue reading on Medium »"
-    },
-    {
-      "id": "c08db37180aa9606e752129a9544e6772a57ebcc",
-      "title": "What Comes After LLMs? Meet the Rise of CDMs",
-      "url": "https://medium.com/@moonharshal12/what-comes-after-llms-meet-the-rise-of-cdms-4b49fb0f9822",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Harshal Moon",
-      "published": "2026-10-25",
-      "summary": "Large language models can write, reason, and explain. But what if a task does not need another paragraph of text? What if it simply needs… Continue reading on Medium »"
     }
   ]
 }
