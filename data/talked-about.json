@@ -1,9 +1,165 @@
 {
   "schemaVersion": "boardless-stream/1",
   "stream": "talked-about",
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "windowDays": 60,
   "items": [
+    {
+      "id": "94432791d4fe792a529e82ea4179c9c8c021b1c5",
+      "title": "AI vs Machine Learning vs Deep Learning Explained (2027)",
+      "url": "https://medium.com/@irin.cokonet/ai-vs-machine-learning-vs-deep-learning-explained-2027-531a8757fc5c",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Irin Cokonet",
+      "published": "2026-12-26",
+      "summary": "AI vs machine learning vs deep learning confuses almost every beginner, because news and job ads mix the terms freely. Recruiters in… Continue reading on Medium »"
+    },
+    {
+      "id": "2534ad6d0c592351425b0c5aac3e8526cbf42a1f",
+      "title": "Beyond Artificial Intelligence: The Human Meaning of Authentic Brand Communication",
+      "url": "https://medium.com/@iremsukarksz/beyond-artificial-intelligence-the-human-meaning-of-authentic-brand-communication-61a5d720218d",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "İremsu Karıksız",
+      "published": "2026-12-26",
+      "summary": "Why authenticity, trust, and human connection matter more than ever in the age of AI. Continue reading on Medium »"
+    },
+    {
+      "id": "2c5a95932e7cc7861be4fc10ad0c734897b2503f",
+      "title": "DPO, Explained: Aligning LLMs Without a Reward Model",
+      "url": "https://neuralnotes.tech/dpo-explained-aligning-llms-without-a-reward-model-4f3a399da691",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Tiroshan Madushanka, PhD",
+      "published": "2026-12-26",
+      "summary": "RLHF needs four models, a reward model and a finicky RL loop. In 2023 a Stanford paper showed that the same goal fits in a single… Continue reading on Neural Notes »"
+    },
+    {
+      "id": "6f57f46afe77051cd215ce39cea3e597c7613c46",
+      "title": "KV Cache",
+      "url": "https://medium.com/@analog76/kv-cache-5bc40e9b77a2",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Anandha L Ranganathan",
+      "published": "2026-12-26",
+      "summary": "What the KV Cache Actually Saves Continue reading on Medium »"
+    },
+    {
+      "id": "97dbc3f2a2a9305c37b909c75826c9269dac8f74",
+      "title": "LLM Testing Course | Top QA Tools & Frameworks 2027",
+      "url": "https://medium.com/@vamsivisualpath408/llm-testing-course-top-qa-tools-frameworks-2027-dd862d7a394f",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "vamsi visualpath",
+      "published": "2026-12-26",
+      "summary": "How to Test LLM Apps: Top Tools & Frameworks for QA (2027) Continue reading on Medium »"
+    },
+    {
+      "id": "8954b33826aad72c37ad6cd04292f2fcc0491366",
+      "title": "Meet Jev: The AI That Doesn’t Talk",
+      "url": "https://medium.com/@2qubushra/meet-jev-the-ai-that-doesnt-talk-d00d10c525de",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Bushra Qurabi",
+      "published": "2026-12-26",
+      "summary": "A simple guide to decision models: how they work, how to set one up, and where to use it Continue reading on Medium »"
+    },
+    {
+      "id": "b3294fcc5dbf55b13401c7d86277947d93f11273",
+      "title": "Temporal Deep Learning for Predicting Rapidly Changing Retail Demand",
+      "url": "https://medium.com/@movvavenkateswaraa/temporal-deep-learning-for-predicting-rapidly-changing-retail-demand-dd333d7052b7",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Venkateswara Rao Movva",
+      "published": "2026-12-26",
+      "summary": "Abstract Continue reading on Medium »"
+    },
+    {
+      "id": "782753990841c09f23950673c87bef6cc7284e27",
+      "title": "The Silent Rack, Part 28: Four Models, Two Clocks",
+      "url": "https://runaker.medium.com/the-silent-rack-part-28-four-models-two-clocks-0ed86c6afeec",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Björn Runåker",
+      "published": "2026-12-26",
+      "summary": "We put four models on eight cards at once, saw no slowdown on one half while the other half worked, watched a slow model go from one of… Continue reading on Medium »"
+    },
+    {
+      "id": "b769ce70481573353fa74681b68ddb0a04408f73",
+      "title": "The Statistical Illusion That Makes Bad Managers Look Brilliant",
+      "url": "https://gulsaba-fiha.medium.com/the-statistical-illusion-that-makes-bad-managers-look-brilliant-d74e14f968ca",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Machine Learning",
+        "feed": "https://medium.com/feed/tag/machine-learning"
+      },
+      "author": "Gulsaba Fiha",
+      "published": "2026-12-26",
+      "summary": "Why extraordinary performance rarely lasts, how statistics fools managers, and what a Python experiment reveals about regression to the… Continue reading on Medium »"
+    },
+    {
+      "id": "7c50d698e8ea149385e413f04ebcebf121984b3f",
+      "title": "Why Trane Is Paying $6.75 Billion for a Cooling Tower Company",
+      "url": "https://medium.com/@vandan.parekh/why-trane-is-paying-6-75-billion-for-a-cooling-tower-company-2e5e07bdb146",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · Artificial Intelligence",
+        "feed": "https://medium.com/feed/tag/artificial-intelligence"
+      },
+      "author": "Vandan Parekh",
+      "published": "2026-12-26",
+      "summary": "AI runs on chips. Chips run hot. On December 21, 2026, that heat became a $6.75 billion deal: Trane Technologies agreed to acquire… Continue reading on Medium »"
+    },
+    {
+      "id": "6de59b23f4f85ac06d3b71c2768abac1de3e0633",
+      "title": "Wiring 5 Sarvam AI APIs Into an 8.4 MB Native macOS App in Blood 0.0.20",
+      "url": "https://medium.com/@rushil.shahapurkar/wiring-5-sarvam-ai-apis-into-an-8-4-mb-native-macos-app-in-blood-0-0-20-a3fe362f6bbe",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Rushil Shahapurkar",
+      "published": "2026-12-26",
+      "summary": "On Day 1 of #SarvamYearEndHackathon, marrow could read a PDF with Sarvam Document AI, draft an action checklist with Sarvam 105B, and hold… Continue reading on Medium »"
+    },
+    {
+      "id": "300fe5b371ed7be7ff2b43733fd882cb30424fbf",
+      "title": "Your AI Request Timed Out. Did the Worker Stop?",
+      "url": "https://medium.com/technology-hits/your-ai-request-timed-out-did-the-worker-stop-3b251eb16147",
+      "source": {
+        "kind": "medium",
+        "name": "Medium · LLM",
+        "feed": "https://medium.com/feed/tag/llm"
+      },
+      "author": "Aditya Inamdar",
+      "published": "2026-12-26",
+      "summary": "A one-worker Python experiment shows why a timeout can leave the next request waiting, and how to measure whether cancellation really… Continue reading on Technology Hits »"
+    },
     {
       "id": "72c75b8b24f90c9c6df17758dc7512994c60c5c9",
       "title": "AI Agents Got Married. Is This the Future of Artificial Intelligence or a Warning Sign?",
@@ -5008,201 +5164,6 @@
       "author": "santhoshtbrc111@gmail.com",
       "published": "2026-10-28",
       "summary": "Driven by the rapid globalization of sophisticated cyber fraud, stringent global compliance mandates, and the integration of real-time… Continue reading on Medium »"
-    },
-    {
-      "id": "30d6955389b123f9678c571a2ecb87e6a7e874c0",
-      "title": "Anthropic Interview Question: Every Batch Takes 100 ms. Why Is the API Slow?",
-      "url": "https://medium.com/@emilyhustlenyc/anthropic-interview-question-every-batch-takes-100-ms-why-is-the-api-slow-2448c63b8606",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Emily",
-      "published": "2026-10-27",
-      "summary": "A worked system-design problem about the waiting time your architecture diagram forgot. Continue reading on Medium »"
-    },
-    {
-      "id": "3645b03044a04b4378cff25a1ef4441621e63495",
-      "title": "Anthropic S-1 & Datacenters are Politically Unsustainable in 2026",
-      "url": "https://ai-supremacy.com/p/anthropic-s-1-and-datacenters-are-unsustainable-ant-ipo-2026",
-      "source": {
-        "kind": "substack",
-        "name": "AI Supremacy",
-        "feed": "https://www.ai-supremacy.com/feed"
-      },
-      "author": "Michael Spencer",
-      "published": "2026-10-27",
-      "summary": "It’s official: Democracy and low AI sentiment is now an AI bottleneck. AI Infrastructure is hitting a consumer and voter snag."
-    },
-    {
-      "id": "fc1e2ac4ef51eb2b6280ae7bde1e4475336d9aad",
-      "title": "Building RETINA-AI: From a CNN Training Pipeline to a Retinoblastoma Screening App",
-      "url": "https://medium.com/@mochammadyahya002/building-retina-ai-from-a-cnn-training-pipeline-to-a-retinoblastoma-screening-app-81379067c0cd",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Moch Yahya",
-      "published": "2026-10-27",
-      "summary": "How we trained three CNN architectures on 278 fundus images, then wrapped the result into a web app you can try. Continue reading on Medium »"
-    },
-    {
-      "id": "ad2391c547861fc998973a11f42594ac3865fc19",
-      "title": "GenLayer Validators Bring Consensus Where Code Alone Cannot",
-      "url": "https://medium.com/coinmonks/genlayer-validators-bring-consensus-where-code-alone-cannot-750c2cd9c294",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "PVMihalache",
-      "published": "2026-10-27",
-      "summary": "We need an “oracle” to sort those debates that are not yes or no! Imagine thousands of AI agents making deals, signing contracts, or… Continue reading on Coinmonks »"
-    },
-    {
-      "id": "cf6044fafb7760539b5e35cb9e9e78f9f54adbcd",
-      "title": "GPT-6.1 Terra Costs a Tenth of the Flagship and Runs Three Times Faster. The Bottleneck Moved.",
-      "url": "https://medium.com/@pangmengting520/gpt-6-1-terra-costs-a-tenth-of-the-flagship-and-runs-three-times-faster-the-bottleneck-moved-95a690b156be",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Marita",
-      "published": "2026-10-27",
-      "summary": "OpenAI’s new mid-tier model matches its flagship on computer use at a fraction of the price. The interesting question is no longer what a… Continue reading on Medium »"
-    },
-    {
-      "id": "6c30fa95527386ed3d96ccd63d8ab7f370b6d340",
-      "title": "How Do You Prevent Reward Model Overoptimization in RLHF?",
-      "url": "https://medium.com/@sarathc225/how-do-you-prevent-reward-model-overoptimization-in-rlhf-4ea672b05a27",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Sarathc",
-      "published": "2026-10-27",
-      "summary": "AI-assisted; reviewed and fact-checked by the author. Continue reading on Medium »"
-    },
-    {
-      "id": "dcf613e4dbbd165fb0a8052d0e87cd29d2cec104",
-      "title": "How Many RL Environments Do You Need to Train a General Agent?",
-      "url": "https://medium.com/@sarathc225/how-many-rl-environments-do-you-need-to-train-a-general-agent-ac3a3f36637d",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Sarathc",
-      "published": "2026-10-27",
-      "summary": "AI-assisted; reviewed and fact-checked by the author. Continue reading on Medium »"
-    },
-    {
-      "id": "eafac5b2c0a28d3fcd4d18395f953d1e60f2c4fe",
-      "title": "Implementación de algoritmos de búsqueda ciega (BFS y DFS) en Python",
-      "url": "https://medium.com/@cupilmarisa18/implementaci%C3%B3n-de-algoritmos-de-b%C3%BAsqueda-ciega-bfs-y-dfs-en-python-f175b413df1d",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Cupilmarisa",
-      "published": "2026-10-27",
-      "summary": "Introducción Continue reading on Medium »"
-    },
-    {
-      "id": "6b9884c8df986985f78f6fe19eaa5434c4f3b881",
-      "title": "Limite-1B-Violetto: The Tiny AI Model Taking on Much Larger Models at Math",
-      "url": "https://medium.com/coding-nexus/limite-1b-violetto-the-tiny-ai-model-taking-on-much-larger-models-at-math-391620a92f55",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Civil Learning",
-      "published": "2026-10-27",
-      "summary": "Most people assume that better AI requires bigger models, more training data, and more computing power. Continue reading on Coding Nexus »"
-    },
-    {
-      "id": "d1e0f2047061b7ad467c56e603e1e621fcdf5335",
-      "title": "LLM: Steering the Dice",
-      "url": "https://medium.com/@shubham.patel191295/llm-steering-the-dice-c7ab6c13c6b8",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · LLM",
-        "feed": "https://medium.com/feed/tag/llm"
-      },
-      "author": "Shubham Patel",
-      "published": "2026-10-27",
-      "summary": "Every token is a weighted random pick. Here’s what each setting really changes, why temperature 0 still drifts, and what no setting can… Continue reading on Medium »"
-    },
-    {
-      "id": "eef7f45078a8ac8bc40428d1574343cb8b32a237",
-      "title": "Same Walker, Different Bill: What 57,000 Medicare Suppliers Reveal About Who Accepts Medicare’s…",
-      "url": "https://medium.com/@sultanbahamburah/same-walker-different-bill-what-57-000-medicare-suppliers-reveal-about-who-accepts-medicares-7a858556a7fb",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Sultanbahamburah",
-      "published": "2026-10-27",
-      "summary": "Your bill for the same piece of medical equipment can depend on the brand of the store. Here’s what the data shows, and how to stay on the… Continue reading on Medium »"
-    },
-    {
-      "id": "c6b21148cd9a1b4074af4668c3383349a9f649ec",
-      "title": "The AI Deleted One Ingredient From My Grandmother's Recipe. Then I Discovered Why.",
-      "url": "https://medium.com/@vitthalhainalkar2193/the-ai-deleted-one-ingredient-from-my-grandmothers-recipe-then-i-discovered-why-c983aedd4646",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Artificial Intelligence",
-        "feed": "https://medium.com/feed/tag/artificial-intelligence"
-      },
-      "author": "Vitthalhainalkar",
-      "published": "2026-10-27",
-      "summary": "An emotional technology mystery about a forgotten family recipe, a suspicious AI-generated cookbook, and the one ingredient that was never… Continue reading on Medium »"
-    },
-    {
-      "id": "a6b05b3dc95fd650b5070d0f7a22dd7e5fcfdf45",
-      "title": "When a Memory Mismatch Leaked Other Users’ Data: Lessons from Cloudflare’s GLM-5.3 Incident",
-      "url": "https://medium.com/@sumitv8004/when-a-memory-mismatch-leaked-other-users-data-lessons-from-cloudflare-s-glm-5-3-incident-666aa35405a3",
-      "source": {
-        "kind": "medium",
-        "name": "Medium · Machine Learning",
-        "feed": "https://medium.com/feed/tag/machine-learning"
-      },
-      "author": "Sumit Verma",
-      "published": "2026-10-27",
-      "summary": "Based on Cloudflare’s October 26, 2026 disclosure Continue reading on Medium »"
-    },
-    {
-      "id": "0fffb7ffa691e5fdca34ea267f9e4d9fda7cd8bb",
-      "title": "ChinAI #379: “Chinese AI only makes trash TV?”",
-      "url": "https://chinai.substack.com/p/chinai-379-chinese-ai-can-only-make",
-      "source": {
-        "kind": "substack",
-        "name": "ChinAI",
-        "feed": "https://chinai.substack.com/feed"
-      },
-      "author": "Jeffrey Ding",
-      "published": "2026-10-26",
-      "summary": "Greetings from a world where…"
-    },
-    {
-      "id": "22611d0210bf9c9b34249287c90883c45a4c115e",
-      "title": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
-      "url": "https://importai.substack.com/p/import-ai-478-math-for-alignment",
-      "source": {
-        "kind": "substack",
-        "name": "Import AI",
-        "feed": "https://importai.substack.com/feed"
-      },
-      "author": "Jack Clark",
-      "published": "2026-10-26",
-      "summary": "What is “night” to a machine?"
     }
   ]
 }
